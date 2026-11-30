@@ -28,6 +28,25 @@ namespace ET
             self.navMesh = null;
         }
 
+        public static bool TryProjectToNavMesh(this PathfindingComponent self, float3 position, out float3 projectedPosition)
+        {
+            projectedPosition = default;
+            if (self.query == null || self.navMesh == null)
+            {
+                return false;
+            }
+
+            RcVec3f point = new(-position.x, position.y, position.z);
+            DtStatus status = self.query.FindNearestPoly(point, self.extents, self.filter, out long polyRef, out RcVec3f nearest, out _);
+            if (status.Failed() || polyRef == 0)
+            {
+                return false;
+            }
+
+            projectedPosition = new float3(-nearest.X, nearest.Y, nearest.Z);
+            return true;
+        }
+
         public static void Find(this PathfindingComponent self, float3 start, float3 target, List<float3> result)
         {
             if (self.navMesh == null)

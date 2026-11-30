@@ -23,19 +23,36 @@ namespace ET.Server
 
         public void InitPullMonster(SkillS skillS)
         {
-            List<Unit> monsters = GetTargetHelpS.GetEnemyMonsters(skillS.TheUnitFrom, skillS.TargetPosition, (float)(skillS.SkillConf.DamgeRange[0])*2);
-         
+            float3 center = skillS.TargetPosition;
+            List<Unit> monsters = GetTargetHelpS.GetEnemyMonsters(skillS.TheUnitFrom, center, (float)skillS.SkillConf.DamgeRange[0] * 2);
+
             for (int i = 0; i < monsters.Count; i++)
             {
                 Unit unit = monsters[i];
-                AIComponent aIComponent = monsters[i].GetComponent<AIComponent>();
-                if (aIComponent == null)
+                if (unit.GetComponent<AIComponent>() == null)
                 {
                     continue;
                 }
-                float3 dir = (unit.Position - skillS.TargetPosition).normalize();
+
+                PathfindingComponent pathfinding = unit.GetComponent<PathfindingComponent>();
+                if (pathfinding == null)
+                {
+                    continue;
+                }
+
+                float3 direction = unit.Position - center;
+                direction.y = 0;
+                float3 desiredPosition = center + direction.normalize();
+                if (!pathfinding.TryProjectToNavMesh(desiredPosition, out float3 landingPosition) || !skillS.CheckShape(landingPosition))
+                {
+                    if (!pathfinding.TryProjectToNavMesh(center, out landingPosition) || !skillS.CheckShape(landingPosition))
+                    {
+                        continue;
+                    }
+                }
+
                 unit.GetComponent<MoveComponent>().Stop(true);
-                unit.Position = skillS.TargetPosition + math.mul(dir , new float3(1,1,1));
+                unit.Position = landingPosition;
                 unit.Stop(-2);
             }
         }
