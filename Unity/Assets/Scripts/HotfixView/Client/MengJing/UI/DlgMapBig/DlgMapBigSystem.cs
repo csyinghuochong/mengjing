@@ -4,6 +4,7 @@ using UnityEngine.UI;
 using System.Collections.Generic;
 using Unity.Mathematics;
 using UnityEngine.EventSystems;
+using YooAsset;
 
 namespace ET.Client
 {
@@ -50,11 +51,37 @@ namespace ET.Client
             self.MoveComponent = UnitHelper.GetMyUnitFromClientScene(self.Root()).GetComponent<MoveComponent>();
 
             self.OnAwake().Coroutine();
+            self.LoadMapImage();
             self.InitNpcList();
         }
 
         public static void ShowWindow(this DlgMapBig self, Entity contextData = null)
         {
+        }
+
+        private static void LoadMapImage(this DlgMapBig self)
+        {
+            Image mapImage = self.View.E_MapImageImage;
+            if (mapImage == null)
+            {
+                return;
+            }
+
+            mapImage.sprite = null;
+            mapImage.gameObject.SetActive(false);
+
+            Scene root = self.Root();
+            int sceneId = root.GetComponent<MapComponent>().SceneId;
+            string path = ABPathHelper.GetAtlasPath_2("Map", sceneId.ToString());
+            if (!YooAssets.CheckLocationValid(path))
+            {
+                return;
+            }
+
+            Sprite sprite = root.GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+
+            mapImage.sprite = sprite;
+            mapImage.gameObject.SetActive(sprite != null);
         }
 
         public static void BeforeUnload(this DlgMapBig self)

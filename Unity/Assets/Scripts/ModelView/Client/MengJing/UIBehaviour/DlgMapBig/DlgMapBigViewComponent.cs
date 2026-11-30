@@ -75,6 +75,23 @@ namespace ET.Client
      		}
      	}
 
+		public UnityEngine.UI.Image E_MapImageImage
+     	{
+     		get
+     		{
+     			if (this.uiTransform == null)
+     			{
+     				Log.Error("uiTransform is null.");
+     				return null;
+     			}
+     			if( this.m_E_MapImageImage == null )
+     			{
+		    		this.m_E_MapImageImage = UIFindHelper.FindDeepChild<UnityEngine.UI.Image>(this.uiTransform.gameObject,"Left/EG_MapNameSet/E_RawImage/E_MapImage");
+     			}
+     			return this.m_E_MapImageImage;
+     		}
+     	}
+
 		public UnityEngine.UI.Text E_TextStallText
      	{
      		get
@@ -421,6 +438,7 @@ namespace ET.Client
 			this.m_E_RawImageButton = null;
 			this.m_E_RawImageRawImage = null;
 			this.m_E_RawImageEventTrigger = null;
+			this.m_E_MapImageImage = null;
 			this.m_E_TextStallText = null;
 			this.m_EG_monsterPostionRectTransform = null;
 			this.m_EG_npcPostionRectTransform = null;
@@ -448,6 +466,7 @@ namespace ET.Client
 		private UnityEngine.UI.Button m_E_RawImageButton = null;
 		private UnityEngine.UI.RawImage m_E_RawImageRawImage = null;
 		private UnityEngine.EventSystems.EventTrigger m_E_RawImageEventTrigger = null;
+		private UnityEngine.UI.Image m_E_MapImageImage = null;
 		private UnityEngine.UI.Text m_E_TextStallText = null;
 		private UnityEngine.RectTransform m_EG_monsterPostionRectTransform = null;
 		private UnityEngine.RectTransform m_EG_npcPostionRectTransform = null;
