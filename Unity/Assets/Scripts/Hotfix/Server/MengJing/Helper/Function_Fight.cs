@@ -920,13 +920,13 @@ namespace ET.Server
                         break;
                     //火     火焰抗性
                     case 3:
-                        damgePro = damgePro - numericComponentDefend.GetAsFloat(NumericType.Now_ResistIcece_Ice_Pro);
+                        damgePro = damgePro - numericComponentDefend.GetAsFloat(NumericType.Now_ResistFirece_Fire_Pro);
                         break;
                     //水     冰霜抗性
                     case 4:
-                        damgePro = damgePro - numericComponentDefend.GetAsFloat(NumericType.Now_ResistFirece_Fire_Pro);
+                        damgePro = damgePro - numericComponentDefend.GetAsFloat(NumericType.Now_ResistIcece_Ice_Pro);
                         break;
-                    //电     闪电抗性
+                    //自然     自然抗性
                     case 5:
                         damgePro = damgePro - numericComponentDefend.GetAsFloat(NumericType.Now_ResistThunderce_Thunder_Pro);
                         break;

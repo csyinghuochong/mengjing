@@ -987,7 +987,7 @@
         public const int Extra_Buff_ResistFirece_Fire_Pro_Add = Now_ResistFirece_Fire_Pro * 100 + 11;            //属性Buff附加加法
         public const int Extra_Buff_ResistFirece_Fire_Pro_Mul = Now_ResistFirece_Fire_Pro * 100 + 12;            //属性Buff附加乘法
 
-        public const int Now_ResistThunderce_Thunder_Pro = 2105;          //当前闪电抗性
+        public const int Now_ResistThunderce_Thunder_Pro = 2105;          //当前自然抗性
         public const int Base_ResistThunderce_Thunder_Pro_Base = Now_ResistThunderce_Thunder_Pro * 100 + 1;              //属性累加
         public const int Base_ResistThunderce_Thunder_Pro_Mul = Now_ResistThunderce_Thunder_Pro * 100 + 2;               //属性乘法
         public const int Base_ResistThunderce_Thunder_Pro_Add = Now_ResistThunderce_Thunder_Pro * 100 + 3;                   //属性附加
@@ -1077,7 +1077,7 @@
         public const int Base_MonsterActIncreaseDamgeSubPro_Mul = Now_MonsterActIncreaseDamgeSubPro * 100 + 2;               //属性乘法
         public const int Base_MonsterActIncreaseDamgeSubPro_Add = Now_MonsterActIncreaseDamgeSubPro * 100 + 3;                   //属性附加
         public const int Extra_MonsterActIncreaseDamgeSubPro_Add = Now_MonsterActIncreaseDamgeSubPro * 100 + 11;            //属性Buff附加加法
-        public const int Extra_MonsterActIncreaseDamgeSubPro_Mul = Now_MonsterActIncreaseDamgeSubPro * 100 + 12;    
+        public const int Extra_MonsterActIncreaseDamgeSubPro_Mul = Now_MonsterActIncreaseDamgeSubPro * 100 + 12;            
 
         public const int Now_MonsterMageIncreaseDamgeSubPro = 2231;          //怪技增伤
         public const int Base_MonsterMageIncreaseDamgeSubPro_Base = Now_MonsterMageIncreaseDamgeSubPro * 100 + 1;              //属性累加
