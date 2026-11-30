@@ -30,6 +30,7 @@ namespace ET.Client
         private static void Awake(this ES_MapMini self, Transform transform)
         {
             self.uiTransform = transform;
+            self.E_MapImageImage?.gameObject.SetActive(false);
             self.EG_HeadItemRectTransform.gameObject.SetActive(false);
             self.E_MiniMapButtonButton.AddListener(self.OnMiniMapButtonButton);
         }
@@ -338,6 +339,7 @@ namespace ET.Client
         public static void OnEnterScene(this ES_MapMini self)
         {
             self.LoadMapCamera().Coroutine();
+            MapViewHelper.LoadMapImage(self.Root(), self.E_MapImageImage);
 
             self.EG_MainCityShowRectTransform.gameObject.SetActive(true);
 

@@ -1,11 +1,33 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using YooAsset;
 
 namespace ET.Client
 {
     public static class MapViewHelper
     {
+        public static void LoadMapImage(Scene root, Image mapImage)
+        {
+            if (mapImage == null)
+            {
+                return;
+            }
+
+            mapImage.sprite = null;
+            mapImage.gameObject.SetActive(false);
+
+            int sceneId = root.GetComponent<MapComponent>().SceneId;
+            string path = ABPathHelper.GetAtlasPath_2("Map", sceneId.ToString());
+            if (!YooAssets.CheckLocationValid(path))
+            {
+                return;
+            }
+
+            Sprite sprite = root.GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            mapImage.sprite = sprite;
+            mapImage.gameObject.SetActive(sprite != null);
+        }
 
         /// <summary>
         /// 阵营改变，其他玩家的血条颜色做相应调整

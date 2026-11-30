@@ -52,6 +52,24 @@ namespace ET.Client
      		}
      	}
 
+		public UnityEngine.UI.Image E_MapImageImage
+		{
+			get
+			{
+				if (this.uiTransform == null)
+				{
+					Log.Error("uiTransform is null.");
+					return null;
+				}
+				if (this.m_E_MapImageImage == null)
+				{
+					this.m_E_MapImageImage = UIFindHelper.FindDeepChild<UnityEngine.UI.Image>(this.uiTransform.gameObject,
+						"EG_MainCityShow/ImageDi_1/E_RawImage/E_MapImage");
+				}
+				return this.m_E_MapImageImage;
+			}
+		}
+
 		public UnityEngine.RectTransform EG_HeadListRectTransform
      	{
      		get
@@ -187,6 +205,7 @@ namespace ET.Client
 		{
 			this.m_EG_MainCityShowRectTransform = null;
 			this.m_E_RawImageRawImage = null;
+			this.m_E_MapImageImage = null;
 			this.m_EG_HeadListRectTransform = null;
 			this.m_EG_HeadItemRectTransform = null;
 			this.m_E_MapNameText = null;
@@ -199,6 +218,7 @@ namespace ET.Client
 
 		private UnityEngine.RectTransform m_EG_MainCityShowRectTransform = null;
 		private UnityEngine.UI.RawImage m_E_RawImageRawImage = null;
+		private UnityEngine.UI.Image m_E_MapImageImage = null;
 		private UnityEngine.RectTransform m_EG_HeadListRectTransform = null;
 		private UnityEngine.RectTransform m_EG_HeadItemRectTransform = null;
 		private UnityEngine.UI.Text m_E_MapNameText = null;
