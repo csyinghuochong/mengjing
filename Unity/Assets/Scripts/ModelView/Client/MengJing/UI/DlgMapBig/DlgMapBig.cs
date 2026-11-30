@@ -14,9 +14,9 @@ namespace ET.Client
         public long Timer;
 
         public int SceneId = 1;
-        public float ScaleRateX = 1f;
-        public float ScaleRateY = 1f;
-        public Vector2 localPoint;
+        public Vector2 MapBaseSize;
+        public float MapPixelsPerUnit;
+        public float MapZoom = 1f;
 
         public List<GameObject> PathPointList = new();
         public Dictionary<int, GameObject> NpcGameObject = new();
@@ -24,7 +24,6 @@ namespace ET.Client
         public List<GameObject> TeamerPointList = new();
         public List<GameObject> MonsterPointList = new();
         public GameObject MapCamera;
-        public Vector3 InvisiblePosition = new(-3000f, -3000f, 0f);
 
         public MoveComponent MoveComponent { get; set; }
 

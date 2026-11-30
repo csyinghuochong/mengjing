@@ -1,4 +1,4 @@
-﻿
+
 using UnityEngine;
 using UnityEngine.UI;
 namespace ET.Client
@@ -35,7 +35,7 @@ namespace ET.Client
      			}
      			if( this.m_E_RawImageButton == null )
      			{
-		    		this.m_E_RawImageButton = UIFindHelper.FindDeepChild<UnityEngine.UI.Button>(this.uiTransform.gameObject,"Left/EG_MapNameSet/E_RawImage");
+		    		this.m_E_RawImageButton = UIFindHelper.FindDeepChild<UnityEngine.UI.Button>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage");
      			}
      			return this.m_E_RawImageButton;
      		}
@@ -52,7 +52,7 @@ namespace ET.Client
      			}
      			if( this.m_E_RawImageRawImage == null )
      			{
-		    		this.m_E_RawImageRawImage = UIFindHelper.FindDeepChild<UnityEngine.UI.RawImage>(this.uiTransform.gameObject,"Left/EG_MapNameSet/E_RawImage");
+		    		this.m_E_RawImageRawImage = UIFindHelper.FindDeepChild<UnityEngine.UI.RawImage>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage");
      			}
      			return this.m_E_RawImageRawImage;
      		}
@@ -69,7 +69,7 @@ namespace ET.Client
      			}
      			if( this.m_E_RawImageEventTrigger == null )
      			{
-		    		this.m_E_RawImageEventTrigger = UIFindHelper.FindDeepChild<UnityEngine.EventSystems.EventTrigger>(this.uiTransform.gameObject,"Left/EG_MapNameSet/E_RawImage");
+		    		this.m_E_RawImageEventTrigger = UIFindHelper.FindDeepChild<UnityEngine.EventSystems.EventTrigger>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage");
      			}
      			return this.m_E_RawImageEventTrigger;
      		}
@@ -86,9 +86,77 @@ namespace ET.Client
      			}
      			if( this.m_E_MapImageImage == null )
      			{
-		    		this.m_E_MapImageImage = UIFindHelper.FindDeepChild<UnityEngine.UI.Image>(this.uiTransform.gameObject,"Left/EG_MapNameSet/E_RawImage/E_MapImage");
+		    		this.m_E_MapImageImage = UIFindHelper.FindDeepChild<UnityEngine.UI.Image>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/E_MapImage");
      			}
      			return this.m_E_MapImageImage;
+     		}
+     	}
+
+		public UnityEngine.UI.Button E_MapZoomInButton
+     	{
+     		get
+     		{
+     			if (this.uiTransform == null)
+     			{
+     				Log.Error("uiTransform is null.");
+     				return null;
+     			}
+     			if( this.m_E_MapZoomInButton == null )
+     			{
+		    		this.m_E_MapZoomInButton = UIFindHelper.FindDeepChild<UnityEngine.UI.Button>(this.uiTransform.gameObject,"Left/EG_MapNameSet/E_MapZoomIn");
+     			}
+     			return this.m_E_MapZoomInButton;
+     		}
+     	}
+
+		public UnityEngine.UI.Image E_MapZoomInImage
+     	{
+     		get
+     		{
+     			if (this.uiTransform == null)
+     			{
+     				Log.Error("uiTransform is null.");
+     				return null;
+     			}
+     			if( this.m_E_MapZoomInImage == null )
+     			{
+		    		this.m_E_MapZoomInImage = UIFindHelper.FindDeepChild<UnityEngine.UI.Image>(this.uiTransform.gameObject,"Left/EG_MapNameSet/E_MapZoomIn");
+     			}
+     			return this.m_E_MapZoomInImage;
+     		}
+     	}
+
+		public UnityEngine.UI.Button E_MapZoomOutButton
+     	{
+     		get
+     		{
+     			if (this.uiTransform == null)
+     			{
+     				Log.Error("uiTransform is null.");
+     				return null;
+     			}
+     			if( this.m_E_MapZoomOutButton == null )
+     			{
+		    		this.m_E_MapZoomOutButton = UIFindHelper.FindDeepChild<UnityEngine.UI.Button>(this.uiTransform.gameObject,"Left/EG_MapNameSet/E_MapZoomOut");
+     			}
+     			return this.m_E_MapZoomOutButton;
+     		}
+     	}
+
+		public UnityEngine.UI.Image E_MapZoomOutImage
+     	{
+     		get
+     		{
+     			if (this.uiTransform == null)
+     			{
+     				Log.Error("uiTransform is null.");
+     				return null;
+     			}
+     			if( this.m_E_MapZoomOutImage == null )
+     			{
+		    		this.m_E_MapZoomOutImage = UIFindHelper.FindDeepChild<UnityEngine.UI.Image>(this.uiTransform.gameObject,"Left/EG_MapNameSet/E_MapZoomOut");
+     			}
+     			return this.m_E_MapZoomOutImage;
      		}
      	}
 
@@ -103,7 +171,7 @@ namespace ET.Client
      			}
      			if( this.m_E_TextStallText == null )
      			{
-		    		this.m_E_TextStallText = UIFindHelper.FindDeepChild<UnityEngine.UI.Text>(this.uiTransform.gameObject,"Left/EG_MapNameSet/E_TextStall");
+		    		this.m_E_TextStallText = UIFindHelper.FindDeepChild<UnityEngine.UI.Text>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/E_TextStall");
      			}
      			return this.m_E_TextStallText;
      		}
@@ -120,7 +188,7 @@ namespace ET.Client
      			}
      			if( this.m_EG_monsterPostionRectTransform == null )
      			{
-		    		this.m_EG_monsterPostionRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/EG_monsterPostion");
+		    		this.m_EG_monsterPostionRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/EG_monsterPostion");
      			}
      			return this.m_EG_monsterPostionRectTransform;
      		}
@@ -137,7 +205,7 @@ namespace ET.Client
      			}
      			if( this.m_EG_npcPostionRectTransform == null )
      			{
-		    		this.m_EG_npcPostionRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/EG_npcPostion");
+		    		this.m_EG_npcPostionRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/EG_npcPostion");
      			}
      			return this.m_EG_npcPostionRectTransform;
      		}
@@ -154,7 +222,7 @@ namespace ET.Client
      			}
      			if( this.m_EG_chuansongRectTransform == null )
      			{
-		    		this.m_EG_chuansongRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/EG_chuansong");
+		    		this.m_EG_chuansongRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/EG_chuansong");
      			}
      			return this.m_EG_chuansongRectTransform;
      		}
@@ -171,7 +239,7 @@ namespace ET.Client
      			}
      			if( this.m_EG_mainPostionRectTransform == null )
      			{
-		    		this.m_EG_mainPostionRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/EG_mainPostion");
+		    		this.m_EG_mainPostionRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/EG_mainPostion");
      			}
      			return this.m_EG_mainPostionRectTransform;
      		}
@@ -188,7 +256,7 @@ namespace ET.Client
      			}
      			if( this.m_E_TextText == null )
      			{
-		    		this.m_E_TextText = UIFindHelper.FindDeepChild<UnityEngine.UI.Text>(this.uiTransform.gameObject,"Left/EG_MapNameSet/EG_mainPostion/E_Text");
+		    		this.m_E_TextText = UIFindHelper.FindDeepChild<UnityEngine.UI.Text>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/EG_mainPostion/E_Text");
      			}
      			return this.m_E_TextText;
      		}
@@ -205,7 +273,7 @@ namespace ET.Client
      			}
      			if( this.m_EG_bossIconRectTransform == null )
      			{
-		    		this.m_EG_bossIconRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/EG_bossIcon");
+		    		this.m_EG_bossIconRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/EG_bossIcon");
      			}
      			return this.m_EG_bossIconRectTransform;
      		}
@@ -222,7 +290,7 @@ namespace ET.Client
      			}
      			if( this.m_EG_jiayuanPetRectTransform == null )
      			{
-		    		this.m_EG_jiayuanPetRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/EG_jiayuanPet");
+		    		this.m_EG_jiayuanPetRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/EG_jiayuanPet");
      			}
      			return this.m_EG_jiayuanPetRectTransform;
      		}
@@ -239,7 +307,7 @@ namespace ET.Client
      			}
      			if( this.m_EG_jiayuanRubshRectTransform == null )
      			{
-		    		this.m_EG_jiayuanRubshRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/EG_jiayuanRubsh");
+		    		this.m_EG_jiayuanRubshRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/EG_jiayuanRubsh");
      			}
      			return this.m_EG_jiayuanRubshRectTransform;
      		}
@@ -256,7 +324,7 @@ namespace ET.Client
      			}
      			if( this.m_EG_teamerPostionRectTransform == null )
      			{
-		    		this.m_EG_teamerPostionRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/EG_teamerPostion");
+		    		this.m_EG_teamerPostionRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/EG_teamerPostion");
      			}
      			return this.m_EG_teamerPostionRectTransform;
      		}
@@ -273,7 +341,7 @@ namespace ET.Client
      			}
      			if( this.m_EG_jinglingIconRectTransform == null )
      			{
-		    		this.m_EG_jinglingIconRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/EG_jinglingIcon");
+		    		this.m_EG_jinglingIconRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/EG_jinglingIcon");
      			}
      			return this.m_EG_jinglingIconRectTransform;
      		}
@@ -290,7 +358,7 @@ namespace ET.Client
      			}
      			if( this.m_EG_pathPointRectTransform == null )
      			{
-		    		this.m_EG_pathPointRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/EG_pathPoint");
+		    		this.m_EG_pathPointRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"Left/EG_MapNameSet/Mask/E_RawImage/EG_pathPoint");
      			}
      			return this.m_EG_pathPointRectTransform;
      		}
@@ -439,6 +507,10 @@ namespace ET.Client
 			this.m_E_RawImageRawImage = null;
 			this.m_E_RawImageEventTrigger = null;
 			this.m_E_MapImageImage = null;
+			this.m_E_MapZoomInButton = null;
+			this.m_E_MapZoomInImage = null;
+			this.m_E_MapZoomOutButton = null;
+			this.m_E_MapZoomOutImage = null;
 			this.m_E_TextStallText = null;
 			this.m_EG_monsterPostionRectTransform = null;
 			this.m_EG_npcPostionRectTransform = null;
@@ -467,6 +539,10 @@ namespace ET.Client
 		private UnityEngine.UI.RawImage m_E_RawImageRawImage = null;
 		private UnityEngine.EventSystems.EventTrigger m_E_RawImageEventTrigger = null;
 		private UnityEngine.UI.Image m_E_MapImageImage = null;
+		private UnityEngine.UI.Button m_E_MapZoomInButton = null;
+		private UnityEngine.UI.Image m_E_MapZoomInImage = null;
+		private UnityEngine.UI.Button m_E_MapZoomOutButton = null;
+		private UnityEngine.UI.Image m_E_MapZoomOutImage = null;
 		private UnityEngine.UI.Text m_E_TextStallText = null;
 		private UnityEngine.RectTransform m_EG_monsterPostionRectTransform = null;
 		private UnityEngine.RectTransform m_EG_npcPostionRectTransform = null;

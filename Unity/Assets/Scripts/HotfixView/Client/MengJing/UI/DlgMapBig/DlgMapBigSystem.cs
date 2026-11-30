@@ -28,14 +28,21 @@ namespace ET.Client
     [FriendOf(typeof(DlgMapBig))]
     public static class DlgMapBigSystem
     {
+        private const float MinMapZoom = 1f;
+        private const float MaxMapZoom = 3f;
+        private const float MapZoomStep = 1.25f;
+
         public static void RegisterUIEvent(this DlgMapBig self)
         {
             self.View.E_Btn_CloseButton.AddListener(self.OnBtn_CloseButton);
             self.View.E_Btn_ShowMonsterButton.AddListener(self.OnBtn_ShowMonsterButton);
+            self.View.E_MapZoomInButton.AddListener(() => self.ZoomMap(MapZoomStep));
+            self.View.E_MapZoomOutButton.AddListener(() => self.ZoomMap(1f / MapZoomStep));
 
-            self.View.E_RawImageEventTrigger.RegisterEvent(EventTriggerType.PointerDown, (pdata) => { self.PointerDown(pdata as PointerEventData); });
+            EventTrigger mapInput = self.View.E_RawImageEventTrigger;
+            mapInput.RegisterEvent(EventTriggerType.PointerClick, eventData => self.OnMapClick((PointerEventData)eventData));
+            mapInput.RegisterEvent(EventTriggerType.Drag, eventData => self.DragMap((PointerEventData)eventData));
             self.View.E_MapBigNpcItemsLoopVerticalScrollRect.AddItemRefreshListener(self.OnMapBigNpcItemsRefresh);
-            self.View.E_RawImageButton.AddListener(self.OnRawImageButton);
             
             self.View.E_TextStallText.gameObject.SetActive(false);
             self.View.EG_chuansongRectTransform.gameObject.SetActive(false);
@@ -100,8 +107,8 @@ namespace ET.Client
             self.MapCamera = mapCamera;
 
             self.SceneId = self.Root().GetComponent<MapComponent>().SceneId;
-            self.ScaleRateX = self.View.E_RawImageEventTrigger.transform.GetComponent<RectTransform>().rect.height / (camera.orthographicSize * 2);
-            self.ScaleRateY = self.View.E_RawImageEventTrigger.transform.GetComponent<RectTransform>().rect.height / (camera.orthographicSize * 2);
+            self.MapBaseSize = self.View.E_RawImageRawImage.rectTransform.rect.size;
+            self.MapPixelsPerUnit = self.MapBaseSize.y / (camera.orthographicSize * 2f);
 
             self.OnMainHeroMove();
             self.Timer = self.Root().GetComponent<TimerComponent>().NewRepeatedTimer(500, TimerInvokeType.UIMapBigTimer, self);
@@ -190,12 +197,11 @@ namespace ET.Client
 
         public static GameObject InstantiateIcon(this DlgMapBig self, GameObject go, Vector3 position, string name)
         {
-            position = self.GetWordToUIPositon(position);
             GameObject gameObject = UnityEngine.Object.Instantiate(go, go.transform.parent, true);
-            gameObject.SetActive(true);
             gameObject.transform.localScale = Vector3.one;
-            gameObject.transform.localPosition = position;
+            self.SetMapPoint((RectTransform)gameObject.transform, self.WorldToMapPosition(position));
             gameObject.transform.Find("Text").GetComponent<Text>().text = name;
+            gameObject.SetActive(true);
             return gameObject;
         }
 
@@ -262,8 +268,6 @@ namespace ET.Client
             for (int i = 0; i < unitInfos.Count; i++)
             {
                 UnitInfo unitInfo = unitInfos[i];
-                Vector3 vector3 = new Vector3(unitInfo.Position.x, unitInfo.Position.z, 0);
-                Vector3 vector31 = self.GetWordToUIPositon(vector3);
 
                 GameObject go = null;
                 if (i < self.TeamerPointList.Count)
@@ -274,18 +278,19 @@ namespace ET.Client
                 {
                     go = UnityEngine.Object.Instantiate(self.View.EG_teamerPostionRectTransform.gameObject,
                         self.View.EG_teamerPostionRectTransform.transform.parent, true);
-                    go.SetActive(true);
                     go.transform.localScale = Vector3.one;
                     self.TeamerPointList.Add(go);
                 }
 
-                go.transform.localPosition = vector31;
+                Vector2 mapPosition = self.WorldToMapPosition(new Vector2(unitInfo.Position.x, unitInfo.Position.z));
+                self.SetMapPoint((RectTransform)go.transform, mapPosition);
                 go.transform.Find("Text").GetComponent<Text>().text = unitInfo.UnitName;
+                go.SetActive(true);
             }
 
             for (int i = unitInfos.Count; i < self.TeamerPointList.Count; i++)
             {
-                self.TeamerPointList[i].transform.localPosition = self.InvisiblePosition;
+                self.TeamerPointList[i].SetActive(false);
             }
         }
 
@@ -531,8 +536,61 @@ namespace ET.Client
             }
         }
 
-        public static void PointerDown(this DlgMapBig self, PointerEventData pdata)
+        private static void ZoomMap(this DlgMapBig self, float factor)
         {
+            float zoom = Mathf.Clamp(self.MapZoom * factor, MinMapZoom, MaxMapZoom);
+            if (Mathf.Approximately(zoom, self.MapZoom))
+            {
+                return;
+            }
+
+            RectTransform map = self.View.E_RawImageRawImage.rectTransform;
+            Vector2 offset = map.anchoredPosition * (zoom / self.MapZoom);
+            map.sizeDelta = self.MapBaseSize * zoom;
+            self.MapZoom = zoom;
+            SetMapOffset(map, offset);
+        }
+
+        private static void DragMap(this DlgMapBig self, PointerEventData pointer)
+        {
+            if (pointer.button != PointerEventData.InputButton.Left)
+            {
+                return;
+            }
+
+            pointer.eligibleForClick = false;
+            RectTransform map = self.View.E_RawImageRawImage.rectTransform;
+            RectTransform viewport = (RectTransform)map.parent;
+            if (RectTransformUtility.ScreenPointToLocalPointInRectangle(viewport, pointer.position, pointer.pressEventCamera, out Vector2 current)
+                && RectTransformUtility.ScreenPointToLocalPointInRectangle(viewport, pointer.position - pointer.delta, pointer.pressEventCamera,
+                    out Vector2 previous))
+            {
+                SetMapOffset(map, map.anchoredPosition + current - previous);
+            }
+        }
+
+        private static void SetMapOffset(RectTransform map, Vector2 offset)
+        {
+            Vector2 viewportSize = ((RectTransform)map.parent).rect.size;
+            // Each axis can move by half the extra map size while still covering the viewport.
+            Vector2 limit = Vector2.Max((map.rect.size - viewportSize) * 0.5f, Vector2.zero);
+            map.anchoredPosition = new Vector2(Mathf.Clamp(offset.x, -limit.x, limit.x), Mathf.Clamp(offset.y, -limit.y, limit.y));
+        }
+
+        private static void OnMapClick(this DlgMapBig self, PointerEventData pointer)
+        {
+            if (pointer.button != PointerEventData.InputButton.Left || pointer.dragging)
+            {
+                return;
+            }
+
+            RectTransform map = self.View.E_RawImageRawImage.rectTransform;
+            if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(map, pointer.position, pointer.pressEventCamera, out Vector2 mapPoint)
+                || !map.rect.Contains(mapPoint))
+            {
+                return;
+            }
+
             Scene curScene = self.Root().CurrentScene();
             if (curScene == null)
             {
@@ -545,44 +603,37 @@ namespace ET.Client
                 return;
             }
 
-            GameObject mapCamera = self.MapCamera;
-            RectTransform canvas = self.View.E_RawImageRawImage.transform.GetComponent<RectTransform>();
-            Camera uiCamera = self.Root().GetComponent<GlobalComponent>().UICamera.GetComponent<Camera>();
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(canvas, pdata.position, uiCamera, out self.localPoint);
+            Transform mapCamera = self.MapCamera.transform;
+            Quaternion rotation = Quaternion.Euler(0f, mapCamera.eulerAngles.y, 0f);
+            float pixelsPerUnit = self.MapPixelsPerUnit * self.MapZoom;
+            Vector3 rayOrigin = rotation * new Vector3(mapPoint.x / pixelsPerUnit, 100f, mapPoint.y / pixelsPerUnit);
+            rayOrigin.x += mapCamera.position.x;
+            rayOrigin.z += mapCamera.position.z;
 
-            Quaternion rotation = Quaternion.Euler(0, mapCamera.transform.eulerAngles.y, 0);
-
-            Vector3 wordpos = new Vector3(self.localPoint.x / self.ScaleRateX, 100f, self.localPoint.y / self.ScaleRateY);
-            wordpos = rotation * wordpos;
-
-            Vector3 position = mapCamera.transform.position;
-            wordpos.x += (position.x);
-            wordpos.z += (position.z);
-
-            RaycastHit hit;
-            int mapMask = (1 << LayerMask.NameToLayer(LayerEnum.Map.ToString()));
-            Physics.Raycast(wordpos, Vector3.down, out hit, 1000, mapMask);
-
-            if (hit.collider != null)
+            int mapMask = 1 << LayerMask.NameToLayer(LayerEnum.Map.ToString());
+            if (Physics.Raycast(rayOrigin, Vector3.down, out RaycastHit hit, 1000f, mapMask))
             {
                 EventSystem.Instance.Publish(self.Root(), new BeforeMove() { DataParamString = "1" });
                 unit.MoveToAsync(hit.point, null, true).Coroutine();
             }
         }
 
-        public static Vector3 GetWordToUIPositon(this DlgMapBig self, Vector3 vector3)
+        private static Vector2 WorldToMapPosition(this DlgMapBig self, Vector2 worldPosition)
         {
-            GameObject mapCamera = self.MapCamera;
-            Vector3 position = mapCamera.transform.position;
-            vector3.x -= position.x;
-            vector3.y -= position.z;
+            Transform mapCamera = self.MapCamera.transform;
+            Vector3 center = mapCamera.position;
+            Vector2 offset = worldPosition - new Vector2(center.x, center.z);
+            Quaternion rotation = Quaternion.Euler(0f, 0f, mapCamera.eulerAngles.y);
+            return (Vector2)(rotation * offset) * self.MapPixelsPerUnit;
+        }
 
-            Quaternion rotation = Quaternion.Euler(0, 0, 1 * mapCamera.transform.eulerAngles.y);
-            vector3 = rotation * vector3;
-
-            vector3.x *= self.ScaleRateX;
-            vector3.y *= self.ScaleRateY;
-            return vector3;
+        private static void SetMapPoint(this DlgMapBig self, RectTransform marker, Vector2 mapPosition)
+        {
+            // A single anchor tracks the map position while the marker keeps its own size.
+            Vector2 anchor = new Vector2(mapPosition.x / self.MapBaseSize.x + 0.5f, mapPosition.y / self.MapBaseSize.y + 0.5f);
+            marker.anchorMin = anchor;
+            marker.anchorMax = anchor;
+            marker.anchoredPosition = Vector2.zero;
         }
 
         public static void OnBtn_CloseButton(this DlgMapBig self)
@@ -652,9 +703,9 @@ namespace ET.Client
 
         public static void OnMainHeroMove(this DlgMapBig self)
         {
-            Vector3 vector3 = UnitHelper.GetMyUnitFromClientScene(self.Root()).Position;
-            Vector3 vector31 = new Vector3(vector3.x, vector3.z, 0f);
-            self.View.EG_mainPostionRectTransform.transform.localPosition = self.GetWordToUIPositon(vector31);
+            Vector3 position = UnitHelper.GetMyUnitFromClientScene(self.Root()).Position;
+            Vector2 mapPosition = self.WorldToMapPosition(new Vector2(position.x, position.z));
+            self.SetMapPoint(self.View.EG_mainPostionRectTransform, mapPosition);
 
             self.UpdatePathPoint();
         }
@@ -668,8 +719,7 @@ namespace ET.Client
 
             GameObject go = UnityEngine.Object.Instantiate(self.View.EG_pathPointRectTransform.gameObject,
                 self.View.EG_pathPointRectTransform.transform.parent, true);
-            go.SetActive(true);
-            go.transform.localScale = Vector3.one;
+            go.transform.localScale = Vector3.one * 2f;
             self.PathPointList.Add(go);
             return go;
         }
@@ -720,32 +770,28 @@ namespace ET.Client
 
             target = self.GeneratePointsAtInterval(target, 1f);// 点的间距
 
-            Vector3 lastVector = new Vector3(-1000, -1000, 0);
+            Vector2 lastMapPosition = default;
             int showNumber = 0;
             for (int i = target.Count - 1; i >= 0; i--)
             {
-                Vector3 temp = target[i];
-                Vector3 vector31 = new Vector3(temp.x, temp.z, 0f);
-                vector31 = self.GetWordToUIPositon(vector31);
-
-                if (Vector3.Distance(vector31, lastVector) > 20f)
+                Vector3 position = target[i];
+                Vector2 mapPosition = self.WorldToMapPosition(new Vector2(position.x, position.z));
+                if (showNumber > 0 && Vector2.Distance(mapPosition, lastMapPosition) <= 20f)
                 {
-                    GameObject go = self.GetPathPointObj(showNumber);
-                    showNumber++;
-                    go.transform.localPosition = vector31;
-                    go.transform.localScale = Vector3.one * 2f;
-                    lastVector = vector31;
+                    continue;
                 }
+
+                GameObject go = self.GetPathPointObj(showNumber);
+                showNumber++;
+                self.SetMapPoint((RectTransform)go.transform, mapPosition);
+                go.SetActive(true);
+                lastMapPosition = mapPosition;
             }
 
             for (int i = showNumber; i < self.PathPointList.Count; i++)
             {
-                self.PathPointList[i].transform.localPosition = self.InvisiblePosition;
+                self.PathPointList[i].SetActive(false);
             }
-        }
-
-        public static void OnRawImageButton(this DlgMapBig self)
-        {
         }
     }
 }
