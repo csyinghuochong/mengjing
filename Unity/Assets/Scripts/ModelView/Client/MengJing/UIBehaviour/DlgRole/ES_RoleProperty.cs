@@ -1,6 +1,7 @@
 ﻿
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 namespace ET.Client
 {
@@ -19,8 +20,11 @@ namespace ET.Client
 	public  class ES_RoleProperty : Entity,IAwake<Transform>,IDestroy,IUILogic
 	{
 		public int PropertyType;
-		public Dictionary<int, EntityRef<Scroll_Item_RolePropertyTeShuItem>> ScrollItemRolePropertyTeShuItems;
-		public Dictionary<int, EntityRef<Scroll_Item_RolePropertyBaseItem>> ScrollItemRolePropertyBaseItems;
+		public EventTrigger PropertyHintItem;
+		public PointerEventData PropertyHintPointer;
+		public ETCancellationToken PropertyHintCancellation;
+		public List<EntityRef<Scroll_Item_RolePropertyTeShuItem>> RolePropertyTeShuItems = new();
+		public List<EntityRef<Scroll_Item_RolePropertyBaseItem>> RolePropertyBaseItems = new();
 		public List<ShowPropertyList> ShowPropertyList_Base = new();
 		public List<ShowPropertyList> ShowPropertyList_TeShu = new();
 		public List<ShowPropertyList> ShowPropertyList_KangXing = new();
@@ -149,7 +153,7 @@ namespace ET.Client
      		}
      	}
 
-		public UnityEngine.UI.LoopVerticalScrollRect E_RolePropertyBaseItemsLoopVerticalScrollRect
+		public UnityEngine.UI.ScrollRect E_RolePropertyBaseItemsScrollRect
      	{
      		get
      		{
@@ -158,11 +162,11 @@ namespace ET.Client
      				Log.Error("uiTransform is null.");
      				return null;
      			}
-     			if( this.m_E_RolePropertyBaseItemsLoopVerticalScrollRect == null )
+     			if( this.m_E_RolePropertyBaseItemsScrollRect == null )
      			{
-		    		this.m_E_RolePropertyBaseItemsLoopVerticalScrollRect = UIFindHelper.FindDeepChild<UnityEngine.UI.LoopVerticalScrollRect>(this.uiTransform.gameObject,"Right/EG_AttributeNode/E_RolePropertyBaseItems");
+		    		this.m_E_RolePropertyBaseItemsScrollRect = UIFindHelper.FindDeepChild<UnityEngine.UI.ScrollRect>(this.uiTransform.gameObject,"Right/EG_AttributeNode/E_RolePropertyBaseItems");
      			}
-     			return this.m_E_RolePropertyBaseItemsLoopVerticalScrollRect;
+     			return this.m_E_RolePropertyBaseItemsScrollRect;
      		}
      	}
 
@@ -183,7 +187,7 @@ namespace ET.Client
      		}
      	}
 
-		public UnityEngine.UI.LoopVerticalScrollRect E_RolePropertyTeShuItemsLoopVerticalScrollRect
+		public UnityEngine.UI.ScrollRect E_RolePropertyTeShuItemsScrollRect
      	{
      		get
      		{
@@ -192,11 +196,11 @@ namespace ET.Client
      				Log.Error("uiTransform is null.");
      				return null;
      			}
-     			if( this.m_E_RolePropertyTeShuItemsLoopVerticalScrollRect == null )
+     			if( this.m_E_RolePropertyTeShuItemsScrollRect == null )
      			{
-		    		this.m_E_RolePropertyTeShuItemsLoopVerticalScrollRect = UIFindHelper.FindDeepChild<UnityEngine.UI.LoopVerticalScrollRect>(this.uiTransform.gameObject,"Right/EG_AttributeNode/E_RolePropertyTeShuItems");
+		    		this.m_E_RolePropertyTeShuItemsScrollRect = UIFindHelper.FindDeepChild<UnityEngine.UI.ScrollRect>(this.uiTransform.gameObject,"Right/EG_AttributeNode/E_RolePropertyTeShuItems");
      			}
-     			return this.m_E_RolePropertyTeShuItemsLoopVerticalScrollRect;
+     			return this.m_E_RolePropertyTeShuItemsScrollRect;
      		}
      	}
 
@@ -1020,9 +1024,9 @@ namespace ET.Client
 			this.m_E_BaoShiDuTextText = null;
 			this.m_E_BtnItemTypeSetToggleGroup = null;
 			this.m_E_RolePropertyBaseItemsImage = null;
-			this.m_E_RolePropertyBaseItemsLoopVerticalScrollRect = null;
+			this.m_E_RolePropertyBaseItemsScrollRect = null;
 			this.m_E_RolePropertyTeShuItemsImage = null;
-			this.m_E_RolePropertyTeShuItemsLoopVerticalScrollRect = null;
+			this.m_E_RolePropertyTeShuItemsScrollRect = null;
 			this.m_E_LuckExplainButton = null;
 			this.m_E_LuckExplainImage = null;
 			this.m_E_AddPointButton = null;
@@ -1080,9 +1084,9 @@ namespace ET.Client
 		private UnityEngine.UI.Text m_E_BaoShiDuTextText = null;
 		private UnityEngine.UI.ToggleGroup m_E_BtnItemTypeSetToggleGroup = null;
 		private UnityEngine.UI.Image m_E_RolePropertyBaseItemsImage = null;
-		private UnityEngine.UI.LoopVerticalScrollRect m_E_RolePropertyBaseItemsLoopVerticalScrollRect = null;
+		private UnityEngine.UI.ScrollRect m_E_RolePropertyBaseItemsScrollRect = null;
 		private UnityEngine.UI.Image m_E_RolePropertyTeShuItemsImage = null;
-		private UnityEngine.UI.LoopVerticalScrollRect m_E_RolePropertyTeShuItemsLoopVerticalScrollRect = null;
+		private UnityEngine.UI.ScrollRect m_E_RolePropertyTeShuItemsScrollRect = null;
 		private UnityEngine.UI.Button m_E_LuckExplainButton = null;
 		private UnityEngine.UI.Image m_E_LuckExplainImage = null;
 		private UnityEngine.UI.Button m_E_AddPointButton = null;

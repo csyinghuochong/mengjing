@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 namespace ET.Client
 {
@@ -11,13 +12,15 @@ namespace ET.Client
     [FriendOfAttribute(typeof(ES_RoleProperty))]
     public static partial class ES_RolePropertySystem
     {
+        private const string BasePropertyItemPrefabPath = "Assets/Bundles/UI/Item/Item_RolePropertyBaseItem.prefab";
+        private const string SpecialPropertyItemPrefabPath = "Assets/Bundles/UI/Item/Item_RolePropertyTeShuItem.prefab";
+        private const float PropertyHintHoldSeconds = 0.5f;
+
         [EntitySystem]
         private static void Awake(this ES_RoleProperty self, Transform transform)
         {
             self.uiTransform = transform;
 
-            self.E_RolePropertyTeShuItemsLoopVerticalScrollRect.AddItemRefreshListener(self.OnRolePropertyTeShuItemsRefresh);
-            self.E_RolePropertyBaseItemsLoopVerticalScrollRect.AddItemRefreshListener(self.OnRolePropertyBaseItemsRefresh);
             self.E_AddPointButton.AddListener(self.OnAddPointButton);
 
             self.E_Add_LiLiangEventTrigger.RegisterEvent(EventTriggerType.PointerDown, (pdata) => { self.PointerDown_AddNum(0).Coroutine(); });
@@ -68,6 +71,7 @@ namespace ET.Client
         [EntitySystem]
         private static void Destroy(this ES_RoleProperty self)
         {
+            self.CancelPropertyHint();
             ReddotViewComponent redPointComponent = self.Root().GetComponent<ReddotViewComponent>();
             redPointComponent?.UnRegisterReddot(ReddotType.RolePoint, self.Reddot_RolePoint);
 
@@ -95,6 +99,7 @@ namespace ET.Client
 
         private static void OnItemTypeSet(this ES_RoleProperty self, int index)
         {
+            self.CancelPropertyHint();
             if (index == 0)
             {
                 self.ShowPropertyLists = self.ShowPropertyList_Base;
@@ -115,37 +120,154 @@ namespace ET.Client
 
         private static void OnAddPointButton(this ES_RoleProperty self)
         {
+            self.CancelPropertyHint();
             self.EG_AttributeNodeRectTransform.gameObject.SetActive(false);
             self.EG_RoleAddPointRectTransform.gameObject.SetActive(true);
             self.InitAddProperty();
         }
 
-        private static void OnRolePropertyTeShuItemsRefresh(this ES_RoleProperty self, Transform transform, int index)
+        private static void EnsurePropertyItems<T>(this ES_RoleProperty self, List<EntityRef<T>> items, RectTransform content, string prefabPath)
+                where T : Entity, IAwake, IUIScrollItem<T>
         {
-            foreach (Scroll_Item_RolePropertyTeShuItem item in self.ScrollItemRolePropertyTeShuItems.Values)
+            int count = self.ShowPropertyLists.Count;
+            if (items.Count >= count)
             {
-                if (item.uiTransform == transform)
-                {
-                    item.uiTransform = null;
-                }
+                return;
             }
-            
-            Scroll_Item_RolePropertyTeShuItem scrollItemRolePropertyTeShuItem = self.ScrollItemRolePropertyTeShuItems[index].BindTrans(transform);
-            scrollItemRolePropertyTeShuItem.Refresh(self.ShowPropertyLists[index], index);
+
+            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(prefabPath);
+            for (int i = items.Count; i < count; i++)
+            {
+                GameObject go = UnityEngine.Object.Instantiate(prefab, content, false);
+                T item = self.AddChild<T>();
+                item.BindTrans(go.transform);
+                items.Add(item);
+            }
         }
 
-        private static void OnRolePropertyBaseItemsRefresh(this ES_RoleProperty self, Transform transform, int index)
+        private static void RefreshBasePropertyItems(this ES_RoleProperty self, ScrollRect scrollRect)
         {
-            foreach (Scroll_Item_RolePropertyBaseItem item in self.ScrollItemRolePropertyBaseItems.Values)
+            self.EnsurePropertyItems(self.RolePropertyBaseItems, scrollRect.content, BasePropertyItemPrefabPath);
+            for (int i = 0; i < self.RolePropertyBaseItems.Count; i++)
             {
-                if (item.uiTransform == transform)
+                Scroll_Item_RolePropertyBaseItem item = self.RolePropertyBaseItems[i];
+                bool visible = i < self.ShowPropertyLists.Count;
+                item.uiTransform.gameObject.SetActive(visible);
+                if (visible)
                 {
-                    item.uiTransform = null;
+                    ShowPropertyList property = self.ShowPropertyLists[i];
+                    item.Refresh(property);
+                    self.BindPropertyHint(item.E_HintEventTrigger, scrollRect, property);
                 }
             }
-            
-            Scroll_Item_RolePropertyBaseItem scrollItemRolePropertyBaseItem = self.ScrollItemRolePropertyBaseItems[index].BindTrans(transform);
-            scrollItemRolePropertyBaseItem.Refresh(self.ShowPropertyLists[index]);
+        }
+
+        private static void RefreshSpecialPropertyItems(this ES_RoleProperty self, ScrollRect scrollRect)
+        {
+            self.EnsurePropertyItems(self.RolePropertyTeShuItems, scrollRect.content, SpecialPropertyItemPrefabPath);
+            for (int i = 0; i < self.RolePropertyTeShuItems.Count; i++)
+            {
+                Scroll_Item_RolePropertyTeShuItem item = self.RolePropertyTeShuItems[i];
+                bool visible = i < self.ShowPropertyLists.Count;
+                item.uiTransform.gameObject.SetActive(visible);
+                if (visible)
+                {
+                    ShowPropertyList property = self.ShowPropertyLists[i];
+                    item.Refresh(property, i);
+                    self.BindPropertyHint(item.E_HintEventTrigger, scrollRect, property);
+                }
+            }
+        }
+
+        private static void BindPropertyHint(this ES_RoleProperty self, EventTrigger item, ScrollRect scrollRect, ShowPropertyList property)
+        {
+            if (self.PropertyHintItem == item)
+            {
+                self.CancelPropertyHint();
+            }
+
+            item.triggers.Clear();
+            item.RegisterEvent(EventTriggerType.PointerDown, data => self.ShowPropertyHintOnHold(item, property, (PointerEventData)data).Coroutine());
+            item.RegisterEvent(EventTriggerType.PointerUp, data => self.ReleasePropertyHint(item, (PointerEventData)data));
+            item.RegisterEvent(EventTriggerType.PointerExit, data => self.ReleasePropertyHint(item, (PointerEventData)data));
+            item.RegisterEvent(EventTriggerType.InitializePotentialDrag, data =>
+            {
+                // 让父列表处理拖拽，开始拖动时条目会收到 PointerUp。
+                PointerEventData pointer = (PointerEventData)data;
+                pointer.pointerDrag = scrollRect.gameObject;
+                scrollRect.OnInitializePotentialDrag(pointer);
+            });
+            item.RegisterEvent(EventTriggerType.Scroll, data =>
+            {
+                self.CancelPropertyHint();
+                scrollRect.OnScroll((PointerEventData)data);
+            });
+        }
+
+        private static async ETTask ShowPropertyHintOnHold(this ES_RoleProperty self, EventTrigger item, ShowPropertyList property, PointerEventData pointer)
+        {
+            if (self.IsDisposed || pointer.button != PointerEventData.InputButton.Left || self.PropertyHintPointer != null)
+            {
+                return;
+            }
+
+            TimerComponent timer = self.Root().GetComponent<TimerComponent>();
+            ETCancellationToken cancellation = new();
+            self.PropertyHintCancellation = cancellation;
+            self.PropertyHintItem = item;
+            self.PropertyHintPointer = pointer;
+            float showAt = Time.unscaledTime + PropertyHintHoldSeconds;
+            bool shown = false;
+            try
+            {
+                while (!cancellation.IsDispose() && item != null && item.isActiveAndEnabled)
+                {
+                    if (!shown && Time.unscaledTime >= showAt)
+                    {
+                        UIComponent ui = self.Root().GetComponent<UIComponent>();
+                        ui.ShowWindow(WindowID.WindowID_PropertyHint);
+                        ui.GetDlgLogic<DlgPropertyHint>().OnUpdateData(pointer.position, property.Name, property.NumericType);
+                        shown = true;
+                    }
+
+                    await timer.WaitFrameAsync(cancellation);
+                }
+            }
+            finally
+            {
+                if (!cancellation.IsDispose())
+                {
+                    self.CancelPropertyHint();
+                }
+            }
+        }
+
+        private static void ReleasePropertyHint(this ES_RoleProperty self, EventTrigger item, PointerEventData pointer)
+        {
+            if (self.PropertyHintItem == item && self.PropertyHintPointer == pointer)
+            {
+                self.CancelPropertyHint();
+            }
+        }
+
+        private static void CancelPropertyHint(this ES_RoleProperty self)
+        {
+            ETCancellationToken cancellation = self.PropertyHintCancellation;
+            if (cancellation == null)
+            {
+                return;
+            }
+
+            self.PropertyHintCancellation = null;
+            self.PropertyHintItem = null;
+            self.PropertyHintPointer = null;
+            cancellation.Cancel();
+
+            UIComponent ui = self.Root().GetComponent<UIComponent>();
+            if (ui != null && ui.IsWindowVisible(WindowID.WindowID_PropertyHint))
+            {
+                ui.HideWindow(WindowID.WindowID_PropertyHint);
+            }
         }
 
         private static ShowPropertyList AddShowProperList(this ES_RoleProperty self, int numericType, string name, string iconID, int type)
@@ -232,22 +354,24 @@ namespace ET.Client
             self.E_BaoShiDuImgImage.fillAmount = (float)userInfoComponentC.UserInfo.Vitality / unit.GetMaxHuoLi(skillNumber);
             self.E_BaoShiDuTextText.text = string.Format("{0}/{1}", userInfoComponentC.UserInfo.Vitality, unit.GetMaxHuoLi(skillNumber));
 
-            if (self.PropertyType == 0)
-            {
-                self.E_RolePropertyBaseItemsLoopVerticalScrollRect.gameObject.SetActive(true);
-                self.E_RolePropertyTeShuItemsLoopVerticalScrollRect.gameObject.SetActive(false);
+            ScrollRect baseItems = self.E_RolePropertyBaseItemsScrollRect;
+            ScrollRect specialItems = self.E_RolePropertyTeShuItemsScrollRect;
+            bool showBaseItems = self.PropertyType == 0;
+            baseItems.gameObject.SetActive(showBaseItems);
+            specialItems.gameObject.SetActive(!showBaseItems);
 
-                self.AddUIScrollItems(ref self.ScrollItemRolePropertyBaseItems, self.ShowPropertyLists.Count);
-                self.E_RolePropertyBaseItemsLoopVerticalScrollRect.SetVisible(true, self.ShowPropertyLists.Count, true);
+            if (showBaseItems)
+            {
+                self.RefreshBasePropertyItems(baseItems);
             }
             else
             {
-                self.E_RolePropertyBaseItemsLoopVerticalScrollRect.gameObject.SetActive(false);
-                self.E_RolePropertyTeShuItemsLoopVerticalScrollRect.gameObject.SetActive(true);
-
-                self.AddUIScrollItems(ref self.ScrollItemRolePropertyTeShuItems, self.ShowPropertyLists.Count);
-                self.E_RolePropertyTeShuItemsLoopVerticalScrollRect.SetVisible(true, self.ShowPropertyLists.Count, true);
+                self.RefreshSpecialPropertyItems(specialItems);
             }
+
+            ScrollRect visibleItems = showBaseItems ? baseItems : specialItems;
+            visibleItems.StopMovement();
+            visibleItems.verticalNormalizedPosition = 1f;
         }
 
         #endregion

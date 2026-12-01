@@ -42,7 +42,7 @@ namespace ET.Client
                 self.E_ProTypeValueText.text = numericComponentC.GetAsLong(showPropertyList.NumericType).ToString();
             }
 
-            self.E_Image_di.gameObject.SetActive(index % 4 ==0);
+            self.E_DiImage.gameObject.SetActive(index % 4 ==0);
 
             //浮点数
             if (showPropertyList.Type == 2)

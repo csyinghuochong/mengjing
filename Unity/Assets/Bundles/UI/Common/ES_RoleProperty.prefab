@@ -4435,7 +4435,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2858913522720776955}
-  - component: {fileID: 1745318807868237759}
+  - component: {fileID: 7757053852302080018}
   - component: {fileID: 5785897369787519225}
   - component: {fileID: 1116203599291127692}
   - component: {fileID: 1851972512707210663}
@@ -4466,7 +4466,7 @@ RectTransform:
   m_AnchoredPosition: {x: -392.93, y: -146}
   m_SizeDelta: {x: 745.87, y: 550}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1745318807868237759
+--- !u!114 &7757053852302080018
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -4475,14 +4475,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 3917610209791811387}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ce71017a2903f7c4c9a699e438d0b897, type: 3}
+  m_Script: {fileID: 11500000, guid: 1aa08ab6e0800fa44ae55d278d1423e3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  prefabSource:
-    prefabName: Item_RolePropertyTeShuItem
-    poolSize: 5
-  totalCount: 0
-  reverseDirection: 0
   m_Content: {fileID: 4326123263816642081}
   m_Horizontal: 0
   m_Vertical: 1
@@ -8825,7 +8820,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8677373393160088561}
-  - component: {fileID: 6402783386704335465}
+  - component: {fileID: 3736642870466009053}
   - component: {fileID: 248908786689350277}
   - component: {fileID: 8919073339923023836}
   - component: {fileID: 6473766412330034176}
@@ -8857,7 +8852,7 @@ RectTransform:
   m_AnchoredPosition: {x: -399.24957, y: -146}
   m_SizeDelta: {x: 733.2378, y: 550}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &6402783386704335465
+--- !u!114 &3736642870466009053
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8866,14 +8861,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 6916301096526285114}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ce71017a2903f7c4c9a699e438d0b897, type: 3}
+  m_Script: {fileID: 11500000, guid: 1aa08ab6e0800fa44ae55d278d1423e3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  prefabSource:
-    prefabName: Item_RolePropertyBaseItem
-    poolSize: 5
-  totalCount: 0
-  reverseDirection: 0
   m_Content: {fileID: 8897237649874626776}
   m_Horizontal: 0
   m_Vertical: 1

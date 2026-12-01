@@ -237,5 +237,6 @@ namespace ET.Client
 		WindowID_AllItem,
 		WindowID_Register,
 		WindowID_CellDungeonSettlementSelectReward,
+		WindowID_PropertyHint,
 	}
 }
