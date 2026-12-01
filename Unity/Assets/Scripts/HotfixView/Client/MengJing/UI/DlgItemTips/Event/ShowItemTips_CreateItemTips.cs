@@ -45,40 +45,29 @@ namespace ET.Client
 
             if (itemConfig.ItemType == (int)ItemTypeEnum.Equipment)
             {
-                ItemInfo haveEquip = null;
-                if (itemConfig.EquipType == 301)
+                ItemInfo equippedItem = null;
+                if (itemConfig.EquipType != 301 &&
+                    args.ItemOperateEnum is ItemOperateEnum.Bag or ItemOperateEnum.PaiMaiBuy or ItemOperateEnum.PetEquipBag)
                 {
-                    // UI uI1 = UIHelper.GetUI(args.ZoneScene, UIType.UIPet);
-                    // haveEquip = uI1 != null? uI1.GetComponent<UIPetComponent>().GetEquipBySubType(itemConfig.ItemSubType) : null;
-                }
-                else
-                {
-                    haveEquip = root.GetComponent<BagComponentC>().GetEquipBySubType(ItemLocType.ItemLocEquip, itemConfig.ItemSubType);
+                    equippedItem = root.GetComponent<BagComponentC>().GetEquipBySubType(ItemLocType.ItemLocEquip, itemConfig.ItemSubType);
                 }
 
-                await root.GetComponent<UIComponent>().ShowWindowAsync(WindowID.WindowID_EquipDuiBiTips);
-                if (haveEquip != null && (args.ItemOperateEnum == ItemOperateEnum.Bag || args.ItemOperateEnum == ItemOperateEnum.PaiMaiBuy ||
-                        args.ItemOperateEnum == ItemOperateEnum.PetEquipBag))
+                UIComponent uiComponent = root.GetComponent<UIComponent>();
+                EntityRef<UIComponent> uiRef = uiComponent;
+                EntityRef<ItemInfo> selectedRef = args.BagInfo;
+                EntityRef<ItemInfo> equippedRef = equippedItem;
+                await uiComponent.ShowWindowAsync(WindowID.WindowID_EquipDuiBiTips);
+                uiComponent = uiRef;
+                DlgEquipDuiBiTips dialog = uiComponent?.GetDlgLogic<DlgEquipDuiBiTips>(true);
+                if (dialog == null)
                 {
-                    root.GetComponent<UIComponent>().GetDlgLogic<DlgEquipDuiBiTips>()
-                            .OnUpdateDuiBiUI(haveEquip, args, itemWidth, args.ItemOperateEnum);
+                    return;
                 }
-                else if (args.BagInfo.IfJianDing == false)
-                {
-                    //鉴定后或无需鉴定的
-                    root.GetComponent<UIComponent>().GetDlgLogic<DlgEquipDuiBiTips>().OnUpdateEquipUI(args);
-                    root.GetComponent<UIComponent>().GetDlgLogic<DlgEquipDuiBiTips>().View.EG_Tips1RectTransform.GetComponent<RectTransform>()
-                                    .anchoredPosition =
-                            ReturnX(root, args, itemWidth);
-                }
-                else
-                {
-                    //显示未鉴定
-                    root.GetComponent<UIComponent>().GetDlgLogic<DlgEquipDuiBiTips>().OnUpdateAppraisalUI(args);
-                    root.GetComponent<UIComponent>().GetDlgLogic<DlgEquipDuiBiTips>().View.EG_Tips1RectTransform.GetComponent<RectTransform>()
-                                    .anchoredPosition =
-                            ReturnX(root, args, itemWidth);
-                }
+
+                args.BagInfo = selectedRef;
+                equippedItem = equippedRef;
+                Vector2 singleTipPosition = equippedItem == null ? ReturnX(root, args, itemWidth) : Vector2.zero;
+                dialog.UpdateTips(args, equippedItem, itemWidth, singleTipPosition);
             }
             else
             {

@@ -1,4 +1,3 @@
-using System;
 using UnityEngine;
 
 namespace ET.Client
@@ -8,6 +7,9 @@ namespace ET.Client
     [FriendOf(typeof(DlgEquipDuiBiTips))]
     public static class DlgEquipDuiBiTipsSystem
     {
+        private const string EquipTipsPrefabPath = "Assets/Bundles/UI/Common/ES_EquipTips.prefab";
+        private const string AppraisalTipsPrefabPath = "Assets/Bundles/UI/Common/ES_ItemAppraisalTips.prefab";
+
         public static void RegisterUIEvent(this DlgEquipDuiBiTips self)
         {
             self.View.E_CloseButton.AddListener(self.OnCloseButton);
@@ -22,101 +24,134 @@ namespace ET.Client
             self.Root().GetComponent<UIComponent>().CloseWindow(WindowID.WindowID_EquipDuiBiTips);
         }
 
-        public static void OnUpdateEquipUI(this DlgEquipDuiBiTips self, ShowItemTips args)
+        public static void UpdateTips(this DlgEquipDuiBiTips self, ShowItemTips args, ItemInfo equippedItem, int width,
+        Vector2 singleTipPosition)
         {
-            self.View.ES_EquipTips_1.uiTransform.gameObject.SetActive(true);
-            self.View.ES_EquipTips_1.RefreshInfo(args.BagInfo, args.ItemOperateEnum, args.CurrentHouse, 0, args.EquipList);
+            if (args.BagInfo == null)
+            {
+                self.OnCloseButton();
+                return;
+            }
+
+            bool compare = equippedItem != null;
+            bool needsAppraisal = args.BagInfo.IfJianDing;
+            ResourcesLoaderComponent loader = self.Root().GetComponent<ResourcesLoaderComponent>();
+
+            string path = needsAppraisal ? AppraisalTipsPrefabPath : EquipTipsPrefabPath;
+            GameObject selectedPrefab = LoadTipPrefab(loader, path);
+            GameObject equippedPrefab = selectedPrefab;
+            if (selectedPrefab != null && compare && needsAppraisal)
+            {
+                equippedPrefab = LoadTipPrefab(loader, EquipTipsPrefabPath);
+            }
+
+            if (selectedPrefab == null || equippedPrefab == null)
+            {
+                self.OnCloseButton();
+                return;
+            }
+
+            DestroyTip(self.FirstTip);
+            DestroyTip(self.SecondTip);
+            self.FirstTip = null;
+            self.SecondTip = null;
+
+            RectTransform firstSlot = self.View.EG_Tips1RectTransform;
+            if (!compare)
+            {
+                self.FirstTip = self.CreateSelectedTip(firstSlot, selectedPrefab, args, needsAppraisal).Tip;
+                firstSlot.anchoredPosition = singleTipPosition;
+                return;
+            }
+
+            (Entity firstTip, float firstHeight) = self.CreateEquipTip(firstSlot, equippedPrefab, equippedItem, ItemOperateEnum.None, args);
+            self.FirstTip = firstTip;
+            (Entity secondTip, float secondHeight) = self.CreateSelectedTip(self.View.EG_Tips2RectTransform, selectedPrefab, args, needsAppraisal);
+            self.SecondTip = secondTip;
+            self.PositionComparisonTips(args, width, firstHeight, secondHeight);
         }
 
-        public static void OnUpdateAppraisalUI(this DlgEquipDuiBiTips self, ShowItemTips args)
+        private static GameObject LoadTipPrefab(ResourcesLoaderComponent loader, string path)
         {
-            self.View.ES_ItemAppraisalTips_1.uiTransform.gameObject.SetActive(true);
-            self.View.ES_ItemAppraisalTips_1.RefreshInfo(args.BagInfo, args.ItemOperateEnum, args.CurrentHouse);
+            GameObject prefab = loader.LoadAssetSync<GameObject>(path);
+            if (prefab == null)
+            {
+                loader.UnLoadAsset(path);
+                Log.Error($"装备提示预制体加载失败：{path}");
+            }
+
+            return prefab;
         }
 
-        public static void OnUpdateDuiBiUI(this DlgEquipDuiBiTips self, ItemInfo bagInfo_1, ShowItemTips args, int weight,
-        ItemOperateEnum itemOperateEnum)
+        private static (Entity Tip, float Height) CreateSelectedTip(this DlgEquipDuiBiTips self, RectTransform parent, GameObject prefab,
+        ShowItemTips args, bool needsAppraisal)
         {
-            float height_1 = 0;
-            float height_2 = 0;
-            ItemInfo bagInfo_2 = args.BagInfo;
+            if (!needsAppraisal)
+            {
+                return self.CreateEquipTip(parent, prefab, args.BagInfo, args.ItemOperateEnum, args);
+            }
 
-            height_1 = self.View.ES_EquipTips_1.E_BackImage.GetComponent<RectTransform>().sizeDelta.y;
-            self.View.ES_EquipTips_1.RefreshInfo(bagInfo_1, ItemOperateEnum.None, args.CurrentHouse, 0, args.EquipList);
-            self.View.ES_EquipTips_1.uiTransform.gameObject.SetActive(true);
-            float exceedWidth = self.View.ES_EquipTips_1.ExceedWidth;
-            if (bagInfo_2.IfJianDing == false)
+            GameObject go = UnityEngine.Object.Instantiate(prefab, parent, false);
+            ES_ItemAppraisalTips tip = self.View.AddChild<ES_ItemAppraisalTips, Transform>(go.transform);
+            float height = tip.E_BackImage.rectTransform.sizeDelta.y;
+            tip.RefreshInfo(args.BagInfo, args.ItemOperateEnum, args.CurrentHouse);
+            return (tip, height);
+        }
+
+        private static (Entity Tip, float Height) CreateEquipTip(this DlgEquipDuiBiTips self, RectTransform parent, GameObject prefab,
+        ItemInfo item, ItemOperateEnum operation, ShowItemTips args)
+        {
+            GameObject go = UnityEngine.Object.Instantiate(prefab, parent, false);
+            ES_EquipTips tip = self.View.AddChild<ES_EquipTips, Transform>(go.transform);
+            float height = tip.E_BackImage.rectTransform.sizeDelta.y;
+            tip.RefreshInfo(item, operation, args.CurrentHouse, 0, args.EquipList);
+            return (tip, height);
+        }
+
+        private static void DestroyTip(Entity tip)
+        {
+            Transform transform = tip switch
             {
-                height_2 = self.View.ES_EquipTips_2.E_BackImage.GetComponent<RectTransform>().sizeDelta.y;
-                self.View.ES_EquipTips_2.RefreshInfo(bagInfo_2, itemOperateEnum, args.CurrentHouse, 0, args.EquipList);
-                self.View.ES_EquipTips_2.uiTransform.gameObject.SetActive(true);
-                exceedWidth = Math.Max(exceedWidth,self.View.ES_EquipTips_2.ExceedWidth );
-            }
-            else
+                ES_EquipTips equipTip => equipTip.uiTransform,
+                ES_ItemAppraisalTips appraisalTip => appraisalTip.uiTransform,
+                _ => null,
+            };
+            if (transform != null)
             {
-                height_2 = self.View.ES_ItemAppraisalTips_2.E_BackImage.GetComponent<RectTransform>().sizeDelta.y;
-                self.View.ES_ItemAppraisalTips_2.RefreshInfo(bagInfo_2, itemOperateEnum, args.CurrentHouse);
-                self.View.ES_ItemAppraisalTips_2.uiTransform.gameObject.SetActive(true);
-                exceedWidth = Math.Max(exceedWidth, self.View.ES_ItemAppraisalTips_2.ExceedWidth );
+                GameObject go = transform.gameObject;
+                go.SetActive(false);
+                UnityEngine.Object.Destroy(go);
             }
-            
-            Vector2 vectorPoint;
+
+            tip?.Dispose();
+        }
+
+        private static void PositionComparisonTips(this DlgEquipDuiBiTips self, ShowItemTips args, int width, float firstHeight, float secondHeight)
+        {
             GlobalComponent globalComponent = self.Root().GetComponent<GlobalComponent>();
             RectTransform canvas = globalComponent.NormalRoot.GetComponent<RectTransform>();
             Camera uiCamera = globalComponent.UICamera.GetComponent<Camera>();
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(canvas, new Vector2(x: args.InputPoint.x, y: args.InputPoint.y), uiCamera,
-                out vectorPoint);
+            RectTransformUtility.ScreenPointToLocalPointInRectangle(canvas, new Vector2(args.InputPoint.x, args.InputPoint.y), uiCamera,
+                out Vector2 point);
 
-            if (vectorPoint.x <= 0)
+            int halfWidth = width / 2;
+            float firstX;
+            float secondX;
+            if (point.x <= 0)
             {
-                if (height_1 > height_2)
-                {
-                    vectorPoint.x += (int)(weight * 0.5);
-                    vectorPoint.y = 0f;
-                    vectorPoint.x -= 50;
-                    self.View.EG_Tips1RectTransform.GetComponent<RectTransform>().anchoredPosition = vectorPoint;
-
-                    vectorPoint.x += 50 + weight;
-                    vectorPoint.y = (height_1 - height_2) * 0.5f;
-                    self.View.EG_Tips2RectTransform.GetComponent<RectTransform>().anchoredPosition = vectorPoint;
-                }
-                else
-                {
-                    vectorPoint.x += (int)(weight * 0.5);
-                    vectorPoint.y = (height_2 - height_1) * 0.5f;
-                    vectorPoint.x -= 50;
-                    self.View.EG_Tips1RectTransform.GetComponent<RectTransform>().anchoredPosition = vectorPoint;
-
-                    vectorPoint.x += weight;
-                    vectorPoint.y = 0f;
-                    self.View.EG_Tips2RectTransform.GetComponent<RectTransform>().anchoredPosition = vectorPoint;
-                }
+                firstX = point.x + halfWidth - 50f;
+                secondX = firstX + (firstHeight > secondHeight ? width + 50 : width);
             }
             else
             {
-                if (height_1 > height_2)
-                {
-                    vectorPoint.x -= (int)(weight * 0.5);
-                    vectorPoint.y = (height_1 - height_2) * 0.5f;
-                    self.View.EG_Tips2RectTransform.GetComponent<RectTransform>().anchoredPosition = vectorPoint;
-
-                    vectorPoint.x -= (20 + weight);
-                    vectorPoint.y = 0f;
-                    vectorPoint.x -= 30;
-                    self.View.EG_Tips1RectTransform.GetComponent<RectTransform>().anchoredPosition = vectorPoint;
-                }
-                else
-                {
-                    vectorPoint.x -= (int)(weight * 0.5);
-                    vectorPoint.y = 0f;
-                    self.View.EG_Tips2RectTransform.GetComponent<RectTransform>().anchoredPosition = vectorPoint;
-
-                    vectorPoint.x -= (20 + weight);
-                    vectorPoint.y = (height_2 - height_1) * 0.5f;
-                    vectorPoint.x -= 30;
-                    self.View.EG_Tips1RectTransform.GetComponent<RectTransform>().anchoredPosition = vectorPoint;
-                }
+                secondX = point.x - halfWidth;
+                firstX = secondX - (20 + width) - 30f;
             }
+
+            float firstY = Mathf.Max(0f, (secondHeight - firstHeight) * 0.5f);
+            float secondY = Mathf.Max(0f, (firstHeight - secondHeight) * 0.5f);
+            self.View.EG_Tips1RectTransform.anchoredPosition = new Vector2(firstX, firstY);
+            self.View.EG_Tips2RectTransform.anchoredPosition = new Vector2(secondX, secondY);
         }
     }
 }
