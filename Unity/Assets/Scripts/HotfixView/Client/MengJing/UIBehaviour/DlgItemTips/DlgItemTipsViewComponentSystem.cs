@@ -1,7 +1,10 @@
-﻿namespace ET.Client
+﻿
+using UnityEngine;
+using UnityEngine.UI;
+namespace ET.Client
 {
 	[EntitySystemOf(typeof(DlgItemTipsViewComponent))]
-	[FriendOfAttribute(typeof(DlgItemTipsViewComponent))]
+	[FriendOfAttribute(typeof(ET.Client.DlgItemTipsViewComponent))]
 	public static partial class DlgItemTipsViewComponentSystem
 	{
 		[EntitySystem]

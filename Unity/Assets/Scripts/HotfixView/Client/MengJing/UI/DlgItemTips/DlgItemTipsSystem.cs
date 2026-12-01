@@ -90,9 +90,6 @@ namespace ET.Client
             string ItemIcon = itemConfig.Icon;
             sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, ItemIcon));
             self.View.E_ItemIconImage.sprite = sprite;
-            string ItemQuality = FunctionUI.ItemQualiytoPath(itemConfig.ItemQuality);
-            sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, ItemQuality));
-            self.View.E_ItemQualityImage.sprite = sprite;
 
             // 宠物蛋附灵
             if (itemType == 1 && itemSubType == 102 && self.BagInfo.FuLing == 1)
