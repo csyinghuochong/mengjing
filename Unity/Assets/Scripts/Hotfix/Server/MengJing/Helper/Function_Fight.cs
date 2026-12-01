@@ -543,7 +543,7 @@ namespace ET.Server
                 //伤害类型 物理/魔法
                 if (skillconfig.DamgeType == 2)
                 {
-                    nowdef = adfValue;
+                    nowdef = (int)(adfValue * (1 + (float)numericComponentDefend.GetAsInt(NumericType.Now_HuJiaAddPro)));
                 }
 
                 //技能加成
@@ -758,19 +758,19 @@ namespace ET.Server
                 //伤害加成
                 damge = (long)((float)damge * (1 + numericComponentAttack.GetAsFloat(NumericType.Now_DamgeAddPro) - numericComponentDefend.GetAsFloat(NumericType.Now_DamgeSubPro)));
 
-                //物理伤害
+                //物理伤害/普攻伤害
                 if (skillconfig.DamgeType == 1)
                 {
                     damgePro = damgePro + numericComponentAttack.GetAsFloat(NumericType.Now_ActDamgeAddPro) - numericComponentDefend.GetAsFloat(NumericType.Now_ActDamgeSubPro);
                     if (ifMonsterBoss_Act && petfuben ==  false)
                     {
-                        damgePro += numericComponentAttack.GetAsFloat(NumericType.Now_ActBossPro);
+                        damgePro += numericComponentAttack.GetAsFloat(NumericType.Now_ActBossPro) + numericComponentAttack.GetAsFloat(NumericType.Now_ActBossAddDamgePro);
                         damge += numericComponentAttack.GetAsInt(NumericType.Now_ActBossAddDamge);
                     }
 
                     if (ifMonsterBoss_Def)
                     {
-                        damgePro -= numericComponentAttack.GetAsFloat(NumericType.Now_ActBossSubPro);
+                        damgePro -= (numericComponentAttack.GetAsFloat(NumericType.Now_ActBossSubPro) + numericComponentAttack.GetAsFloat(NumericType.Now_ActBossAddSubPro));
                     }
 
                     //物穿怪物加成
@@ -794,19 +794,25 @@ namespace ET.Server
 
                     if (ifMonsterBoss_Act && petfuben == false)
                     {
-                        damgePro += numericComponentAttack.GetAsFloat(NumericType.Now_MageBossPro);
+                        damgePro += numericComponentAttack.GetAsFloat(NumericType.Now_MageBossPro) + numericComponentAttack.GetAsFloat(NumericType.Now_ActBossAddDamgePro);
                         damge += numericComponentAttack.GetAsInt(NumericType.Now_ActBossAddDamge);
                     }
 
                     if (ifMonsterBoss_Def)
                     {
-                        damgePro -= numericComponentAttack.GetAsFloat(NumericType.Now_MageBossSubPro);
+                        damgePro -= (numericComponentAttack.GetAsFloat(NumericType.Now_MageBossSubPro) + numericComponentAttack.GetAsFloat(NumericType.Now_ActBossAddSubPro));
                     }
 
                     //魔穿怪物加成
                     if (defendUnit.Type == UnitType.Monster)
                     {
                         damgePro += numericComponentAttack.GetAsFloat(NumericType.Now_HuShiMagePro);
+                    }
+
+                    //触发技能抵抗,伤害降低50%
+                    float skillresistpro = numericComponentAttack.GetAsFloat(NumericType.Now_SkillResistPro);
+                    if (RandomHelper.RandFloat01() < skillresistpro) {
+                        damgePro = (int)(damgePro * 0.5f);
                     }
                 }
 
@@ -983,7 +989,7 @@ namespace ET.Server
                 {
 
                     actDamgeValue -= (int)(actDamgeValue * 0.4f);
-                    damgePro -= numericComponentDefend.GetAsFloat(NumericType.Now_PlayerAllDamgeSubPro);
+                    damgePro -= (numericComponentAttack.GetAsFloat(NumericType.Now_PlayerAllDamgePro) - numericComponentDefend.GetAsFloat(NumericType.Now_PlayerAllDamgeSubPro));
 
                     //damgePro -= 0.5f;
                     //玩家之间PK伤害降低,普通攻击降低40%,技能伤害降低30%
@@ -1146,6 +1152,16 @@ namespace ET.Server
                         if (RandomHelper.RandFloat01() < miaoshaPro)
                         {
                             damge += numericComponentDefend.GetAsInt(NumericType.Now_Hp);
+                        }
+                    }
+
+                    //触发附加终结伤害
+                    if (defHpPro <= 0.3f)
+                    {
+                        float zhongjiePro = numericComponentAttack.GetAsFloat(NumericType.Now_ZhongJieAddPro);
+                        if (zhongjiePro > 0)
+                        {
+                            damge += (int)(zhongjiePro * damge);
                         }
                     }
 

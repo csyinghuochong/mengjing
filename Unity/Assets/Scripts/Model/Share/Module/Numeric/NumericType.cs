@@ -542,28 +542,28 @@
         public const int Extra_Buff_Res_Add = Now_Res * 100 + 11;            //属性Buff附加加法
         public const int Extra_Buff_Res_Mul = Now_Res * 100 + 12;            //属性Buff附加乘法
 
-        public const int Now_ActDamgeAddPro = 2005;          //当前物理伤害加成
+        public const int Now_ActDamgeAddPro = 2005;          //当前普攻伤害加成
         public const int Base_ActDamgeAddPro_Base = Now_ActDamgeAddPro * 100 + 1;                  //属性累加
         public const int Base_ActDamgeAddPro_Mul = Now_ActDamgeAddPro * 100 + 2;                   //属性乘法
         public const int Base_ActDamgeAddPro_Add = Now_ActDamgeAddPro * 100 + 3;                   //属性附加
         public const int Extra_Buff_ActDamgeAddPro_Add = Now_ActDamgeAddPro * 100 + 11;            //属性Buff附加加法
         public const int Extra_Buff_ActDamgeAddPro_Mul = Now_ActDamgeAddPro * 100 + 12;            //属性Buff附加乘法
 
-        public const int Now_MageDamgeAddPro = 2006;          //当前魔法伤害加成
+        public const int Now_MageDamgeAddPro = 2006;          //当前技能伤害加成
         public const int Base_MageDamgeAddPro_Base = Now_MageDamgeAddPro * 100 + 1;                  //属性累加
         public const int Base_MageAddPro_Mul = Now_MageDamgeAddPro * 100 + 2;                        //属性乘法
         public const int Base_MageDamgeAddPro_Add = Now_MageDamgeAddPro * 100 + 3;                   //属性附加
         public const int Extra_Buff_MageDamgeAddPro_Add = Now_MageDamgeAddPro * 100 + 11;            //属性Buff附加加法
         public const int Extra_Buff_MageDamgeAddPro_Mul = Now_MageDamgeAddPro * 100 + 12;            //属性Buff附加乘法
 
-        public const int Now_ActDamgeSubPro = 2007;          //当前物理伤害减免
+        public const int Now_ActDamgeSubPro = 2007;          //当前普攻伤害减免
         public const int Base_ActDamgeSubPro_Base = Now_ActDamgeSubPro * 100 + 1;                  //属性累加
         public const int Base_ActDamgeSubPro_Mul = Now_ActDamgeSubPro * 100 + 2;                   //属性乘法
         public const int Base_ActDamgeSubPro_Add = Now_ActDamgeSubPro * 100 + 3;                   //属性附加
         public const int Extra_Buff_ActDamgeSubPro_Add = Now_ActDamgeSubPro * 100 + 11;            //属性Buff附加加法
         public const int Extra_Buff_ActDamgeSubPro_Mul = Now_ActDamgeSubPro * 100 + 12;            //属性Buff附加乘法
 
-        public const int Now_MageDamgeSubPro = 2008;          //当前魔法伤害减免
+        public const int Now_MageDamgeSubPro = 2008;          //当前技能伤害减免
         public const int Base_MageDamgeSubPro_Base = Now_MageDamgeSubPro * 100 + 1;                  //属性累加
         public const int Base_MageDamgeSubPro_Mul = Now_MageDamgeSubPro * 100 + 2;                   //属性乘法
         public const int Base_MageDamgeSubPro_Add = Now_MageDamgeSubPro * 100 + 3;                   //属性附加
@@ -694,21 +694,20 @@
         public const int Extra_Buff_MageBossSubPro_Add = Now_MageBossSubPro * 100 + 11;            //属性Buff附加加法
         public const int Extra_Buff_MageBossSubPro_Mul = Now_MageBossSubPro * 100 + 12;            //属性Buff附加乘法
 
-        /*
-        public const int Now_PetDamgeAddPro = 2034;          //当前宠物攻击加成
-        public const int Base_PetDamgeAddPro_Base = Now_PetDamgeAddPro * 100 + 1;                  //属性累加
-        public const int Base_PetDamgeAddPro_Mul = Now_PetDamgeAddPro * 100 + 2;                   //属性乘法
-        public const int Base_PetDamgeAddPro_Add = Now_PetDamgeAddPro * 100 + 3;                   //属性附加
-        public const int Extra_Buff_PetDamgeAddPro_Add = Now_PetDamgeAddPro * 100 + 11;            //属性Buff附加加法
-        public const int Extra_Buff_PetDamgeAddPro_Mul = Now_PetDamgeAddPro * 100 + 12;            //属性Buff附加乘法
+        public const int Now_HuJiaAddPro = 2034;          //当前护甲加强/削弱
+        public const int Base_HuJiaAddPro_Base = Now_HuJiaAddPro * 100 + 1;              //属性累加
+        public const int Base_HuJiaAddPro_Mul = Now_HuJiaAddPro * 100 + 2;               //属性乘法
+        public const int Base_HuJiaAddPro_Add = Now_HuJiaAddPro * 100 + 3;                   //属性附加
+        public const int Extra_Buff_HuJiaAddPro_Add = Now_HuJiaAddPro * 100 + 11;            //属性Buff附加加法
+        public const int Extra_Buff_HuJiaAddPro_Mul = Now_HuJiaAddPro * 100 + 12;            //属性Buff附加乘法
 
-        public const int Now_PetDamgeSubPro = 2035;          //当前宠物受到伤害减免
-        public const int Base_PetDamgeSubPro_Base = Now_PetDamgeSubPro * 100 + 1;                  //属性累加
-        public const int Base_PetDamgeSubPro_Mul = Now_PetDamgeSubPro * 100 + 2;                   //属性乘法
-        public const int Base_PetDamgeSubPro_Add = Now_PetDamgeSubPro * 100 + 3;                   //属性附加
-        public const int Extra_Buff_PetDamgeSubPro_Add = Now_PetDamgeSubPro * 100 + 11;            //属性Buff附加加法
-        public const int Extra_Buff_PetDamgeSubPro_Mul = Now_PetDamgeSubPro * 100 + 12;            //属性Buff附加乘法
-        */
+        public const int Now_ZhongJieAddPro = 2035;          //终结伤害
+        public const int Base_ZhongJieAddPro_Base = Now_ZhongJieAddPro * 100 + 1;              //属性累加
+        public const int Base_ZhongJieAddPro_Mul = Now_ZhongJieAddPro * 100 + 2;               //属性乘法
+        public const int Base_ZhongJieAddPro_Add = Now_ZhongJieAddPro * 100 + 3;                   //属性附加
+        public const int Extra_Buff_ZhongJieAddPro_Add = Now_ZhongJieAddPro * 100 + 11;            //属性Buff附加加法
+        public const int Extra_Buff_ZhongJieAddPro_Mul = Now_ZhongJieAddPro * 100 + 12;            //属性Buff附加乘法
+
 
         public const int Now_SkillCDTimeCostPro = 2036;          //当前技能冷却时间缩减
         public const int Base_SkillCDTimeCostPro_Base = Now_SkillCDTimeCostPro * 100 + 1;                    //属性累加
@@ -724,14 +723,6 @@
         public const int Extra_Buff_MiaoSha_Pro_Add = Now_MiaoSha_Pro * 100 + 11;            //属性Buff附加加法
         public const int Extra_Buff_MiaoSha_Pro_Mul = Now_MiaoSha_Pro * 100 + 12;            //属性Buff附加乘法
 
-        /*
-        public const int Now_SummonAddPro = 2037;          //当前召唤生物属性加成
-        public const int Base_SummonAddPro_Base = Now_SummonAddPro * 100 + 1;              //属性累加
-        public const int Base_SummonAddPro_Mul = Now_SummonAddPro * 100 + 2;               //属性乘法
-        public const int Base_SummonAddPro_Add = Now_SummonAddPro * 100 + 3;                   //属性附加
-        public const int Extra_Buff_SummonAddPro_Add = Now_SummonAddPro * 100 + 11;            //属性Buff附加加法
-        public const int Extra_Buff_SummonAddPro_Mul = Now_SummonAddPro * 100 + 12;            //属性Buff附加乘法
-        */
         public const int Now_FuHuoPro = 2038;          //当前复活几率
         public const int Base_FuHuoPro_Base = Now_FuHuoPro * 100 + 1;              //属性累加
         public const int Base_FuHuoPro_Mul = Now_FuHuoPro * 100 + 2;               //属性乘法
@@ -851,19 +842,19 @@
         public const int Extra_Buff_ShuActAddPro_Add = Now_ShuActAddPro * 100 + 11;            //属性Buff附加加法
         public const int Extra_Buff_ShuActAddPro_Mul = Now_ShuActAddPro * 100 + 12;            //属性Buff附加乘法
   
-        public const int Now_ActReboundDamgePro = 2055;          //当前攻击反弹伤害比例
+        public const int Now_ActReboundDamgePro = 2055;          //当前伤害反弹伤害比例
         public const int Base_ActReboundDamgePro_Base = Now_ActReboundDamgePro * 100 + 1;              //属性累加
         public const int Base_ActReboundDamgePro_Mul = Now_ActReboundDamgePro * 100 + 2;               //属性乘法
         public const int Base_ActReboundDamgePro_Add = Now_ActReboundDamgePro * 100 + 3;                   //属性附加
         public const int Extra_Buff_ActReboundDamgePro_Add = Now_ActReboundDamgePro * 100 + 11;            //属性Buff附加加法
         public const int Extra_Buff_ActReboundDamgePro_Mul = Now_ActReboundDamgePro * 100 + 12;            //属性Buff附加乘法
 
-        public const int Now_MageReboundDamgePro = 2056;          //当前魔法反弹伤害比例
-        public const int Base_MageReboundDamgePro_Base = Now_MageReboundDamgePro * 100 + 1;              //属性累加
-        public const int Base_MageReboundDamgePro_Mul = Now_MageReboundDamgePro * 100 + 2;               //属性乘法
-        public const int Base_MageReboundDamgePro_Add = Now_MageReboundDamgePro * 100 + 3;                   //属性附加
-        public const int Extra_Buff_MageReboundDamgePro_Add = Now_MageReboundDamgePro * 100 + 11;            //属性Buff附加加法
-        public const int Extra_Buff_MageReboundDamgePro_Mul = Now_MageReboundDamgePro * 100 + 12;            //属性Buff附加乘法
+        public const int Now_PlayerAllDamgePro = 2056;          //增加攻击玩家全部攻击伤害比例
+        public const int Base_PlayerAllDamgePro_Base = Now_PlayerAllDamgePro * 100 + 1;              //属性累加
+        public const int Base_PlayerAllDamgePro_Mul = Now_PlayerAllDamgePro * 100 + 2;               //属性乘法
+        public const int Base_PlayerAllDamgePro_Add = Now_PlayerAllDamgePro * 100 + 3;                   //属性附加
+        public const int Extra_Buff_PlayerAllDamgePro_Add = Now_PlayerAllDamgePro * 100 + 11;            //属性Buff附加加法
+        public const int Extra_Buff_PlayerAllDamgePro_Mul = Now_PlayerAllDamgePro * 100 + 12;            //属性Buff附加乘法
 
         public const int Now_PlayerActDamgeSubPro = 2057;          //降低受到玩家普通攻击伤害比例
         public const int Base_PlayerActDamgeSubPro_Base = Now_PlayerActDamgeSubPro * 100 + 1;              //属性累加
@@ -955,6 +946,34 @@
         public const int Base_GongActAddPro_Add = Now_GongActAddPro * 100 + 3;                   //属性附加
         public const int Extra_Buff_GongActAddPro_Add = Now_GongActAddPro * 100 + 11;            //属性Buff附加加法
         public const int Extra_Buff_GongActAddPro_Mul = Now_GongActAddPro * 100 + 12;            //属性Buff附加乘法
+
+        public const int Now_SkillResistPro = 2072;          //技能抵抗
+        public const int Base_SkillResistPro_Base = Now_SkillResistPro * 100 + 1;                    //属性累加
+        public const int Base_SkillResistPro_Mul = Now_SkillResistPro * 100 + 2;                     //属性乘法
+        public const int Base_SkillResistPro_Add = Now_SkillResistPro * 100 + 3;                     //属性附加
+        public const int Extra_Buff_SkillResistPro_Add = Now_SkillResistPro * 100 + 11;              //属性Buff附加加法
+        public const int Extra_Buff_SkillResistPro_Mul = Now_SkillResistPro * 100 + 12;              //属性Buff附加乘法hon
+
+        public const int Now_ActBossAddDamgePro = 2073;                                                 //当前BOSS伤害加成
+        public const int Base_ActBossAddDamgePro_Base = Now_ActBossAddDamgePro * 100 + 1;                  //属性累加
+        public const int Base_ActBossAddDamgePro_Mul = Now_ActBossAddDamgePro * 100 + 2;                   //属性乘法
+        public const int Base_ActBossAddDamgePro_Add = Now_ActBossAddDamgePro * 100 + 3;                   //属性附加
+        public const int Extra_Buff_ActBossAddDamgePro_Add = Now_ActBossAddDamgePro * 100 + 11;            //属性Buff附加加法
+        public const int Extra_Buff_ActBossAddDamgePro_Mul = Now_ActBossAddDamgePro * 100 + 12;            //属性Buff附加乘法
+
+        public const int Now_ActBossAddSubPro = 2074;                                                 //当前BOSS伤害减免
+        public const int Base_ActBossAddSubPro_Base = Now_ActBossAddSubPro * 100 + 1;                  //属性累加
+        public const int Base_ActBossAddSubPro_Mul = Now_ActBossAddSubPro * 100 + 2;                   //属性乘法
+        public const int Base_ActBossAddSubPro_Add = Now_ActBossAddSubPro * 100 + 3;                   //属性附加
+        public const int Extra_Buff_ActBossAddSubPro_Add = Now_ActBossAddSubPro * 100 + 11;            //属性Buff附加加法
+        public const int Extra_Buff_ActBossAddSubPro_Mul = Now_ActBossAddSubPro * 100 + 12;            //属性Buff附加乘法
+
+        public const int Now_ReboundDamgePro = 2075;          //当前反弹伤害比例
+        public const int Base_ReboundDamgePro_Base = Now_ReboundDamgePro * 100 + 1;              //属性累加
+        public const int Base_ReboundDamgePro_Mul = Now_ReboundDamgePro * 100 + 2;               //属性乘法
+        public const int Base_ReboundDamgePro_Add = Now_ReboundDamgePro * 100 + 3;                   //属性附加
+        public const int Extra_Buff_ReboundDamgePro_Add = Now_ReboundDamgePro * 100 + 11;            //属性Buff附加加法
+        public const int Extra_Buff_ReboundDamgePro_Mul = Now_ReboundDamgePro * 100 + 12;            //属性Buff附加乘法
 
 
         //----------------抗性-------------
@@ -1123,6 +1142,14 @@
         public const int Base_PetAllDodge_Add = Now_PetAllDodge * 100 + 3;                  //属性附加
         public const int Extra_Buff_PetAllDodge_Add = Now_PetAllDodge * 100 + 11;           //属性Buff附加加法
         public const int Extra_Buff_PetAllDodge_Mul = Now_PetAllDodge * 100 + 12;           //属性Buff附加乘法
+
+        //宠物全体抗暴
+        public const int Now_PetAllRes = 2304;         //宠物全体抗暴
+        public const int Base_PetAllRes_Base = Now_PetAllRes * 100 + 1;                 //属性累加
+        public const int Base_PetAllRes_Mul = Now_PetAllRes * 100 + 2;                  //属性乘法
+        public const int Base_PetAllRes_Add = Now_PetAllRes * 100 + 3;                  //属性附加
+        public const int Extra_Buff_PetAllRes_Add = Now_PetAllRes * 100 + 11;           //属性Buff附加加法
+        public const int Extra_Buff_PetAllRes_Mul = Now_PetAllRes * 100 + 12;           //属性Buff附加乘法
 
         //宠物全体魔法攻击  提升x%
         public const int Now_PetAllMageActPro = 2310;         //宠物全体魔法攻击

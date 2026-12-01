@@ -129,6 +129,7 @@ namespace ET
 
              { (int)NumericType.Now_ActBossPro, 0.5f },
              { (int)NumericType.Now_MageBossPro, 0.5f },
+             { (int)NumericType.Now_ActBossAddDamgePro, 0.5f },
 
              { (int)NumericType.Now_Damge_Beast_Pro, 0.3f },
              { (int)NumericType.Now_Damge_Hum_Pro, 0.3f },
@@ -141,12 +142,15 @@ namespace ET
              { (int)NumericType.Now_SkillMoreDamgePro, 0.3f },
 
              { (int)NumericType.Now_ZhuanZhuPro, 0.3f },
+             { (int)NumericType.Now_ZhongJieAddPro, 0.3f },
+             
              { (int)NumericType.Now_ActSpeedPro, 1f },
 
              { (int)NumericType.Now_DaoActAddPro, 0.25f },
              { (int)NumericType.Now_JianActAddPro, 0.25f },
              { (int)NumericType.Now_FaZhangActAddPro, 0.25f },
              { (int)NumericType.Now_ShuActAddPro, 0.25f },
+             { (int)NumericType.Now_PlayerAllDamgePro, 0.3f },
 
          };
 
@@ -174,19 +178,21 @@ namespace ET
              { (int)NumericType.Now_DamgeSubPro, 1 },
 
              { (int)NumericType.Now_ActBossSubPro, 0.5f },
-             { (int)NumericType.Now_MageBossSubPro, 0.5f },
+             { (int)NumericType.Now_MageBossSubPro, 0.5f },             
+             { (int)NumericType.Now_ActBossAddSubPro, 0.5f },
 
              { (int)NumericType.Now_Resistance_Shine_Pro, 0.25f },
              { (int)NumericType.Now_Resistance_Shadow_Pro, 0.25f },
              { (int)NumericType.Now_ResistIcece_Ice_Pro, 0.25f },
              { (int)NumericType.Now_ResistFirece_Fire_Pro, 0.25f },
              { (int)NumericType.Now_ResistThunderce_Thunder_Pro, 0.25f },
+             
 
              { (int)NumericType.Now_Resistance_Beast_Pro, 0.3f },
              { (int)NumericType.Now_Resistance_Hum_Pro, 0.3f },
              { (int)NumericType.Now_Resistance_Demon_Pro, 0.3f },
 
-             { (int)NumericType.Now_MageReboundDamgePro, 0.3f },
+             //{ (int)NumericType.Now_MageReboundDamgePro, 0.3f },
              { (int)NumericType.Now_ActReboundDamgePro, 0.3f },
 
              { (int)NumericType.Now_PlayerActDamgeSubPro, 0.5f },
@@ -201,7 +207,9 @@ namespace ET
              { (int)NumericType.Now_FuHuoPro, 0.5f },
              { (int)NumericType.Now_ActDodgePro, 0.5f },
              { (int)NumericType.Now_ShenNongPro, 0.3f },
-             
+
+             { (int)NumericType.Now_HuJiaAddPro, 0.25f },
+             { (int)NumericType.Now_SkillResistPro, 0.3f },
 
          };
 
