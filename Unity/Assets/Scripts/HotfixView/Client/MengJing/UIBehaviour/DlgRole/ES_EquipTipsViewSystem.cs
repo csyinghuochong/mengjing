@@ -82,10 +82,6 @@ namespace ET.Client
             path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
             sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
             self.E_EquipIconImage.sprite = sp;
-            string qualityiconStr = FunctionUI.ItemQualiytoPath(itemConfig.ItemQuality);
-            path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconStr);
-            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
-            self.E_EquipQualityImage.sprite = sp;
 
             // 道具名字
             self.E_EquipNameText.text = itemConfig.ItemName;
@@ -317,7 +313,7 @@ namespace ET.Client
                     self.Obj_UIEquipGemHoleList[gemNumber].SetActive(gemHoles[i] != "0");
 
                     GameObject icon_item = self.Obj_UIEquipGemHoleIconList[gemNumber];
-                    GameObject icon_di = self.Obj_UIEquipGemHoleList[gemNumber].transform.Find("E_UIEquipGemHoleIcon_Di").gameObject;
+                    GameObject icon_di = self.Obj_UIEquipGemHoleList[gemNumber].transform.Find("UIEquipGemHoleIcon_Di").gameObject;
 
                     int gemid = int.Parse(gemIds[gemNumber]);
                     self.TipsShowEquipGem(icon_item, icon_di, self.Obj_UIEquipGemHoleTextList[gemNumber],
@@ -590,8 +586,7 @@ namespace ET.Client
                     SkillConfig skillconf = SkillConfigCategory.Instance.Get(int.Parse(skillID[i]));
                     string skillName = skillconf.SkillName;
                     string showHintTxt = string.Format("{0}：{1}", LanguageComponent.Instance.LoadLocalization("技能"), skillName);
-                    ItemViewHelp.ShowPropertyText(showHintTxt, "4", self.E_EquipPropertyTextText.gameObject,
-                        self.EG_EquipHintSkillSetList.gameObject);
+                    ItemViewHelp.ShowPropertyText(showHintTxt, "4", self.E_EquipPropertyTextText.gameObject, self.EG_EquipHintSkillSetListRectTransform.gameObject);
 
                     properShowNum += 1;
                 }

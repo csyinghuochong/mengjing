@@ -1703,81 +1703,6 @@ RectTransform:
   m_AnchoredPosition: {x: -239.49, y: -30.6}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!1 &139930
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 22460754}
-  - component: {fileID: 22255452}
-  - component: {fileID: 5522059074052291450}
-  m_Layer: 5
-  m_Name: E_EquipQuality
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!224 &22460754
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 139930}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 22433626}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 82, y: -102.399994}
-  m_SizeDelta: {x: 115, y: 115}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &22255452
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 139930}
-  m_CullTransparentMesh: 1
---- !u!114 &5522059074052291450
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 139930}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 572d7dc70d982c64887f1376470cba70, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &140898
 GameObject:
   m_ObjectHideFlags: 0
@@ -2382,7 +2307,6 @@ RectTransform:
   m_Children:
   - {fileID: 3253284915701262584}
   - {fileID: 5274639554264213878}
-  - {fileID: 22460754}
   - {fileID: 22429752}
   - {fileID: 22456722}
   - {fileID: 9027495710747602164}
@@ -3355,6 +3279,7 @@ GameObject:
   - component: {fileID: 22429752}
   - component: {fileID: 22295194}
   - component: {fileID: 9203384889058410813}
+  - component: {fileID: 2815501709853525463}
   m_Layer: 5
   m_Name: E_EquipIcon
   m_TagString: Untagged
@@ -3379,7 +3304,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 409, y: -127.5}
-  m_SizeDelta: {x: 135, y: 135}
+  m_SizeDelta: {x: 200, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &22295194
 CanvasRenderer:
@@ -3419,6 +3344,23 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &2815501709853525463
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 183050}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 025f064ebede0924499c79f11e4b373d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  moveTypeEnum: 2
+  moveDistance: 10
+  isLoop: 1
+  MoveToTime: 1
+  ShouldPlay: 1
 --- !u!1 &185596
 GameObject:
   m_ObjectHideFlags: 0
@@ -5268,7 +5210,7 @@ GameObject:
   - component: {fileID: 668278188397013674}
   - component: {fileID: 917529635683389766}
   m_Layer: 5
-  m_Name: E_UIEquipGemHoleIcon_Di
+  m_Name: UIEquipGemHoleIcon_Di
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5738,7 +5680,7 @@ GameObject:
   - component: {fileID: 2840538672495605617}
   - component: {fileID: 6822694388970344202}
   m_Layer: 5
-  m_Name: E_UIEquipGemHoleIcon_Di
+  m_Name: UIEquipGemHoleIcon_Di
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5963,7 +5905,7 @@ GameObject:
   - component: {fileID: 2007105904281414989}
   - component: {fileID: 7990554300515363325}
   m_Layer: 5
-  m_Name: E_UIEquipGemHoleIcon_Di
+  m_Name: UIEquipGemHoleIcon_Di
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6376,7 +6318,7 @@ GameObject:
   - component: {fileID: 3695851782267204436}
   - component: {fileID: 7625688470410542378}
   m_Layer: 5
-  m_Name: E_UIEquipGemHoleIcon_Di
+  m_Name: UIEquipGemHoleIcon_Di
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7534,7 +7476,7 @@ GameObject:
   - component: {fileID: 2127443172047836372}
   - component: {fileID: 7089772410702911858}
   m_Layer: 5
-  m_Name: E_EquipHintSkillSetList
+  m_Name: EG_EquipHintSkillSetList
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -217,12 +217,6 @@ namespace ET.Client
 
             self.E_UseButton.transform.Find("Text").GetComponent<Text>().text = itemconf.EquipType == 101 ? "开启封印" : "鉴定";
 
-            string ItemQuality = FunctionUI.ItemQualiytoPath(itemconf.ItemQuality);
-            string path3 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, ItemQuality);
-            Sprite sp3 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path3);
-
-            self.E_ItemQualityImage.sprite = sp3;
-
             string Text_ItemStory = itemconf.ItemDes;
             //显示道具描述
             int i2 = (int)((Text_ItemStory.Length) / 20) + 1;
