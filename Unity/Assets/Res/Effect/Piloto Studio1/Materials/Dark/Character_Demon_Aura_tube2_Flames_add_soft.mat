@@ -44,6 +44,8 @@ Material:
   - MOTIONVECTORS
   - TransparentDepthPrepass
   - TransparentDepthPostpass
+  - DepthOnly
+  - SHADOWCASTER
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
@@ -67,6 +69,8 @@ Material:
     - _Blend: 0
     - _Desaturate: 0
     - _DistortionIntensity: 0.5
+    - _QueueControl: 1
+    - _SrcBlend: 5
     - _USESOFTALPHA: 1
     - _UseSoftAlpha: 1
     m_Colors:

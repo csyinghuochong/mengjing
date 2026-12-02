@@ -39,9 +39,9 @@ Material:
   m_Parent: {fileID: 2100000, guid: 15b940b50202d5a43959e6a8b0f32f8e, type: 2}
   m_ModifiedSerializedProperties: 16
   m_ValidKeywords:
-  - _DISABLE_SSR_TRANSPARENT
   - _SURFACE_TYPE_TRANSPARENT
   m_InvalidKeywords:
+  - _DISABLE_SSR_TRANSPARENT
   - _USEALPHAOVERRIDE
   - _USESOFTALPHA
   - _USEUVOFFSET
@@ -58,6 +58,8 @@ Material:
   - TransparentDepthPrepass
   - TransparentDepthPostpass
   - RayTracingPrepass
+  - DepthOnly
+  - SHADOWCASTER
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
@@ -92,7 +94,9 @@ Material:
     - _Metallic: 0
     - _MetallicScale: 1
     - _OcclusionScale: 1
+    - _QueueControl: 1
     - _RenderQueueType: 4
+    - _SrcBlend: 5
     - _StencilRefDepth: 0
     - _StencilRefGBuffer: 2
     - _StencilRefMV: 32

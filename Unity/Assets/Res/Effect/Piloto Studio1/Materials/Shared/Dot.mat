@@ -33,6 +33,8 @@ Material:
   - MOTIONVECTORS
   - TransparentDepthPrepass
   - TransparentDepthPostpass
+  - DepthOnly
+  - SHADOWCASTER
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
@@ -135,7 +137,7 @@ Material:
     - _Opacity_TilingU: 1
     - _Opacity_TilingV: 1
     - _OpaqueCullMode: 2
-    - _QueueControl: -1
+    - _QueueControl: 1
     - _QueueOffset: 0
     - _ReceivesSSR: 1
     - _ReceivesSSRTransparent: 0
@@ -146,7 +148,7 @@ Material:
     - _SourceBlendRGB: 1
     - _SpeedU: 0
     - _SpeedV: 0
-    - _SrcBlend: 1
+    - _SrcBlend: 5
     - _StencilRef: 0
     - _StencilRefDepth: 1
     - _StencilRefDistortionVec: 4
