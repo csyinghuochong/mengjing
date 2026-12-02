@@ -324,7 +324,7 @@ namespace ET.Client
 
     public struct ShakeCamera
     {
-        public int ShakeCameraType;
+        public ShakeCameraType ShakeCameraType;
         public float ShakeDuration;
     }
 

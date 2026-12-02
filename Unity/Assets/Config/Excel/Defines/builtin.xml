@@ -144,7 +144,8 @@
     </enum>
 
     <enum name="ShakeCameraType" comment="镜头震动类型">
-        <var name="Type_1" value="0"/>
-        <var name="Type_2" value="1"/>
+        <var name="None" alias="" value="0"/>
+        <var name="Type_1" alias="向任意方向震动一下" value="1"/>
+        <var name="Type_2" alias="前10下震动Y轴，之后震动X轴" value="2"/>
     </enum>
 </module>

@@ -24,7 +24,6 @@ namespace ET
             Id = _buf.ReadInt();
             SkillName = _buf.ReadString();
             SkillLv = _buf.ReadInt();
-            SkillIcon = _buf.ReadString();
             NextSkillID = _buf.ReadInt();
             WeaponType = _buf.ReadInt();
             LearnRoseLv = _buf.ReadInt();
@@ -74,7 +73,6 @@ namespace ET
             GameObjectParameter = _buf.ReadString();
             ComObjParameter = _buf.ReadString();
             IsShow = _buf.ReadInt();
-            SkillDescribe = _buf.ReadString();
             IfLookAtTatgetTime = _buf.ReadDouble();
             AddSkillID = _buf.ReadInt();
             PassiveSkillTriggerTime = _buf.ReadDouble();
@@ -92,7 +90,7 @@ namespace ET
             BuffToSkill = _buf.ReadString();
             SkillDamgeAddValue = _buf.ReadString();
             MaxAttackNumber = _buf.ReadInt();
-            ShakeCameraType = _buf.ReadInt();
+            ShakeCameraType = (ShakeCameraType)_buf.ReadInt();
             ShakeStart = _buf.ReadDouble();
             ShakeDuration = _buf.ReadDouble();
 
@@ -118,11 +116,6 @@ namespace ET
         /// 技能等级
         /// </summary>
         public int SkillLv;
-
-        /// <summary>
-        /// 技能Icon
-        /// </summary>
-        public string SkillIcon;
 
         /// <summary>
         /// 下一级技能
@@ -370,11 +363,6 @@ namespace ET
         public int IsShow;
 
         /// <summary>
-        /// 技能描述
-        /// </summary>
-        public string SkillDescribe;
-
-        /// <summary>
         /// 施法时面对目标时间
         /// </summary>
         public double IfLookAtTatgetTime;
@@ -462,7 +450,7 @@ namespace ET
         /// <summary>
         /// 震屏类型
         /// </summary>
-        public int ShakeCameraType;
+        public ShakeCameraType ShakeCameraType;
 
         /// <summary>
         /// 震屏开始时间
@@ -552,8 +540,6 @@ namespace ET
             
             
             
-            
-            
         }
 
         public override string ToString()
@@ -562,7 +548,6 @@ namespace ET
             + "Id:" + Id + ","
             + "SkillName:" + SkillName + ","
             + "SkillLv:" + SkillLv + ","
-            + "SkillIcon:" + SkillIcon + ","
             + "NextSkillID:" + NextSkillID + ","
             + "WeaponType:" + WeaponType + ","
             + "LearnRoseLv:" + LearnRoseLv + ","
@@ -612,7 +597,6 @@ namespace ET
             + "GameObjectParameter:" + GameObjectParameter + ","
             + "ComObjParameter:" + ComObjParameter + ","
             + "IsShow:" + IsShow + ","
-            + "SkillDescribe:" + SkillDescribe + ","
             + "IfLookAtTatgetTime:" + IfLookAtTatgetTime + ","
             + "AddSkillID:" + AddSkillID + ","
             + "PassiveSkillTriggerTime:" + PassiveSkillTriggerTime + ","

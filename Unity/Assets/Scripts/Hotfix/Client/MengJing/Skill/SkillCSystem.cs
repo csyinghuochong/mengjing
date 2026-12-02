@@ -72,8 +72,7 @@ namespace ET.Client
             if (self.IsCanShakeCamera && serverNow >= self.SkillShakeCameraTime)
             {
                 self.IsCanShakeCamera = false;
-                EventSystem.Instance.Publish(self.Root(),
-                    new ShakeCamera() { ShakeCameraType = self.SkillConf.ShakeCameraType, ShakeDuration = (float)self.SkillConf.ShakeDuration });
+                EventSystem.Instance.Publish(self.Root(), new ShakeCamera() { ShakeCameraType = self.SkillConf.ShakeCameraType, ShakeDuration = (float)self.SkillConf.ShakeDuration });
             }
 
             if (serverNow >= self.SkillInfo.SkillEndTime)

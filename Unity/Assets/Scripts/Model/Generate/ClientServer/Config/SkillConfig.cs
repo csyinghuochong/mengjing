@@ -92,7 +92,7 @@ namespace ET
             BuffToSkill = _buf.ReadString();
             SkillDamgeAddValue = _buf.ReadString();
             MaxAttackNumber = _buf.ReadInt();
-            ShakeCameraType = _buf.ReadInt();
+            ShakeCameraType = (ShakeCameraType)_buf.ReadInt();
             ShakeStart = _buf.ReadDouble();
             ShakeDuration = _buf.ReadDouble();
 
@@ -462,7 +462,7 @@ namespace ET
         /// <summary>
         /// 震屏类型
         /// </summary>
-        public int ShakeCameraType;
+        public ShakeCameraType ShakeCameraType;
 
         /// <summary>
         /// 震屏开始时间

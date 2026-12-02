@@ -14,9 +14,17 @@ namespace ET
     /// </summary>
     public enum ShakeCameraType
     {
-        Type_1 = 0,
+        None = 0,
 
-        Type_2 = 1,
+        /// <summary>
+        /// 向任意方向震动一下
+        /// </summary>
+        Type_1 = 1,
+
+        /// <summary>
+        /// 前10下震动Y轴，之后震动X轴
+        /// </summary>
+        Type_2 = 2,
 
     }
 }
