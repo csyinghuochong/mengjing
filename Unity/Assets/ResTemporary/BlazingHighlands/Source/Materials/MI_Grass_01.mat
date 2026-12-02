@@ -8,8 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: MI_Grass_01
-  m_Shader: {fileID: -6465566751694194690, guid: c82fb8953cb39e84b95e4362eeea2670,
-    type: 3}
+  m_Shader: {fileID: 4800000, guid: 9731d21090881154980678b8312d3e12, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -108,6 +107,9 @@ Material:
     - _GlossyReflections: 1
     - _GroundColorGradient: 3.88
     - _Ground_Color_Gradient: 3.88
+    - _InteractionFlatten: 0.25
+    - _InteractionPush: 1
+    - _InteractionWindDamp: 0.8
     - _Metallic: 0
     - _Mode: 0
     - _OcclusionStrength: 1

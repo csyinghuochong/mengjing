@@ -25,6 +25,10 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 		_WindTimeScale("Wind Time Scale", Float) = 1
 		_WindWaveScale("Wind Wave Scale", Float) = 100
 		_WindAsinc("Wind Asinc", Float) = 0.078
+		[Header(Player Interaction)]
+		_InteractionPush("Interaction Push (m)", Float) = 1
+		_InteractionFlatten("Interaction Flatten (m)", Float) = 0.25
+		_InteractionWindDamp("Interaction Wind Damp", Range(0, 1)) = 0.8
 
 
 		//_TransmissionShadow( "Transmission Shadow", Range( 0, 1 ) ) = 0.5
@@ -361,6 +365,9 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			float _WindWaveScale;
 			float _Specular;
 			float _Smothness;
+			float _InteractionPush;
+			float _InteractionFlatten;
+			float _InteractionWindDamp;
 			#ifdef ASE_TRANSMISSION
 				float _TransmissionShadow;
 			#endif
@@ -392,6 +399,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			#endif
 
 			sampler2D _WindNoiseGray16;
+			#include "GrassInteraction.hlsl"
 			sampler2D _GrassColorMap;
 
 
@@ -423,7 +431,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 					float3 defaultVertexValue = float3(0, 0, 0);
 				#endif
 
-				float3 vertexValue = appendResult40;
+				float3 vertexValue = ApplyGrassInteraction( appendResult40, ase_worldPos, v.ase_color.r );
 
 				#ifdef ASE_ABSOLUTE_VERTEX_POS
 					v.positionOS.xyz = vertexValue;
@@ -989,6 +997,9 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			float _WindWaveScale;
 			float _Specular;
 			float _Smothness;
+			float _InteractionPush;
+			float _InteractionFlatten;
+			float _InteractionWindDamp;
 			#ifdef ASE_TRANSMISSION
 				float _TransmissionShadow;
 			#endif
@@ -1020,6 +1031,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			#endif
 
 			sampler2D _WindNoiseGray16;
+			#include "GrassInteraction.hlsl"
 
 
 			
@@ -1047,7 +1059,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 					float3 defaultVertexValue = float3(0, 0, 0);
 				#endif
 
-				float3 vertexValue = appendResult40;
+				float3 vertexValue = ApplyGrassInteraction( appendResult40, ase_worldPos, v.ase_color.r );
 				#ifdef ASE_ABSOLUTE_VERTEX_POS
 					v.positionOS.xyz = vertexValue;
 				#else
@@ -1345,6 +1357,9 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			float _WindWaveScale;
 			float _Specular;
 			float _Smothness;
+			float _InteractionPush;
+			float _InteractionFlatten;
+			float _InteractionWindDamp;
 			#ifdef ASE_TRANSMISSION
 				float _TransmissionShadow;
 			#endif
@@ -1376,6 +1391,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			#endif
 
 			sampler2D _WindNoiseGray16;
+			#include "GrassInteraction.hlsl"
 
 
 			
@@ -1400,7 +1416,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 					float3 defaultVertexValue = float3(0, 0, 0);
 				#endif
 
-				float3 vertexValue = appendResult40;
+				float3 vertexValue = ApplyGrassInteraction( appendResult40, ase_worldPos, v.ase_color.r );
 
 				#ifdef ASE_ABSOLUTE_VERTEX_POS
 					v.positionOS.xyz = vertexValue;
@@ -1659,6 +1675,9 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			float _WindWaveScale;
 			float _Specular;
 			float _Smothness;
+			float _InteractionPush;
+			float _InteractionFlatten;
+			float _InteractionWindDamp;
 			#ifdef ASE_TRANSMISSION
 				float _TransmissionShadow;
 			#endif
@@ -1690,6 +1709,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			#endif
 
 			sampler2D _WindNoiseGray16;
+			#include "GrassInteraction.hlsl"
 			sampler2D _GrassColorMap;
 
 
@@ -1721,7 +1741,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 					float3 defaultVertexValue = float3(0, 0, 0);
 				#endif
 
-				float3 vertexValue = appendResult40;
+				float3 vertexValue = ApplyGrassInteraction( appendResult40, ase_worldPos, v.ase_color.r );
 
 				#ifdef ASE_ABSOLUTE_VERTEX_POS
 					v.positionOS.xyz = vertexValue;
@@ -1997,6 +2017,9 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			float _WindWaveScale;
 			float _Specular;
 			float _Smothness;
+			float _InteractionPush;
+			float _InteractionFlatten;
+			float _InteractionWindDamp;
 			#ifdef ASE_TRANSMISSION
 				float _TransmissionShadow;
 			#endif
@@ -2028,6 +2051,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			#endif
 
 			sampler2D _WindNoiseGray16;
+			#include "GrassInteraction.hlsl"
 			sampler2D _GrassColorMap;
 
 
@@ -2059,7 +2083,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 					float3 defaultVertexValue = float3(0, 0, 0);
 				#endif
 
-				float3 vertexValue = appendResult40;
+				float3 vertexValue = ApplyGrassInteraction( appendResult40, ase_worldPos, v.ase_color.r );
 
 				#ifdef ASE_ABSOLUTE_VERTEX_POS
 					v.positionOS.xyz = vertexValue;
@@ -2345,6 +2369,9 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			float _WindWaveScale;
 			float _Specular;
 			float _Smothness;
+			float _InteractionPush;
+			float _InteractionFlatten;
+			float _InteractionWindDamp;
 			#ifdef ASE_TRANSMISSION
 				float _TransmissionShadow;
 			#endif
@@ -2376,6 +2403,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			#endif
 
 			sampler2D _WindNoiseGray16;
+			#include "GrassInteraction.hlsl"
 
 
 			
@@ -2399,7 +2427,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 					float3 defaultVertexValue = float3(0, 0, 0);
 				#endif
 
-				float3 vertexValue = appendResult40;
+				float3 vertexValue = ApplyGrassInteraction( appendResult40, ase_worldPos, v.ase_color.r );
 
 				#ifdef ASE_ABSOLUTE_VERTEX_POS
 					v.positionOS.xyz = vertexValue;
@@ -2773,6 +2801,9 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			float _WindWaveScale;
 			float _Specular;
 			float _Smothness;
+			float _InteractionPush;
+			float _InteractionFlatten;
+			float _InteractionWindDamp;
 			#ifdef ASE_TRANSMISSION
 				float _TransmissionShadow;
 			#endif
@@ -2804,6 +2835,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			#endif
 
 			sampler2D _WindNoiseGray16;
+			#include "GrassInteraction.hlsl"
 			sampler2D _GrassColorMap;
 
 
@@ -2836,7 +2868,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 					float3 defaultVertexValue = float3(0, 0, 0);
 				#endif
 
-				float3 vertexValue = appendResult40;
+				float3 vertexValue = ApplyGrassInteraction( appendResult40, ase_worldPos, v.ase_color.r );
 
 				#ifdef ASE_ABSOLUTE_VERTEX_POS
 					v.positionOS.xyz = vertexValue;
@@ -3243,6 +3275,9 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			float _WindWaveScale;
 			float _Specular;
 			float _Smothness;
+			float _InteractionPush;
+			float _InteractionFlatten;
+			float _InteractionWindDamp;
 			#ifdef ASE_TRANSMISSION
 				float _TransmissionShadow;
 			#endif
@@ -3274,6 +3309,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			#endif
 
 			sampler2D _WindNoiseGray16;
+			#include "GrassInteraction.hlsl"
 
 
 			
@@ -3306,7 +3342,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 					float3 defaultVertexValue = float3(0, 0, 0);
 				#endif
 
-				float3 vertexValue = appendResult40;
+				float3 vertexValue = ApplyGrassInteraction( appendResult40, ase_worldPos, v.ase_color.r );
 
 				#ifdef ASE_ABSOLUTE_VERTEX_POS
 					v.positionOS.xyz = vertexValue;
@@ -3535,6 +3571,9 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			float _WindWaveScale;
 			float _Specular;
 			float _Smothness;
+			float _InteractionPush;
+			float _InteractionFlatten;
+			float _InteractionWindDamp;
 			#ifdef ASE_TRANSMISSION
 				float _TransmissionShadow;
 			#endif
@@ -3566,6 +3605,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 			#endif
 
 			sampler2D _WindNoiseGray16;
+			#include "GrassInteraction.hlsl"
 
 
 			
@@ -3598,7 +3638,7 @@ Shader "Custom/BlazingHighlands/URP/Legacy/Grass_01"
 					float3 defaultVertexValue = float3(0, 0, 0);
 				#endif
 
-				float3 vertexValue = appendResult40;
+				float3 vertexValue = ApplyGrassInteraction( appendResult40, ase_worldPos, v.ase_color.r );
 
 				#ifdef ASE_ABSOLUTE_VERTEX_POS
 					v.positionOS.xyz = vertexValue;

@@ -5898,6 +5898,7 @@ GameObject:
   - component: {fileID: 7171777854813059996}
   - component: {fileID: 2700606634568695525}
   - component: {fileID: 6848806029132265339}
+  - component: {fileID: 5518498598359316625}
   m_Layer: 14
   m_Name: Hero_1
   m_TagString: Untagged
@@ -5990,6 +5991,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   data: []
+--- !u!114 &5518498598359316625
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1395818212764145536}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c89b597f04f49004284b379d8bb46221, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  radius: 2
+  offset: {x: 0, y: 0, z: 0}
 --- !u!1 &1395818212927684231
 GameObject:
   m_ObjectHideFlags: 0
