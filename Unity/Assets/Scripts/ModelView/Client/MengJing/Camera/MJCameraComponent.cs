@@ -44,12 +44,6 @@ namespace ET.Client
         Type_4,
     }
 
-    public enum ShakeCameraType
-    {
-        Type_1,
-        Type_2,
-    }
-
     [FriendOf(typeof(Unit))]
     [ComponentOf(typeof(Scene))]
     public class MJCameraComponent : Entity, IAwake, ILateUpdate

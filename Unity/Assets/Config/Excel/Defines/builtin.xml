@@ -142,4 +142,9 @@
         <var name="Attack" alias="攻击" value="2"/>
         <var name="Defense" alias="防御" value="3"/>
     </enum>
+
+    <enum name="ShakeCameraType" comment="镜头震动类型">
+        <var name="Type_1" value="0"/>
+        <var name="Type_2" value="1"/>
+    </enum>
 </module>
