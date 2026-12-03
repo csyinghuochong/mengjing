@@ -190852,6 +190852,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1137964971}
+  - component: {fileID: 1137964972}
   m_Layer: 0
   m_Name: 18_Layered_Cloud_Sea
   m_TagString: Untagged
@@ -190868,7 +190869,7 @@ Transform:
   m_GameObject: {fileID: 1137964970}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 43.1, y: 21.5, z: 0}
+  m_LocalPosition: {x: 42, y: 21.5, z: 14.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -190906,6 +190907,23 @@ Transform:
   - {fileID: 151733268}
   m_Father: {fileID: 616164708}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1137964972
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1137964970}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 941dc8f2ee9b41ad8d1f3139f62427ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  windDirection: {x: 1, y: 0.4}
+  driftDistance: 24
+  cycleSeconds: 10
+  fadeFraction: 0.17
+  phaseOffset: 0
 --- !u!1 &1139159135
 GameObject:
   m_ObjectHideFlags: 0
@@ -291741,6 +291759,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1907932493}
+  - component: {fileID: 1907932494}
   m_Layer: 0
   m_Name: 18_Layered_Cloud_Sea (1)
   m_TagString: Untagged
@@ -291757,7 +291776,7 @@ Transform:
   m_GameObject: {fileID: 1907932492}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.94422793, z: -0, w: -0.3292927}
-  m_LocalPosition: {x: 113.5887, y: 21.5, z: 84.13635}
+  m_LocalPosition: {x: 161.1, y: 21.5, z: 51.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -291795,6 +291814,23 @@ Transform:
   - {fileID: 1591142239}
   m_Father: {fileID: 616164708}
   m_LocalEulerAnglesHint: {x: 0, y: 218.452, z: 0}
+--- !u!114 &1907932494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1907932492}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 941dc8f2ee9b41ad8d1f3139f62427ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  windDirection: {x: 1, y: 0.4}
+  driftDistance: 24
+  cycleSeconds: 10
+  fadeFraction: 0.17
+  phaseOffset: 0.37
 --- !u!4 &1908143502 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2512616634675109255, guid: a30dce0f9c0cecd46994f5102b11ef1b,
