@@ -24,11 +24,13 @@ MonoBehaviour:
     Speed: 1
     NextStateName: 
   - StateName: Attack_1
-    AnimationClip: {fileID: 0}
+    AnimationClip: {fileID: 270696837174275302, guid: 24f5a8ca11a647b4693dd694e3f7c82b,
+      type: 3}
     Speed: 1
     NextStateName: Idle
   - StateName: Hit
-    AnimationClip: {fileID: 0}
+    AnimationClip: {fileID: 4775187400272493479, guid: 05638466ef1899544b7b8c21039fb80a,
+      type: 3}
     Speed: 1
     NextStateName: Attack_1
   - StateName: Run
@@ -37,18 +39,22 @@ MonoBehaviour:
     Speed: 1
     NextStateName: 
   - StateName: Death
-    AnimationClip: {fileID: 0}
+    AnimationClip: {fileID: 4775187400272493479, guid: 05638466ef1899544b7b8c21039fb80a,
+      type: 3}
     Speed: 1
     NextStateName: 
   - StateName: Skill_2
-    AnimationClip: {fileID: 0}
+    AnimationClip: {fileID: 4896929644962143169, guid: 5b86dd41122ebf34dbee2f60c9e20518,
+      type: 3}
     Speed: 1
     NextStateName: Idle
   - StateName: Skill_3
-    AnimationClip: {fileID: 0}
+    AnimationClip: {fileID: 4896929644962143169, guid: 5b86dd41122ebf34dbee2f60c9e20518,
+      type: 3}
     Speed: 1
     NextStateName: Idle
   - StateName: Skill_1
-    AnimationClip: {fileID: 0}
+    AnimationClip: {fileID: 4896929644962143169, guid: 5b86dd41122ebf34dbee2f60c9e20518,
+      type: 3}
     Speed: 1
     NextStateName: Idle
