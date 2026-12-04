@@ -101,6 +101,8 @@ namespace ET.Client
                 return;
             }
 
+            CommonViewHelper.PlayUIMusic("quest_accept");
+            
             UIPlayerHpComponent heroHeadBarComponent = unit.GetComponent<UIPlayerHpComponent>();
             if (heroHeadBarComponent != null && args.TaskConfigId != 0)
             {
@@ -128,6 +130,8 @@ namespace ET.Client
             {
                 return;
             }
+            
+            CommonViewHelper.PlayUIMusic("quest_complete");
 
             UIPlayerHpComponent heroHeadBarComponent = unit.GetComponent<UIPlayerHpComponent>();
             if (heroHeadBarComponent != null && args.TaskConfigId != 0)
