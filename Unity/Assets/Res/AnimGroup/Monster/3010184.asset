@@ -10,51 +10,51 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ea1ccaf882e41cd4d9cc3acea406739c, type: 3}
-  m_Name: 3010162
+  m_Name: 3010184
   m_EditorClassIdentifier: 
   AnimInfos:
   - StateName: Idle
-    AnimationClip: {fileID: 2860674005758391312, guid: 3236ff5ed041adb49a4bd90f8a1eaf8e,
+    AnimationClip: {fileID: 8296331482775457131, guid: a89ea0a7ff4e28247859a3804803089c,
       type: 3}
     Speed: 1
     NextStateName: 
   - StateName: Walk
-    AnimationClip: {fileID: -6027365434085250594, guid: 3522498341a35494db95fda08cf6cb71,
+    AnimationClip: {fileID: -8754581706145963416, guid: f460ac90f8d1236429304ea692c98e8a,
       type: 3}
     Speed: 1
     NextStateName: 
   - StateName: Attack_1
-    AnimationClip: {fileID: 270696837174275302, guid: 24f5a8ca11a647b4693dd694e3f7c82b,
+    AnimationClip: {fileID: 8673676383869758988, guid: 97fa8d021fdf4a746bb08eb6f4e464d7,
       type: 3}
     Speed: 1
     NextStateName: Idle
   - StateName: Hit
-    AnimationClip: {fileID: 4775187400272493479, guid: 05638466ef1899544b7b8c21039fb80a,
+    AnimationClip: {fileID: -1627162349862015511, guid: ddaffa6bcb2c60a4abbec36b45cebd46,
       type: 3}
     Speed: 1
     NextStateName: Attack_1
   - StateName: Run
-    AnimationClip: {fileID: -6030565672259007808, guid: 32b5d16ece5ce034596c57eea93f2671,
+    AnimationClip: {fileID: -8680156304056552156, guid: ae08673a791d7da4cbd81cce6ee92198,
       type: 3}
     Speed: 1
     NextStateName: 
   - StateName: Death
-    AnimationClip: {fileID: 4775187400272493479, guid: 05638466ef1899544b7b8c21039fb80a,
+    AnimationClip: {fileID: 2247826967501800987, guid: fc4f3e873d1a6424ca3592c286e91a6f,
       type: 3}
     Speed: 1
     NextStateName: 
   - StateName: Skill_2
-    AnimationClip: {fileID: 4896929644962143169, guid: 5b86dd41122ebf34dbee2f60c9e20518,
+    AnimationClip: {fileID: 8187511395345141455, guid: 9627bc3a3c959c147af76de4dfab3221,
       type: 3}
     Speed: 1
     NextStateName: Idle
   - StateName: Skill_3
-    AnimationClip: {fileID: 4896929644962143169, guid: 5b86dd41122ebf34dbee2f60c9e20518,
+    AnimationClip: {fileID: 8187511395345141455, guid: 9627bc3a3c959c147af76de4dfab3221,
       type: 3}
     Speed: 1
     NextStateName: Idle
   - StateName: Skill_1
-    AnimationClip: {fileID: 4896929644962143169, guid: 5b86dd41122ebf34dbee2f60c9e20518,
+    AnimationClip: {fileID: 8187511395345141455, guid: 9627bc3a3c959c147af76de4dfab3221,
       type: 3}
     Speed: 1
     NextStateName: Idle
