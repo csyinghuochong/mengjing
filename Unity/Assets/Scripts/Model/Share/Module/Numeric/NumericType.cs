@@ -1215,5 +1215,13 @@
         public const int Now_PlayerHitAddPro_Add = Now_PlayerHitAddPro * 100 + 3;                   //属性附加
         public const int Extra_Buff_PlayerCriAddPro_Add = Now_PlayerHitAddPro * 100 + 11;            //属性Buff附加加法
         public const int Extra_Buff_PlayerCriAddPro_Mul = Now_PlayerHitAddPro * 100 + 12;            //属性Buff附加乘法
+
+        //伤害转化  受到攻击和技能伤害有一定概率立即恢复其造成伤害的30%生命值
+        public const int Now_DamgeZhuanHuaPro = 2446;          //伤害转化概率
+        public const int Base_DamgeZhuanHuaPro_Base = Now_DamgeZhuanHuaPro * 100 + 1;              //属性累加
+        public const int Base_DamgeZhuanHuaPro_Mul = Now_DamgeZhuanHuaPro * 100 + 2;               //属性乘法
+        public const int Base_DamgeZhuanHuaPro_Add = Now_DamgeZhuanHuaPro * 100 + 3;               //属性附加
+        public const int Extra_Buff_DamgeZhuanHuaPro_Add = Now_DamgeZhuanHuaPro * 100 + 11;        //属性Buff附加加法
+        public const int Extra_Buff_DamgeZhuanHuaPro_Mul = Now_DamgeZhuanHuaPro * 100 + 12;        //属性Buff附加乘法
     }
 }

@@ -1229,6 +1229,20 @@ namespace ET.Server
                     //设置目标当前
                     numericComponentDefend.ApplyChange( NumericType.Now_Hp, damge, true, true, attackUnit.Id, skillconfig.Id, DamgeType);
 
+                    //伤害转化: 受到攻击和技能伤害有一定概率立即恢复其造成伤害的30%生命值
+                    if (damge < 0 && !defendUnit.IsDisposed && numericComponentDefend.GetAsLong(NumericType.Now_Hp) > 0)
+                    {
+                        float zhuanHuaPro = numericComponentDefend.GetAsFloat(NumericType.Now_DamgeZhuanHuaPro);
+                        if (zhuanHuaPro > 0f && RandomHelper.RandFloat01() < zhuanHuaPro)
+                        {
+                            long zhuanHuaHp = (long)(-damge * 0.3f);
+                            if (zhuanHuaHp > 0)
+                            {
+                                numericComponentDefend.ApplyChange(NumericType.Now_Hp, zhuanHuaHp, true, true, defendUnit.Id, 0, 0);
+                            }
+                        }
+                    }
+
                     //攻击方反弹即将死亡
                     if (numericComponentAttack.GetAsInt(NumericType.Now_Hp) <= 0)
                     {
