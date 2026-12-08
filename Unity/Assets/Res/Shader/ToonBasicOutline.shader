@@ -18,6 +18,8 @@ Shader "Toon/BasicOutline"
         Pass
         {
             Name "MainPass"
+            // 双面渲染：单面网格（披风、裙摆等）的背面显示贴图，避免被描边 Pass 涂黑
+            Cull Off
             Tags
             {
                 "LightMode" = "UniversalForward"
