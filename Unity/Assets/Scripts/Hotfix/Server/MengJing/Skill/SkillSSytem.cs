@@ -87,6 +87,18 @@ namespace ET.Server
          {
              float value = 0f;
              self.TianfuProAdd?.TryGetValue((int)attribute, out value);
+
+             //普攻范围: 增加普通攻击造成的伤害的范围
+             if (attribute == SkillAttributeEnum.AddDamageRange && self.SkillConf != null && self.SkillConf.SkillActType == 0)
+             {
+                 Unit unitFrom = self.TheUnitFrom;
+                 NumericComponentS numericComponent = (unitFrom != null && !unitFrom.IsDisposed) ? unitFrom.GetComponent<NumericComponentS>() : null;
+                 if (numericComponent != null)
+                 {
+                     value += numericComponent.GetAsFloat(NumericType.Now_PuGongRangeAdd);
+                 }
+             }
+
              return value + self.RuneEffects.GetRuneSkillProperty(attribute, targetHpRatio);
          }
 

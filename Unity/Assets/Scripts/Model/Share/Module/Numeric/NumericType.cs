@@ -1223,5 +1223,13 @@
         public const int Base_DamgeZhuanHuaPro_Add = Now_DamgeZhuanHuaPro * 100 + 3;               //属性附加
         public const int Extra_Buff_DamgeZhuanHuaPro_Add = Now_DamgeZhuanHuaPro * 100 + 11;        //属性Buff附加加法
         public const int Extra_Buff_DamgeZhuanHuaPro_Mul = Now_DamgeZhuanHuaPro * 100 + 12;        //属性Buff附加乘法
+
+        //普攻范围  增加普通攻击造成的伤害的范围(米,叠加到技能DamgeRange上)
+        public const int Now_PuGongRangeAdd = 2447;          //普攻范围
+        public const int Base_PuGongRangeAdd_Base = Now_PuGongRangeAdd * 100 + 1;              //属性累加
+        public const int Base_PuGongRangeAdd_Mul = Now_PuGongRangeAdd * 100 + 2;               //属性乘法
+        public const int Base_PuGongRangeAdd_Add = Now_PuGongRangeAdd * 100 + 3;               //属性附加
+        public const int Extra_Buff_PuGongRangeAdd_Add = Now_PuGongRangeAdd * 100 + 11;        //属性Buff附加加法
+        public const int Extra_Buff_PuGongRangeAdd_Mul = Now_PuGongRangeAdd * 100 + 12;        //属性Buff附加乘法
     }
 }

@@ -256,6 +256,7 @@ namespace ET.Client
             { NumericType.Now_MageDodgePro, new NumericAttribute() { Name = "魔法闪避", Icon = string.Empty } },
             { NumericType.Now_ZhuanZhuPro, new NumericAttribute() { Name = "专注概率", Icon = string.Empty } },
             { NumericType.Now_DamgeZhuanHuaPro, new NumericAttribute() { Name = "伤害转化", Icon = string.Empty } },
+            { NumericType.Now_PuGongRangeAdd, new NumericAttribute() { Name = "普攻范围", Icon = string.Empty } },
             { NumericType.Now_ActDodgePro, new NumericAttribute() { Name = "物理闪避", Icon = string.Empty } },
             { NumericType.Now_ActSpeedPro, new NumericAttribute() { Name = "攻击速度", Icon = string.Empty } },
             { NumericType.Now_ActBossAddDamge, new NumericAttribute() { Name = "对怪伤害", Icon = string.Empty } },
