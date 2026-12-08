@@ -136,7 +136,7 @@ namespace ET
 			dropItemList.Add(new RewardItem() { ItemID = dropItemInfo.ItemID, ItemNum = newNumber });
 		}
 
-		public static List<RewardItem> AI_DropByPlayerLv(int monsterID, int playerLv, float dropProValue, bool all)
+		public static List<RewardItem> AI_DropByPlayerLv(int monsterID, int playerLv, float dropProValue, bool all, float equipDropAddPro = 0f)
 		{
 			MonsterConfig monsterCof = MonsterConfigCategory.Instance.Get(monsterID);
 			//最小等级;最大等级;掉落ID1,掉落ID2
@@ -162,7 +162,7 @@ namespace ET
 					List<RewardItem> dropItemList = new List<RewardItem>();
 					for (int d = 0; d < dropIds.Count; d++)
 					{
-						DropIDToDropItem(dropIds[d], dropItemList, monsterID, dropProValue, all);
+						DropIDToDropItem(dropIds[d], dropItemList, monsterID, dropProValue, all, equipDropAddPro);
 					}
 					return dropItemList;
 				}
@@ -252,7 +252,7 @@ namespace ET
 		}
 
 		//传入掉落ID，生成掉落数据
-		public static bool DropIDToDropItem(int dropID, List<RewardItem> dropItemList, int monsterID = 0, float dropProValue = 1, bool all = false)
+		public static bool DropIDToDropItem(int dropID, List<RewardItem> dropItemList, int monsterID = 0, float dropProValue = 1, bool all = false, float equipDropAddPro = 0f)
 		{
 			DropConfig dropconf = DropConfigCategory.Instance.Get(dropID);
 			int dropLimit = dropconf.DropLimit;
@@ -276,7 +276,7 @@ namespace ET
 				//传入当前掉落数量和最大掉落数量给行掉落数据
 				//Debug.Log("dropID = " + dropID);
 				//生成每行掉落数据
-				dropNumNow = RowDrop(dropID, dropItemList, monsterID, dropNumNow, dropLimit, dropProValue, all);
+				dropNumNow = RowDrop(dropID, dropItemList, monsterID, dropNumNow, dropLimit, dropProValue, all, equipDropAddPro);
 				//获取子掉落
 				dropID = DropConfigCategory.Instance.Get(dropID).DropSonID;
 				//没有子掉落循环取消（因为掉落ID里面可以套掉落ID）
@@ -740,7 +740,7 @@ namespace ET
 		}
 
 		//行掉落ID数据
-		public static int RowDrop(int dropID, List<RewardItem> dropItemList, int monsterID, int dropNumNow = 0, int dropNumMax = 0, float dropProValue = 1, bool all = false)
+		public static int RowDrop(int dropID, List<RewardItem> dropItemList, int monsterID, int dropNumNow = 0, int dropNumMax = 0, float dropProValue = 1, bool all = false, float equipDropAddPro = 0f)
 		{
 			try
 			{
@@ -834,6 +834,16 @@ namespace ET
 						//string dropChance = "100000";
 						int randomdrop = RandomHelper.RandomNumber(0, 1000000+1);
 						int dropChanceData = (int)(dropChance * dropProValue);     //概率附加
+
+						//寻宝: 装备类型道具额外提升掉落概率
+						if (equipDropAddPro > 0f)
+						{
+							ItemConfig dropItemConfig = ItemConfigCategory.Instance.Contain(dropItemID) ? ItemConfigCategory.Instance.Get(dropItemID) : null;
+							if (dropItemConfig != null && dropItemConfig.ItemType == ItemTypeEnum.Equipment)
+							{
+								dropChanceData = (int)(dropChance * (dropProValue + equipDropAddPro));
+							}
+						}
 
 						//展示掉落
 						if (all)

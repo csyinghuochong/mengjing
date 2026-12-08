@@ -1231,5 +1231,13 @@
         public const int Base_PuGongRangeAdd_Add = Now_PuGongRangeAdd * 100 + 3;               //属性附加
         public const int Extra_Buff_PuGongRangeAdd_Add = Now_PuGongRangeAdd * 100 + 11;        //属性Buff附加加法
         public const int Extra_Buff_PuGongRangeAdd_Mul = Now_PuGongRangeAdd * 100 + 12;        //属性Buff附加乘法
+
+        //寻宝  击败BOSS时提升所有装备类型(ItemType=3)道具的掉落概率(与爆率加成叠加)
+        public const int Now_XunBaoPro = 2448;          //寻宝
+        public const int Base_XunBaoPro_Base = Now_XunBaoPro * 100 + 1;              //属性累加
+        public const int Base_XunBaoPro_Mul = Now_XunBaoPro * 100 + 2;               //属性乘法
+        public const int Base_XunBaoPro_Add = Now_XunBaoPro * 100 + 3;               //属性附加
+        public const int Extra_Buff_XunBaoPro_Add = Now_XunBaoPro * 100 + 11;        //属性Buff附加加法
+        public const int Extra_Buff_XunBaoPro_Mul = Now_XunBaoPro * 100 + 12;        //属性Buff附加乘法
     }
 }

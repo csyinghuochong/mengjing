@@ -581,7 +581,7 @@ namespace ET.Server
             return unit;
         }
 
-        public static List<RewardItem> AI_MonsterDrop(Unit unit, int monsterID, float dropProValue, bool all)
+        public static List<RewardItem> AI_MonsterDrop(Unit unit, int monsterID, float dropProValue, bool all, float equipDropAddPro = 0f)
         {
             //根据怪物ID获得掉落ID
             MonsterConfig monsterCof = MonsterConfigCategory.Instance.Get(monsterID);
@@ -597,7 +597,7 @@ namespace ET.Server
 
                     DropConfig dropConfig = DropConfigCategory.Instance.Get(dropID[i]);
                     List<RewardItem> dropItemList_2 = new List<RewardItem>();
-                    DropHelper.DropIDToDropItem(dropID[i], dropItemList_2, monsterID, dropProValue, all);
+                    DropHelper.DropIDToDropItem(dropID[i], dropItemList_2, monsterID, dropProValue, all, equipDropAddPro);
                     if (dropConfig.ifEnterBag == 1)
                     {
                         unit.GetComponent<BagComponentS>()
@@ -752,13 +752,20 @@ namespace ET.Server
                 }
             }
 
-            List<RewardItem> droplist = AI_MonsterDrop(main, monsterCof.Id, dropAdd_Pro, false);
+            //寻宝: 击败BOSS时提升装备类型道具的掉落概率
+            float xunBaoPro = 0f;
+            if (bekill.IsBoss() && main != null && !main.IsDisposed && !CommonHelp.IsSeasonBoss(bekill.ConfigId))
+            {
+                xunBaoPro = main.GetComponent<NumericComponentS>().GetAsFloat(NumericType.Now_XunBaoPro);
+            }
+
+            List<RewardItem> droplist = AI_MonsterDrop(main, monsterCof.Id, dropAdd_Pro, false, xunBaoPro);
 
             List<RewardItem> droplist_2 = null;
             if (main != null && !main.IsDisposed)
             {
                 int playerLv = main.GetComponent<UserInfoComponentS>().UserInfo.Lv;
-                droplist_2 = DropHelper.AI_DropByPlayerLv(monsterCof.Id, playerLv, dropAdd_Pro, false);
+                droplist_2 = DropHelper.AI_DropByPlayerLv(monsterCof.Id, playerLv, dropAdd_Pro, false, xunBaoPro);
             }
 
             if (droplist_2 != null)
