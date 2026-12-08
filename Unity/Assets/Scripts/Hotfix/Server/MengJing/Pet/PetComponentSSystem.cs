@@ -426,6 +426,7 @@ namespace ET.Server
         {
             self.InitPetInfo();
             self.CheckSkin();
+            self.UpdateAllPetAttribute(false);
             self.CheckPetPingFen();
             self.CheckPetZiZhi();
         }
@@ -1438,6 +1439,17 @@ namespace ET.Server
                         //Function_Fight.AddUpdateProDicList(jiazuProList[pro].HideID, jiazuProList[pro].HideValue, attriDic);
                     }
                 }
+
+                //主人身上的宠物全体属性(宠物装甲等)，直接算进宠物自身属性
+                foreach ((int masterType, int petType) in ConfigData.PetAllToPetAttribute)
+                {
+                    long value = numericComponent.GetAsLong(masterType);
+                    if (value == 0)
+                    {
+                        continue;
+                    }
+                    Function_Fight.AddUpdateProDicList(petType, value, attriDic);
+                }
             }
 
             if (!PetSkinConfigCategory.Instance.Contain(rolePetInfo.SkinId))
@@ -1558,6 +1570,26 @@ namespace ET.Server
                     rolePetInfom.PetSkill.RemoveAt(i);
                 }
             }
+        }
+
+        /// <summary>
+        /// 主人身上的宠物全体属性变化后，刷新全部宠物属性
+        /// </summary>
+        public static void UpdateAllPetAttribute(this PetComponentS self, bool notice)
+        {
+            for (int i = 0; i < self.RolePetInfos.Count; i++)
+            {
+                self.UpdatePetAttribute(self.RolePetInfos[i], notice);
+            }
+
+            if (!notice)
+            {
+                return;
+            }
+
+            M2C_PetListMessage m2C_PetListMessage = M2C_PetListMessage.Create();
+            m2C_PetListMessage.PetList = self.RolePetInfos;
+            MapMessageHelper.SendToClient(self.GetParent<Unit>(), m2C_PetListMessage);
         }
 
         public static void UpdatePetAttribute(this PetComponentS self,  RolePetInfo rolePetInfo, bool updateUnit)

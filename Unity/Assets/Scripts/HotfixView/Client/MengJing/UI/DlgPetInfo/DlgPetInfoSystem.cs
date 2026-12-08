@@ -420,50 +420,31 @@ namespace ET.Client
 
         private static void UpdateAttribute(this DlgPetInfo self, RolePetInfo rolePetInfo)
         {
-            long petAllAct = self.GetAsLong(NumericType.Now_PetAllAct);
-            long petAllMageact = self.GetAsLong(NumericType.Now_PetAllMageAct);
-            long petAllAdf = self.GetAsLong(NumericType.Now_PetAllAdf);
-            long petAllDef = self.GetAsLong(NumericType.Now_PetAllDef);
-            long petAllHp = self.GetAsLong(NumericType.Now_PetAllHp);
-
-            petAllAct += (int)(NumericHelp.GetAttributeValue(rolePetInfo, NumericType.Now_MaxAct) *
-                (1 + self.GetAsFloat(NumericType.Now_PetAllActPro)));
-            petAllMageact += (int)(NumericHelp.GetAttributeValue(rolePetInfo, NumericType.Now_Mage) *
-                (1 + self.GetAsFloat(NumericType.Now_PetAllMageActPro)));
-            petAllDef += (int)(NumericHelp.GetAttributeValue(rolePetInfo, NumericType.Now_MaxDef) *
-                (1 + self.GetAsFloat(NumericType.Now_PetAllDefPro)));
-            petAllAdf += (int)(NumericHelp.GetAttributeValue(rolePetInfo, NumericType.Now_MaxAdf) *
-                (1 + self.GetAsFloat(NumericType.Now_PetAllAdfPro)));
-
-            float petAllCri = self.GetAsFloat(NumericType.Now_PetAllCri);
-            float petAllHit = self.GetAsFloat(NumericType.Now_PetAllHit);
-            float petAllDodge = self.GetAsFloat(NumericType.Now_PetAllDodge);
-
             //基础属性
             self.UpdateAttributeItem(0, self.View.EG_PetProSetItem_1RectTransform.gameObject, self.View.E_PetProSetNode_1Image.gameObject,
-                ItemViewHelp.GetAttributeIcon(NumericType.Now_MaxAct), self.GetAttributeShow(rolePetInfo, NumericType.Now_MaxAct, petAllAct));
+                ItemViewHelp.GetAttributeIcon(NumericType.Now_MaxAct), self.GetAttributeShow(rolePetInfo, NumericType.Now_MaxAct, 0));
 
             self.UpdateAttributeItem(1, self.View.EG_PetProSetItem_1RectTransform.gameObject, self.View.E_PetProSetNode_1Image.gameObject,
-                ItemViewHelp.GetAttributeIcon(NumericType.Now_Mage), self.GetAttributeShow(rolePetInfo, NumericType.Now_Mage, petAllMageact));
+                ItemViewHelp.GetAttributeIcon(NumericType.Now_Mage), self.GetAttributeShow(rolePetInfo, NumericType.Now_Mage, 0));
 
             self.UpdateAttributeItem(2, self.View.EG_PetProSetItem_1RectTransform.gameObject, self.View.E_PetProSetNode_1Image.gameObject,
-                ItemViewHelp.GetAttributeIcon(NumericType.Now_MaxDef), self.GetAttributeShow(rolePetInfo, NumericType.Now_MaxDef, petAllDef));
+                ItemViewHelp.GetAttributeIcon(NumericType.Now_MaxDef), self.GetAttributeShow(rolePetInfo, NumericType.Now_MaxDef, 0));
 
             self.UpdateAttributeItem(3, self.View.EG_PetProSetItem_1RectTransform.gameObject, self.View.E_PetProSetNode_1Image.gameObject,
-                ItemViewHelp.GetAttributeIcon(NumericType.Now_MaxAdf), self.GetAttributeShow(rolePetInfo, NumericType.Now_MaxAdf, petAllAdf));
+                ItemViewHelp.GetAttributeIcon(NumericType.Now_MaxAdf), self.GetAttributeShow(rolePetInfo, NumericType.Now_MaxAdf, 0));
 
             self.UpdateAttributeItem(4, self.View.EG_PetProSetItem_1RectTransform.gameObject, self.View.E_PetProSetNode_1Image.gameObject,
-                ItemViewHelp.GetAttributeIcon(NumericType.Now_MaxHp), self.GetAttributeShow(rolePetInfo, NumericType.Now_MaxHp, petAllHp));
+                ItemViewHelp.GetAttributeIcon(NumericType.Now_MaxHp), self.GetAttributeShow(rolePetInfo, NumericType.Now_MaxHp, 0));
 
             //特殊属性
             self.UpdateAttributeItem(0, self.View.EG_PetProSetItem_2RectTransform.gameObject, self.View.E_PetProSetNode_2Image.gameObject, "",
-                self.GetAttributeShow(rolePetInfo, NumericType.Now_Cri, petAllCri));
+                self.GetAttributeShow(rolePetInfo, NumericType.Now_Cri, 0));
             self.UpdateAttributeItem(1, self.View.EG_PetProSetItem_2RectTransform.gameObject, self.View.E_PetProSetNode_2Image.gameObject, "",
                 self.GetAttributeShow(rolePetInfo, NumericType.Now_Res, 0));
             self.UpdateAttributeItem(2, self.View.EG_PetProSetItem_2RectTransform.gameObject, self.View.E_PetProSetNode_2Image.gameObject, "",
-                self.GetAttributeShow(rolePetInfo, NumericType.Now_Hit, petAllHit));
+                self.GetAttributeShow(rolePetInfo, NumericType.Now_Hit, 0));
             self.UpdateAttributeItem(3, self.View.EG_PetProSetItem_2RectTransform.gameObject, self.View.E_PetProSetNode_2Image.gameObject, "",
-                self.GetAttributeShow(rolePetInfo, NumericType.Now_Dodge, petAllDodge));
+                self.GetAttributeShow(rolePetInfo, NumericType.Now_Dodge, 0));
         }
 
         public static long GetAsLong(this DlgPetInfo self, int numericType)

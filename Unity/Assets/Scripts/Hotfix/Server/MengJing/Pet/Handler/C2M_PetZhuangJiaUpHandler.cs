@@ -32,12 +32,8 @@ namespace ET.Server
             bagComponent.OnCostItemData(petZhuangJiaConfig.CostItem);
             petComponent.PetZhuangJiaList[request.Position] = petZhuangJiaConfig.NextID;
 
-            //刷新属性
+            //刷新属性（宠物全体属性变化时会在里面同步刷新所有宠物并通知客户端）
             Function_Fight.UnitUpdateProperty_Base(unit, true, true);
-            for (int i = petComponent.RolePetInfos.Count - 1; i >= 0; i--)
-            {
-                petComponent.UpdatePetAttribute(petComponent.RolePetInfos[i], false);
-            }
 
             await ETTask.CompletedTask;
         }

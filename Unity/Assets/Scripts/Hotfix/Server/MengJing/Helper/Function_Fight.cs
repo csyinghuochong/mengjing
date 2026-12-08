@@ -290,11 +290,6 @@ namespace ET.Server
                     defendUnit.GetComponent<AIComponent>()?.BeAttacking(attackUnit);
                     PetConfig petCof = PetConfigCategory.Instance.Get(defendUnit.ConfigId);
                     defendUnitLv = petCof.PetLv;
-                    defend_def += numericComponentDefend.GetAsLong(NumericType.Now_PetAllDef);
-                    defend_adf += numericComponentDefend.GetAsLong(NumericType.Now_PetAllAdf);
-                    defend_def += (int)(defend_def * numericComponentDefend.GetAsFloat(NumericType.Now_PetAllDefPro));
-                    defend_adf += (int)(defend_adf * numericComponentDefend.GetAsFloat(NumericType.Now_PetAllAdfPro));
-                    defendPet_dodge += numericComponentDefend.GetAsFloat(NumericType.Now_PetAllDodge);
                     break;
                 //玩家
                 case UnitType.Player:
@@ -322,15 +317,7 @@ namespace ET.Server
                     PetConfig petCof = PetConfigCategory.Instance.Get(attackUnit.ConfigId);
                     attackUnitLv = petCof.PetLv;
 
-                    //增加宠物属性
-                    ///从主人身上取
-                    attack_MaxAct += numericComponentAttack.GetAsLong(NumericType.Now_PetAllAct);
-                    attack_MageAct += numericComponentAttack.GetAsLong(NumericType.Now_PetAllMageAct);
-                    attackPet_hit += numericComponentAttack.GetAsFloat(NumericType.Now_PetAllHit);
-                    attackPet_cri += numericComponentAttack.GetAsFloat(NumericType.Now_PetAllCri);
-
-                    attack_MaxAct += (int)(attack_MaxAct * numericComponentAttack.GetAsFloat(NumericType.Now_PetAllActPro));
-                    attack_MageAct += (int)(attack_MageAct * numericComponentAttack.GetAsFloat(NumericType.Now_PetAllMageActPro));
+                    //宠物全体属性已在 PetComponentS.UpdatePetAttributeWithData 中算进宠物自身属性
 
                     //宠物没有最低攻击
                     attack_MinAct = attack_MaxAct;
@@ -1479,6 +1466,14 @@ namespace ET.Server
 
             //初始化属性
             NumericComponentS numericComponent = unit.GetComponent<NumericComponentS>();
+
+            //记录刷新前的宠物全体属性，刷新后有变化需要同步到宠物身上
+            List<long> oldPetAllValues = new List<long>();
+            foreach ((int masterType, int _) in ConfigData.PetAllToPetAttribute)
+            {
+                oldPetAllValues.Add(numericComponent.GetAsLong(masterType));
+            }
+
             numericComponent.ResetProperty();
 
             //缓存列表
@@ -2557,6 +2552,22 @@ namespace ET.Server
                 m2C_UnitNumericListUpdate.Vs = vs;
                 m2C_UnitNumericListUpdate.Ks = ks;
                 MapMessageHelper.SendToClient(unit, m2C_UnitNumericListUpdate);
+            }
+
+            //宠物全体属性有变化，刷新所有宠物
+            bool petAllChange = false;
+            for (int i = 0; i < ConfigData.PetAllToPetAttribute.Count; i++)
+            {
+                if (oldPetAllValues[i] != numericComponent.GetAsLong(ConfigData.PetAllToPetAttribute[i].Item1))
+                {
+                    petAllChange = true;
+                    break;
+                }
+            }
+
+            if (petAllChange)
+            {
+                unit.GetComponent<PetComponentS>()?.UpdateAllPetAttribute(notice);
             }
         }
 

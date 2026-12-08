@@ -2095,6 +2095,31 @@ namespace ET
 
         
         /// <summary>
+        /// 主人身上的宠物全体属性 -> 算进宠物自身的属性
+        /// Item1=主人属性(Now_PetAllXxx) Item2=宠物属性
+        /// </summary>
+        [StaticField]
+        public static List<(int, int)> PetAllToPetAttribute = new List<(int, int)>()
+        {
+            (NumericType.Now_PetAllAct, NumericType.Base_MaxAct_Add),
+            (NumericType.Now_PetAllMageAct, NumericType.Base_Mage_Add),
+            (NumericType.Now_PetAllDef, NumericType.Base_MaxDef_Add),
+            (NumericType.Now_PetAllAdf, NumericType.Base_MaxAdf_Add),
+            (NumericType.Now_PetAllHp, NumericType.Base_MaxHp_Add),
+
+            (NumericType.Now_PetAllActPro, NumericType.Base_MaxAct_Mul),
+            (NumericType.Now_PetAllMageActPro, NumericType.Base_Mage_Mul),
+            (NumericType.Now_PetAllDefPro, NumericType.Base_MaxDef_Mul),
+            (NumericType.Now_PetAllAdfPro, NumericType.Base_MaxAdf_Mul),
+            (NumericType.Now_PetAllHpPro, NumericType.Base_MaxHp_Mul),
+
+            (NumericType.Now_PetAllCri, NumericType.Base_Cri_Add),
+            (NumericType.Now_PetAllHit, NumericType.Base_Hit_Add),
+            (NumericType.Now_PetAllDodge, NumericType.Base_Dodge_Add),
+            (NumericType.Now_PetAllRes, NumericType.Base_Res_Add),
+        };
+
+        /// <summary>
         /// 宠物共鸣属性配置 key=属性id value=名字 value2=开启条件 等级&道具
         /// </summary>
         [StaticField]
