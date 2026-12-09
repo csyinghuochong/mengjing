@@ -18,8 +18,28 @@ MonoBehaviour:
       type: 3}
     Speed: 1
     NextStateName: 
-  - StateName: Walk
-    AnimationClip: {fileID: 1827226128182048838, guid: 8f37833ff7077bf4f9b075803c03e66d,
+  - StateName: Act_1
+    AnimationClip: {fileID: 1827226128182048838, guid: 9fc584916c4b04649bf7da466bccccd1,
+      type: 3}
+    Speed: 1
+    NextStateName: 
+  - StateName: Act_2
+    AnimationClip: {fileID: 1827226128182048838, guid: c1b270d4ca878ee44a17af4a5cb43db5,
+      type: 3}
+    Speed: 1
+    NextStateName: 
+  - StateName: Act_3
+    AnimationClip: {fileID: 1827226128182048838, guid: 9afe7c4ff7bc304499da2c9665c0061e,
+      type: 3}
+    Speed: 1
+    NextStateName: 
+  - StateName: Act_11
+    AnimationClip: {fileID: 3393515755650681429, guid: cc9ed1860db53ef488d9110b1ddb05df,
+      type: 3}
+    Speed: 1
+    NextStateName: 
+  - StateName: Death
+    AnimationClip: {fileID: 1669706005763027416, guid: db8c41b5ae36eae419ab24f126e3cebd,
       type: 3}
     Speed: 1
     NextStateName: 
@@ -28,38 +48,18 @@ MonoBehaviour:
       type: 3}
     Speed: 1
     NextStateName: 
-  - StateName: Attack
-    AnimationClip: {fileID: -2167989987809868982, guid: 6bb94e297e0ec31458d4a02700ba7fb1,
-      type: 3}
-    Speed: 1
-    NextStateName: Idle
-  - StateName: Act_1
-    AnimationClip: {fileID: 1827226128182048838, guid: 9fc584916c4b04649bf7da466bccccd1,
-      type: 3}
-    Speed: 1
-    NextStateName: Idle
-  - StateName: Act_2
-    AnimationClip: {fileID: 1827226128182048838, guid: c1b270d4ca878ee44a17af4a5cb43db5,
-      type: 3}
-    Speed: 1
-    NextStateName: Idle
-  - StateName: Act_3
-    AnimationClip: {fileID: 1827226128182048838, guid: 9afe7c4ff7bc304499da2c9665c0061e,
-      type: 3}
-    Speed: 1
-    NextStateName: Idle
-  - StateName: Death
-    AnimationClip: {fileID: 1669706005763027416, guid: db8c41b5ae36eae419ab24f126e3cebd,
+  - StateName: Skill_1
+    AnimationClip: {fileID: 1827226128182048838, guid: e8fa9fab595fbf34e927fa2a9c26df87,
       type: 3}
     Speed: 1
     NextStateName: 
-  - StateName: Hit
-    AnimationClip: {fileID: 7242944874435170695, guid: 08f926159bdd4834bbd13e7b98c5f253,
+  - StateName: Skill_2
+    AnimationClip: {fileID: 6596585686817184748, guid: 73e3ef312307be1489d0dd207e7d933e,
       type: 3}
     Speed: 1
-    NextStateName: Idle
-  - StateName: Dizzy
-    AnimationClip: {fileID: -7703048075201303486, guid: dc82283a38dae7a41a9bceaed109760a,
+    NextStateName: 
+  - StateName: Skill_6
+    AnimationClip: {fileID: 1827226128182048838, guid: 7aa761ed5005a694ba9be1a6434d4c93,
       type: 3}
     Speed: 1
     NextStateName: 
