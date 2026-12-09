@@ -182,6 +182,20 @@ namespace ET.Client
             }
         }
 
+        /// <summary>
+        /// 宠物捕获属性加成
+        /// </summary>
+        private static float GetPetZhuaBuPro(this DlgZhuaPu self)
+        {
+            Unit unit = UnitHelper.GetMyUnitFromClientScene(self.Root());
+            if (unit == null)
+            {
+                return 0f;
+            }
+
+            return unit.GetComponent<NumericComponentC>().GetAsFloat(NumericType.Now_PetZhuaBuPro);
+        }
+
         #region 新的抓捕逻辑
         public static void UpdateTyp2_Gailv(this DlgZhuaPu self)
         {
@@ -190,7 +204,7 @@ namespace ET.Client
                 return;
             }
 
-            int gailv = CommonHelp.GetZhuPuType2_GaiLv(self.MonsterId,self.BabyType , self.ItemId, 1);
+            int gailv = CommonHelp.GetZhuPuType2_GaiLv(self.MonsterId,self.BabyType , self.ItemId, 1, self.GetPetZhuaBuPro());
             self.View.E_TextGaiLvText.text = string.Format("抓捕成功率： {0}%", (gailv * 0.01f).ToString("0.000"));
         }
         
@@ -204,7 +218,7 @@ namespace ET.Client
                 return;
             }
 
-            int gailv = CommonHelp.GetZhuPuType1_GaiLv(self.MonsterId, self.ItemId, 1);
+            int gailv = CommonHelp.GetZhuPuType1_GaiLv(self.MonsterId, self.ItemId, 1, self.GetPetZhuaBuPro());
             self.View.E_TextGaiLvText.text = string.Format("抓捕成功率： {0}%", (gailv * 0.01f).ToString("0.000"));
         }
         

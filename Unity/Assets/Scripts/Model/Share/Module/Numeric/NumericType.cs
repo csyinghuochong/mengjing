@@ -1239,5 +1239,13 @@
         public const int Base_XunBaoPro_Add = Now_XunBaoPro * 100 + 3;               //属性附加
         public const int Extra_Buff_XunBaoPro_Add = Now_XunBaoPro * 100 + 11;        //属性Buff附加加法
         public const int Extra_Buff_XunBaoPro_Mul = Now_XunBaoPro * 100 + 12;        //属性Buff附加乘法
+
+        //宠物捕获  提升宠物捕获成功率(直接叠加到抓捕成功率上, 0.05 = +5%)
+        public const int Now_PetZhuaBuPro = 2449;          //宠物捕获
+        public const int Base_PetZhuaBuPro_Base = Now_PetZhuaBuPro * 100 + 1;              //属性累加
+        public const int Base_PetZhuaBuPro_Mul = Now_PetZhuaBuPro * 100 + 2;               //属性乘法
+        public const int Base_PetZhuaBuPro_Add = Now_PetZhuaBuPro * 100 + 3;               //属性附加
+        public const int Extra_Buff_PetZhuaBuPro_Add = Now_PetZhuaBuPro * 100 + 11;        //属性Buff附加加法
+        public const int Extra_Buff_PetZhuaBuPro_Mul = Now_PetZhuaBuPro * 100 + 12;        //属性Buff附加乘法
     }
 }

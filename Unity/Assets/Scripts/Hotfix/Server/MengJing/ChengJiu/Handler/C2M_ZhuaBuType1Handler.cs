@@ -31,7 +31,8 @@ namespace ET.Server
                 }
             }
 
-            int gailv = CommonHelp.GetZhuPuType1_GaiLv(zhupuUnit.ConfigId, request.ItemId, int.Parse(request.OperateType));
+            float petZhuaBuPro = unit.GetComponent<NumericComponentS>().GetAsFloat(NumericType.Now_PetZhuaBuPro);
+            int gailv = CommonHelp.GetZhuPuType1_GaiLv(zhupuUnit.ConfigId, request.ItemId, int.Parse(request.OperateType), petZhuaBuPro);
             if (RandomHelper.RandFloat01() <= gailv * 0.0001f)
             {
                 response.Message = String.Empty;

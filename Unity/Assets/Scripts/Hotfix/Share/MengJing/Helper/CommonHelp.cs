@@ -501,7 +501,8 @@ namespace  ET
             return 0;
         }
 
-        public static int GetZhuPuType2_GaiLv(int monsterid, int babytype, int itemid, int jiacheng)
+        /// <param name="petZhuaBuPro">宠物捕获属性(NumericType.Now_PetZhuaBuPro), 0.05 = +5%</param>
+        public static int GetZhuPuType2_GaiLv(int monsterid, int babytype, int itemid, int jiacheng, float petZhuaBuPro = 0f)
         {
             if (monsterid == 0)
             {
@@ -520,10 +521,16 @@ namespace  ET
             {
                 gailv += 50;
             }
+            //宠物捕获属性加成(万分比)
+            if (petZhuaBuPro > 0f)
+            {
+                gailv += (int)(petZhuaBuPro * 10000);
+            }
             return gailv;
         }
 
-        public static int GetZhuPuType1_GaiLv(int monsterid, int itemid, int jiacheng)
+        /// <param name="petZhuaBuPro">宠物捕获属性(NumericType.Now_PetZhuaBuPro), 0.05 = +5%</param>
+        public static int GetZhuPuType1_GaiLv(int monsterid, int itemid, int jiacheng, float petZhuaBuPro = 0f)
         {
             if (monsterid == 0)
             {
@@ -552,6 +559,11 @@ namespace  ET
             if (jiacheng == 2)
             {
                 gailv += 50;
+            }
+            //宠物捕获属性加成(万分比)
+            if (petZhuaBuPro > 0f)
+            {
+                gailv += (int)(petZhuaBuPro * 10000);
             }
             return gailv;
         }

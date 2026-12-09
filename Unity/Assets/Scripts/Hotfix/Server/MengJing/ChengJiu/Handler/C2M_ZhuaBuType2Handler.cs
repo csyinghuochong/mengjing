@@ -55,7 +55,8 @@ namespace ET.Server
             // 捕捉失败怪物死亡（就是隐藏 并播放特效）
             // 捕捉失败怪物逃跑（怪物随机出现在当前地图的任意一个位置）
             int babyType = zhuabuNumeric.GetAsInt(NumericType.BaByType);
-             int gailv = CommonHelp.GetZhuPuType2_GaiLv(unitzhuabu.ConfigId,babyType, request.ItemId, int.Parse(request.OperateType));
+             float petZhuaBuPro = unit.GetComponent<NumericComponentS>().GetAsFloat(NumericType.Now_PetZhuaBuPro);
+             int gailv = CommonHelp.GetZhuPuType2_GaiLv(unitzhuabu.ConfigId,babyType, request.ItemId, int.Parse(request.OperateType), petZhuaBuPro);
              if (RandomHelper.RandFloat01() <= gailv * 0.0001f)
              {
                  response.Message = String.Empty;
