@@ -33,6 +33,13 @@ namespace ET.Client
         [EntitySystem]
         private static void Destroy(this ES_ModelShow self)
         {
+            if (self.RenderTexture != null)
+            {
+                self.RenderTexture.Release();
+                UnityEngine.Object.Destroy(self.RenderTexture);
+                self.RenderTexture = null;
+            }
+
             self.DestroyWidget();
         }
 
@@ -289,6 +296,7 @@ namespace ET.Client
             if (previousTexture != null)
             {
                 previousTexture.Release();
+                UnityEngine.Object.Destroy(previousTexture);
             }
         }
 
