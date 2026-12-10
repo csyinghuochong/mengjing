@@ -26,8 +26,42 @@ namespace ET
             "LIGHTMAP_SHADOW_MIXING",
             "SHADOWS_SHADOWMASK",
 
+            "_MIXED_LIGHTING_SUBTRACTIVE",
+
             // 雾：场景只用了 Linear(FOG_LINEAR) 和 ExponentialSquared(FOG_EXP2)，没有 Exponential
             "FOG_EXP",
+
+            // 没有 Entities 包，不会用到 DOTS 实例化
+            "DOTS_INSTANCING_ON",
+
+            // 场景灯光都没有设置 Cookie
+            "_LIGHT_COOKIES",
+
+            // 只保留了 Simple 一个画质档：主光 1 级级联、无屏幕空间阴影、无软阴影
+            "_MAIN_LIGHT_SHADOWS_CASCADE",
+            "_MAIN_LIGHT_SHADOWS_SCREEN",
+            "_SHADOWS_SOFT",
+            "_SHADOWS_SOFT_LOW",
+            "_SHADOWS_SOFT_MEDIUM",
+            "_SHADOWS_SOFT_HIGH",
+
+            // Simple 档未开启的 URP 功能（URP 自己的剔除一般已处理，这里兜底）
+            "_REFLECTION_PROBE_BLENDING",
+            "_REFLECTION_PROBE_BOX_PROJECTION",
+            "_SCREEN_SPACE_OCCLUSION",
+            "_DBUFFER_MRT1",
+            "_DBUFFER_MRT2",
+            "_DBUFFER_MRT3",
+            "_LIGHT_LAYERS",
+            "_WRITE_RENDERING_LAYERS",
+            "_FORWARD_PLUS",
+
+            // 延迟渲染专用，项目使用前向渲染
+            "_RENDER_PASS_ENABLED",
+            "_GBUFFER_NORMALS_OCT",
+
+            // 调试视图
+            "DEBUG_DISPLAY",
         };
 
         public int callbackOrder => 100;
@@ -56,6 +90,16 @@ namespace ET
             }
 
             int before = data.Count;
+
+            // Meta Pass 只在编辑器烘焙光照时使用，运行时不需要
+            if (snippet.passType == PassType.Meta)
+            {
+                data.Clear();
+                Debug.LogFormat(LogType.Log, LogOption.NoStacktrace, null,
+                    "[ShaderKeywordStripper] {0} | Meta Pass | 剔除 {1}", shader.name, before);
+                return;
+            }
+
             for (int i = data.Count - 1; i >= 0; --i)
             {
                 if (ShouldStrip(data[i]))
