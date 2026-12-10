@@ -37597,13 +37597,13 @@
   },
   {
     "Id": 90109007,
-    "BuffName": "魔魂状态·霸体",
+    "BuffName": "霸体10秒",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 3000,
+    "BuffTime": 10000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 1,
@@ -37625,7 +37625,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
     "BuffEffectID": 0,
-    "BuffDescribe": "冲撞期间1200毫秒霸体，现有状态20仅免疫眩晕和禁锢",
+    "BuffDescribe": "霸体状态免疫控制",
     "BuffTargetType": [
       0
     ],
@@ -37645,7 +37645,7 @@
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 1000,
+    "BuffTime": 200,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 1,
@@ -37681,7 +37681,7 @@
   },
   {
     "Id": 90109009,
-    "BuffName": "魔魂状态·生命消耗",
+    "BuffName": "生命消耗10%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -37709,7 +37709,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "生命消耗10%",
     "BuffTargetType": [
       0
     ],
@@ -37723,13 +37723,13 @@
   },
   {
     "Id": 90109010,
-    "BuffName": "魔魂状态·持续消耗",
+    "BuffName": "持续损耗1%生命",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 3000,
+    "BuffTime": 10000,
     "BuffDelayTime": 1000,
     "BuffLoopTime": 1,
     "TargetType": 1,
@@ -37751,7 +37751,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "每秒损失当前1%生命",
     "BuffTargetType": [
       0
     ],
@@ -37765,13 +37765,13 @@
   },
   {
     "Id": 90109011,
-    "BuffName": "魔魂状态·最低攻击",
+    "BuffName": "提升600最低攻击",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 3000,
+    "BuffTime": 10000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 1,
@@ -37793,7 +37793,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "提升600最低攻击",
     "BuffTargetType": [
       0
     ],
@@ -37807,13 +37807,13 @@
   },
   {
     "Id": 90109012,
-    "BuffName": "魔魂状态·最高攻击",
+    "BuffName": "提升600最高攻击",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 3000,
+    "BuffTime": 10000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 1,
@@ -37835,7 +37835,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "提升600最高攻击",
     "BuffTargetType": [
       0
     ],
@@ -37849,13 +37849,13 @@
   },
   {
     "Id": 90109013,
-    "BuffName": "魔魂状态·攻速",
+    "BuffName": "攻速提升20%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 3000,
+    "BuffTime": 10000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 1,
@@ -37877,7 +37877,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "攻速提升20%",
     "BuffTargetType": [
       0
     ],
@@ -37891,13 +37891,13 @@
   },
   {
     "Id": 90109014,
-    "BuffName": "魔魂状态·移速",
+    "BuffName": "移速提升20%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 3000,
+    "BuffTime": 10000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 1,
@@ -37919,7 +37919,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "移速提升20%",
     "BuffTargetType": [
       0
     ],
@@ -37933,13 +37933,13 @@
   },
   {
     "Id": 90109015,
-    "BuffName": "魔魂状态·普攻增伤",
+    "BuffName": "普攻增伤50%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 3000,
+    "BuffTime": 10000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 1,
@@ -37961,7 +37961,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "普攻增伤50%",
     "BuffTargetType": [
       0
     ],
