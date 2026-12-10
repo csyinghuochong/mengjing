@@ -37649,12 +37649,12 @@
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 1,
-    "BuffScript": "RoleBuff_Attribute",
+    "BuffScript": "RoleBuff_RemoveDizziness",
     "BuffType": 5,
     "BuffBenefitType": 1,
     "buffParameterType": 0,
     "buffParameterValue": 0,
-    "buffParameterValue2": "20000101,20000102,20000103,21020300,29010300,80005011,80005031,80005051,80005106,80005301,90000030,80001030,81000120,81000130,90000002,90000007,90000008,90000009,90000010,90001021,90001022,90001023,90001024,90001025,90001026,90092003,90104011,90104023,90104032,90105011,90105015,90105308,90106104,90106303,90202005,90503131,90610051,91000001,91000002,91000003,91000004,82000101,82000203,82001101,82001201,82001302,82001303,82002001,82002101,82002201,82002301,82002303,82003001,82003303,82004102,92000028,92002004,92003001,92021001,92024001,92033002,96001015,90010003,97001004,97003002,97005003,97007001,97009004,97010002,90108001,90108005,90108012,90109001,90109002",
+    "buffParameterValue2": "",
     "buffParameterValueType": 0,
     "buffParameterValueDef": 0,
     "BuffAddClass": 0,
@@ -37667,7 +37667,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
     "BuffEffectID": 0,
-    "BuffDescribe": "",
+    "BuffDescribe": "解除眩晕状态",
     "BuffTargetType": [
       0
     ],
@@ -38479,7 +38479,7 @@
   },
   {
     "Id": 90109028,
-    "BuffName": "雷霆一击·易伤",
+    "BuffName": "易伤",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -38507,7 +38507,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "受到伤害提高18%",
     "BuffTargetType": [
       0
     ],
@@ -38521,7 +38521,7 @@
   },
   {
     "Id": 90109029,
-    "BuffName": "雷霆一击·易伤",
+    "BuffName": "易伤",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -38549,7 +38549,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "受到伤害提高21%",
     "BuffTargetType": [
       0
     ],
@@ -38563,7 +38563,7 @@
   },
   {
     "Id": 90109030,
-    "BuffName": "雷霆一击·易伤",
+    "BuffName": "易伤",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -38591,7 +38591,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "受到伤害提高24%",
     "BuffTargetType": [
       0
     ],
@@ -38605,7 +38605,7 @@
   },
   {
     "Id": 90109031,
-    "BuffName": "雷霆一击·易伤",
+    "BuffName": "易伤",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -38633,7 +38633,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "受到伤害提高27%",
     "BuffTargetType": [
       0
     ],
@@ -38647,7 +38647,7 @@
   },
   {
     "Id": 90109032,
-    "BuffName": "雷霆一击·易伤",
+    "BuffName": "易伤",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -38675,7 +38675,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "受到伤害提高30%",
     "BuffTargetType": [
       0
     ],
@@ -38689,7 +38689,7 @@
   },
   {
     "Id": 90109033,
-    "BuffName": "深渊炸弹·叠加减速",
+    "BuffName": "叠加减速10%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -38717,7 +38717,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "移动速度降低10%，最多5层，持续3秒",
     "BuffTargetType": [
       0
     ],
