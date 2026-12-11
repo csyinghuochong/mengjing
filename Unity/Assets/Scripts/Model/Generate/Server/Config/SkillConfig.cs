@@ -293,7 +293,7 @@ namespace ET
         public double SkillRigidity;
 
         /// <summary>
-        /// 0
+        /// 技能持续时间
         /// </summary>
         public int SkillLiveTime;
 
