@@ -7,7 +7,7 @@ namespace ET
 {
     /// <summary>
     /// 运行时资源调试面板（编辑器和真机通用，OnGUI绘制，不依赖UI预制体）。
-    /// 显示：内存占用、当前已加载资源（引用数）、最近加载记录、最近卸载记录（最近一批高亮）。
+    /// 显示：帧率、内存占用、当前已加载资源（引用数）、最近加载记录、最近卸载记录（最近一批高亮）。
     /// 开关：右上角「资源」按钮 / 编辑器F9 / 代码 ResourceDebugInfo.Enabled。
     /// </summary>
     public class ResourceDebugOverlay : MonoBehaviour
@@ -34,6 +34,12 @@ namespace ET
         private string memoryLine1 = string.Empty;
         private string memoryLine2 = string.Empty;
         private long peakProcessMemory;
+
+        // 帧率统计（每个统计周期结束时计算一次）
+        private int fpsFrames;
+        private float fpsWindowStart = -1f;
+        private float fpsWorstFrame;
+        private string fpsLine = string.Empty;
         private Vector2 scroll;
         private bool dragging;
         private Vector2 lastDragPosition;
@@ -77,6 +83,16 @@ namespace ET
                 ResourceDebugInfo.Enabled = !ResourceDebugInfo.Enabled;
             }
 #endif
+            if (ResourceDebugInfo.Enabled)
+            {
+                this.UpdateFps();
+            }
+            else
+            {
+                // 面板关闭时不统计，重新打开时从头开始
+                this.fpsWindowStart = -1f;
+            }
+
             if (ResourceDebugInfo.Enabled && Time.realtimeSinceStartup >= this.nextRefreshTime)
             {
                 this.nextRefreshTime = Time.realtimeSinceStartup + RefreshInterval;
@@ -116,6 +132,45 @@ namespace ET
             }
 
             this.RefreshMemory();
+        }
+
+        private void UpdateFps()
+        {
+            float now = Time.realtimeSinceStartup;
+            if (this.fpsWindowStart < 0f)
+            {
+                this.fpsWindowStart = now;
+                this.fpsFrames = 0;
+                this.fpsWorstFrame = 0f;
+                this.fpsLine = "帧率 统计中...";
+                return;
+            }
+
+            this.fpsFrames++;
+            this.fpsWorstFrame = Mathf.Max(this.fpsWorstFrame, Time.unscaledDeltaTime);
+            float elapsed = now - this.fpsWindowStart;
+            if (elapsed < RefreshInterval)
+            {
+                return;
+            }
+
+            float fps = this.fpsFrames / elapsed;
+            float avgMs = elapsed * 1000f / this.fpsFrames;
+            int target = Application.targetFrameRate > 0
+                    ? Application.targetFrameRate
+                    : Application.isMobilePlatform ? 30 : Mathf.RoundToInt((float)Screen.currentResolution.refreshRateRatio.value);
+            if (QualitySettings.vSyncCount > 0)
+            {
+                target = Mathf.RoundToInt((float)Screen.currentResolution.refreshRateRatio.value / QualitySettings.vSyncCount);
+            }
+
+            // 达到目标90%以上绿色，60%以上黄色，否则红色
+            string color = fps >= target * 0.9f ? "#9EE493" : fps >= target * 0.6f ? "#FFD966" : "#FF6B6B";
+            this.fpsLine = $"<color={color}>帧率 {fps:0.0}</color>   平均帧耗时 {avgMs:0.0}ms   最慢一帧 {this.fpsWorstFrame * 1000f:0.0}ms   目标 {target}";
+
+            this.fpsWindowStart = now;
+            this.fpsFrames = 0;
+            this.fpsWorstFrame = 0f;
         }
 
         private void RefreshMemory()
@@ -246,6 +301,10 @@ namespace ET
             GUI.Label(new Rect(x, y, w, 24f),
                 $"{this.summary}    累计加载 {ResourceDebugInfo.TotalLoadCount}  卸载 {ResourceDebugInfo.TotalUnloadCount}", this.headerStyle);
             y += 28f;
+
+            // 帧率
+            GUI.Label(new Rect(x, y, w, 24f), this.fpsLine, this.rowStyle);
+            y += 24f;
 
             // 内存
             GUI.Label(new Rect(x, y, w, 24f), this.memoryLine1, this.rowStyle);
