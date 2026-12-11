@@ -5016,6 +5016,11 @@ PrefabInstance:
       propertyPath: startDelay.scalar
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 744258597170692317, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 744258597382810820, guid: 04efde2ee04091a4db3ad0e044ede182,
         type: 3}
       propertyPath: startDelay.scalar
@@ -5106,6 +5111,11 @@ PrefabInstance:
       propertyPath: startDelay.scalar
       value: 0.07
       objectReference: {fileID: 0}
+    - target: {fileID: 3083018972668990755, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4230043569853054793, guid: 04efde2ee04091a4db3ad0e044ede182,
         type: 3}
       propertyPath: startDelay.scalar
@@ -5144,6 +5154,11 @@ PrefabInstance:
       propertyPath: startDelay.scalar
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 744258597170692317, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 744258597382810820, guid: 04efde2ee04091a4db3ad0e044ede182,
         type: 3}
       propertyPath: startDelay.scalar
@@ -5163,6 +5178,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: FX_earth_skill_path_04 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 744258597443500299, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 744258597443500302, guid: 04efde2ee04091a4db3ad0e044ede182,
         type: 3}
@@ -5234,6 +5254,11 @@ PrefabInstance:
       propertyPath: startDelay.scalar
       value: 0.07
       objectReference: {fileID: 0}
+    - target: {fileID: 3083018972668990755, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4230043569853054793, guid: 04efde2ee04091a4db3ad0e044ede182,
         type: 3}
       propertyPath: startDelay.scalar
@@ -5270,6 +5295,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 960287848, guid: 04efde2ee04091a4db3ad0e044ede182, type: 3}
       propertyPath: startDelay.scalar
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 744258597170692317, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 744258597382810820, guid: 04efde2ee04091a4db3ad0e044ede182,
@@ -5362,6 +5392,11 @@ PrefabInstance:
       propertyPath: startDelay.scalar
       value: 0.07
       objectReference: {fileID: 0}
+    - target: {fileID: 3083018972668990755, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4230043569853054793, guid: 04efde2ee04091a4db3ad0e044ede182,
         type: 3}
       propertyPath: startDelay.scalar
@@ -5398,6 +5433,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 960287848, guid: 04efde2ee04091a4db3ad0e044ede182, type: 3}
       propertyPath: startDelay.scalar
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 744258597170692317, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 744258597382810820, guid: 04efde2ee04091a4db3ad0e044ede182,
@@ -5490,6 +5530,11 @@ PrefabInstance:
       propertyPath: startDelay.scalar
       value: 0.07
       objectReference: {fileID: 0}
+    - target: {fileID: 3083018972668990755, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4230043569853054793, guid: 04efde2ee04091a4db3ad0e044ede182,
         type: 3}
       propertyPath: startDelay.scalar
@@ -5524,14 +5569,33 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6689527815307326969}
     m_Modifications:
+    - target: {fileID: 960287846, guid: 04efde2ee04091a4db3ad0e044ede182, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 960287848, guid: 04efde2ee04091a4db3ad0e044ede182, type: 3}
       propertyPath: startDelay.scalar
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 744258597170692290, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 744258597170692317, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 744258597382810820, guid: 04efde2ee04091a4db3ad0e044ede182,
         type: 3}
       propertyPath: startDelay.scalar
       value: 0.07
+      objectReference: {fileID: 0}
+    - target: {fileID: 744258597382810822, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 744258597443500297, guid: 04efde2ee04091a4db3ad0e044ede182,
         type: 3}
@@ -5608,6 +5672,11 @@ PrefabInstance:
       propertyPath: startDelay.scalar
       value: 0.07
       objectReference: {fileID: 0}
+    - target: {fileID: 744258597897249290, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2922137078644106897, guid: 04efde2ee04091a4db3ad0e044ede182,
         type: 3}
       propertyPath: startDelay.scalar
@@ -5618,9 +5687,44 @@ PrefabInstance:
       propertyPath: startDelay.scalar
       value: 0.07
       objectReference: {fileID: 0}
+    - target: {fileID: 3083018972668990754, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3083018972668990755, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3512437490604926622, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4230043569853054793, guid: 04efde2ee04091a4db3ad0e044ede182,
         type: 3}
       propertyPath: startDelay.scalar
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4230043569853054806, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5616400912222579254, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5616400912222579255, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6281104974049493606, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6281104974049493609, guid: 04efde2ee04091a4db3ad0e044ede182,
@@ -5632,6 +5736,11 @@ PrefabInstance:
         type: 3}
       propertyPath: startDelay.scalar
       value: 0.07
+      objectReference: {fileID: 0}
+    - target: {fileID: 8686052685149429562, guid: 04efde2ee04091a4db3ad0e044ede182,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
