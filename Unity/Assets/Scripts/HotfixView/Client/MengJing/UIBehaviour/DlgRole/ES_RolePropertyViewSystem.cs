@@ -211,6 +211,12 @@ namespace ET.Client
                 return;
             }
 
+            // 没有配置属性说明的属性不弹提示
+            if (!ItemViewData.PropertyHint.TryGetValue(property.NumericType, out string hint) || string.IsNullOrEmpty(hint))
+            {
+                return;
+            }
+
             TimerComponent timer = self.Root().GetComponent<TimerComponent>();
             ETCancellationToken cancellation = new();
             self.PropertyHintCancellation = cancellation;
