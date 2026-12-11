@@ -6,8 +6,9 @@ namespace ET
 {
     /// <summary>
     /// 当前已加载资源的一项快照。
+    /// 注意：保持为class。热更代码里对struct做List.Sort等泛型操作时，IL2CPP可能没有对应的AOT实例，iOS上会崩溃。
     /// </summary>
-    public struct ResourceDebugItem
+    public sealed class ResourceDebugItem
     {
         public string Location;
         public string TypeName;
@@ -23,7 +24,7 @@ namespace ET
     /// <summary>
     /// 一条加载/卸载记录。
     /// </summary>
-    public struct ResourceDebugRecord
+    public sealed class ResourceDebugRecord
     {
         public string Location;
         public string TypeName;

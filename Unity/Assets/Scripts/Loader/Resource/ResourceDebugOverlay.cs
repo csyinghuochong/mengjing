@@ -1,12 +1,13 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Profiling;
 
 namespace ET
 {
     /// <summary>
     /// 运行时资源调试面板（编辑器和真机通用，OnGUI绘制，不依赖UI预制体）。
-    /// 显示：当前已加载资源（引用数）、最近加载记录、最近卸载记录（最近一批高亮）。
+    /// 显示：内存占用、当前已加载资源（引用数）、最近加载记录、最近卸载记录（最近一批高亮）。
     /// 开关：右上角「资源」按钮 / 编辑器F9 / 代码 ResourceDebugInfo.Enabled。
     /// </summary>
     public class ResourceDebugOverlay : MonoBehaviour
@@ -30,6 +31,9 @@ namespace ET
         private string search = string.Empty;
         private float nextRefreshTime;
         private string summary = string.Empty;
+        private string memoryLine1 = string.Empty;
+        private string memoryLine2 = string.Empty;
+        private long peakProcessMemory;
         private Vector2 scroll;
         private bool dragging;
         private Vector2 lastDragPosition;
@@ -110,6 +114,45 @@ namespace ET
             {
                 this.summary = "获取资源信息失败: " + e.Message;
             }
+
+            this.RefreshMemory();
+        }
+
+        private void RefreshMemory()
+        {
+            long process = AppMemoryHelper.GetProcessMemory();
+            long available = AppMemoryHelper.GetAvailableMemory();
+            if (process > this.peakProcessMemory)
+            {
+                this.peakProcessMemory = process;
+            }
+
+            // 剩余可用少于500MB标黄，少于200MB标红（iOS按它判断是否杀进程）
+            string color = available < 0 ? "#FFFFFF" : available < 200L << 20 ? "#FF6B6B" : available < 500L << 20 ? "#FFD966" : "#9EE493";
+            this.memoryLine1 = $"<color={color}>{AppMemoryHelper.ProcessMemoryName} {FormatBytes(process)}</color>"
+                    + $"   峰值 {FormatBytes(this.peakProcessMemory)}"
+                    + (available >= 0 ? $"   <color={color}>剩余可用 {FormatBytes(available)}</color>" : string.Empty)
+                    + $"   设备内存 {SystemInfo.systemMemorySize}MB";
+
+            long graphics = Profiler.GetAllocatedMemoryForGraphicsDriver();
+            this.memoryLine2 = $"Unity已分配 {FormatBytes(Profiler.GetTotalAllocatedMemoryLong())} / 保留 {FormatBytes(Profiler.GetTotalReservedMemoryLong())}"
+                    + $"   托管堆 {FormatBytes(Profiler.GetMonoUsedSizeLong())} / {FormatBytes(Profiler.GetMonoHeapSizeLong())}"
+                    + (graphics > 0 ? $"   显存 {FormatBytes(graphics)}" : string.Empty);
+        }
+
+        private static string FormatBytes(long bytes)
+        {
+            if (bytes < 0)
+            {
+                return "-";
+            }
+
+            if (bytes >= 1L << 30)
+            {
+                return $"{bytes / (double)(1L << 30):0.00}GB";
+            }
+
+            return $"{bytes / (double)(1L << 20):0.0}MB";
         }
 
         private void OnGUI()
@@ -202,6 +245,12 @@ namespace ET
             // 汇总
             GUI.Label(new Rect(x, y, w, 24f),
                 $"{this.summary}    累计加载 {ResourceDebugInfo.TotalLoadCount}  卸载 {ResourceDebugInfo.TotalUnloadCount}", this.headerStyle);
+            y += 28f;
+
+            // 内存
+            GUI.Label(new Rect(x, y, w, 24f), this.memoryLine1, this.rowStyle);
+            y += 24f;
+            GUI.Label(new Rect(x, y, w, 24f), this.memoryLine2, this.rowStyle);
             y += 28f;
 
             // 操作按钮
