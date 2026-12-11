@@ -258,7 +258,7 @@ namespace ET.Client
                     }
                     else
                     {
-                        GameObject go = UnityEngine.Object.Instantiate(self.View.EG_PlayerInfoItem_OtherRectTransform.gameObject);
+                        GameObject go = AssetsReference.Instantiate(self.View.EG_PlayerInfoItem_OtherRectTransform.gameObject);
                         self.ShowPlayerInfo(i, go, rankingInfos[i]);
                         go.SetActive(true);
                         CommonViewHelper.SetParent(go, self.View.EG_RankingListNodeRectTransform.gameObject);

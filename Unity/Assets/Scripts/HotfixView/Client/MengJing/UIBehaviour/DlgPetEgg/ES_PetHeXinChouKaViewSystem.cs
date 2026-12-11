@@ -29,9 +29,9 @@ namespace ET.Client
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             string[] itemInfo10 = GlobalValueConfigCategory.Instance.Value_111.Split('@')[0].Split(';');
             string path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, ItemConfigCategory.Instance.Get(int.Parse(itemInfo10[0])).Icon);
-            Sprite sp1 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path1);
+            Sprite sp1 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path1, self);
 
-            self.E_ItemImageIcon10Image.sprite = sp1;
+            self.E_ItemImageIcon10Image.BindSprite(sp1);
             int exlporeNumber = UnitHelper.GetMyUnitFromClientScene(self.Root()).GetComponent<NumericComponentC>().GetAsInt(NumericType.PetHeXinExploreNumber);
             string[] set = GlobalValueConfigCategory.Instance.Value_112.Split(';');
             float discount;
@@ -51,9 +51,9 @@ namespace ET.Client
 
             string[] itemInfo1 = GlobalValueConfigCategory.Instance.Value_110.Split('@')[0].Split(';');
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, ItemConfigCategory.Instance.Get(int.Parse(itemInfo1[0])).Icon);
-            Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+            Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-            self.E_ItemImageIconImage.sprite = sp;
+            self.E_ItemImageIconImage.BindSprite(sp);
             long haveNumber1 = self.Root().GetComponent<BagComponentC>().GetItemNumber(int.Parse(itemInfo1[0]));
             self.E_Text_CostNumberText.text = string.Format("{0}/{1}", haveNumber1, itemInfo1[1]);
 

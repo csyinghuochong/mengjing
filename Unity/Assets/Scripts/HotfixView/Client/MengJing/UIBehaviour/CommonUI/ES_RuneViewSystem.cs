@@ -43,15 +43,6 @@ namespace ET.Client
         {
             if (self.AssetList != null)
             {
-                ResourcesLoaderComponent resourcesLoaderComponent = self.Root()?.GetComponent<ResourcesLoaderComponent>();
-                if (resourcesLoaderComponent != null)
-                {
-                    for (int i = 0; i < self.AssetList.Count; i++)
-                    {
-                        resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-                    }
-                }
-
                 self.AssetList.Clear();
             }
 
@@ -301,8 +292,8 @@ namespace ET.Client
                         self.AssetList.Add(SocketItemPrefabPath);
                     }
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(SocketItemPrefabPath);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, contentTrans);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(SocketItemPrefabPath, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, contentTrans);
                     item.BindTrans(go.transform);
                     self.SocketItems.Add(i, item);
                 }
@@ -386,7 +377,7 @@ namespace ET.Client
             Sprite iconSprite = self.LoadRuneIcon(runeConfig.Icon);
             if (iconSprite != null)
             {
-                self.E_RuneIconImage.sprite = iconSprite;
+                self.E_RuneIconImage.BindSprite(iconSprite);
             }
 
             self.E_RuneNameText.text = runeConfig.Name;
@@ -475,14 +466,14 @@ namespace ET.Client
             }
 
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(RuneBagPrefabPath);
+            GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(RuneBagPrefabPath, self);
             if (prefab == null)
             {
                 Log.Error($"符文背包预制体加载失败：{RuneBagPrefabPath}");
                 return null;
             }
 
-            GameObject go = UnityEngine.Object.Instantiate(prefab, self.uiTransform);
+            GameObject go = AssetsReference.Instantiate(prefab, self.uiTransform);
             go.SetActive(false);
 
             if (!self.AssetList.Contains(RuneBagPrefabPath))
@@ -509,7 +500,7 @@ namespace ET.Client
             }
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, icon);
-            return self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            return self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
         }
 
         /// <summary>

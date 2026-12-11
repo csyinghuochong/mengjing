@@ -32,14 +32,14 @@ namespace ET.Client
 
             ItemConfig itemconfig = ItemConfigCategory.Instance.Get(self.ItemID);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemconfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_ItemHeroIonImage.sprite = sp;
+            self.E_ItemHeroIonImage.BindSprite(sp);
             string qualityiconStr = FunctionUI.ItemQualiytoPath(itemconfig.ItemQuality);
             string path2 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconStr);
-            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2);
+            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2, self);
 
-            self.E_ImageQualityImage.sprite = sp2;
+            self.E_ImageQualityImage.BindSprite(sp2);
 
             self.E_Lab_PetNameText.text = itemconfig.ItemName;
             self.E_Lab_PetNameText.color = FunctionUI.QualityReturnColor(itemconfig.ItemQuality);

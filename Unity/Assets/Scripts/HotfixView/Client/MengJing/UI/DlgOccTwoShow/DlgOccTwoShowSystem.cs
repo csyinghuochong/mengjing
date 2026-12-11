@@ -32,11 +32,11 @@ namespace ET.Client
         public static async ETTask ShowSkillList(this DlgOccTwoShow self, int occTwo)
         {
             var path = ABPathHelper.GetUGUIPath("Item/Item_CommonSkillItem");
-            var bundleGameObject = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(path);
+            var bundleGameObject = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(path, self);
             OccupationTwoConfig twoConfig = OccupationTwoConfigCategory.Instance.Get(occTwo);
             for (int i = 0; i < twoConfig.SkillID.Length; i++)
             {
-                GameObject go = UnityEngine.Object.Instantiate(bundleGameObject);
+                GameObject go = AssetsReference.Instantiate(bundleGameObject);
                 CommonViewHelper.SetParent(go, self.View.EG_SkillListItemRectTransform.gameObject);
                 Scroll_Item_CommonSkillItem ui_item = self.AddChild<Scroll_Item_CommonSkillItem>(go);
                 ui_item.uiTransform = go.transform;

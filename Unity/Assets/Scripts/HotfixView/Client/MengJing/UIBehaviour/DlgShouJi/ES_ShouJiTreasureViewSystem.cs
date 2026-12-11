@@ -53,11 +53,6 @@ namespace ET.Client
         [EntitySystem]
         private static void Destroy(this ES_ShouJiTreasure self)
         {
-            ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            for (int i = 0; i < self.AssetList.Count; i++)
-            {
-                resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-            }
 
             self.AssetList.Clear();
             self.AssetList = null;
@@ -69,7 +64,7 @@ namespace ET.Client
             Dictionary<int, List<int>> keyValuePairs = ShouJiItemConfigCategory.Instance.TreasureList;
             foreach (var item in keyValuePairs.Keys)
             {
-                GameObject taskTypeItem = GameObject.Instantiate(self.UIShouJiTreasureType);
+                GameObject taskTypeItem = AssetsReference.Instantiate(self.UIShouJiTreasureType);
                 taskTypeItem.SetActive(true);
                 CommonViewHelper.SetParent(taskTypeItem, self.TypeListNode);
 
@@ -186,8 +181,8 @@ namespace ET.Client
                         self.AssetList.Add(path);
                     }
 
-                    var bundleGameObject = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject taskTypeItem = UnityEngine.Object.Instantiate(bundleGameObject, self.ItemListNode.transform);
+                    var bundleGameObject = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject taskTypeItem = AssetsReference.Instantiate(bundleGameObject, self.ItemListNode.transform);
                     taskTypeItem.SetActive(true);
                     uIShouJiTreasureItem = self.AddChild<UIShouJiTreasureItemComponent, GameObject>(taskTypeItem);
                     self.TreasureItemList.Add(uIShouJiTreasureItem);

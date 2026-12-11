@@ -223,9 +223,9 @@ namespace ET.Client
 
             ItemConfig itemconfig = ItemConfigCategory.Instance.Get(binfo.ItemID);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemconfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.ES_CommonItem_Copy.E_ItemIconImage.sprite = sp;
+            self.ES_CommonItem_Copy.E_ItemIconImage.BindSprite(sp);
             self.ES_CommonItem_Copy.E_ItemQualityImage.gameObject.SetActive(false);
             self.ES_CommonItem_Copy.E_BindingImage.gameObject.SetActive(false);
         }

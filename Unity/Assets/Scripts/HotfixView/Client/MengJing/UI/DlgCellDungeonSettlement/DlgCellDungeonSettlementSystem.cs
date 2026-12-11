@@ -49,9 +49,9 @@ namespace ET.Client
             // self.View.E_Text_goldText.text = m2C_FubenSettlement.RewardGold.ToString();
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             string prefabPath = "Assets/Bundles/UI/Item/Item_CommonItem.prefab";
-            GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(prefabPath);
+            GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(prefabPath, self);
             
-            GameObject gameObject2 = UnityEngine.Object.Instantiate(prefab, self.View.E_RewardListScrollRect.transform.Find("Content").gameObject.transform);
+            GameObject gameObject2 = AssetsReference.Instantiate(prefab, self.View.E_RewardListScrollRect.transform.Find("Content").gameObject.transform);
             Scroll_Item_CommonItem item2 = self.AddChild<Scroll_Item_CommonItem>();
             item2.BindTrans(gameObject2.transform);
             ItemInfo bagInfo2 = new ItemInfo();
@@ -60,7 +60,7 @@ namespace ET.Client
             item2.Refresh(bagInfo2, ItemOperateEnum.None);
             item2.E_ItemNumText.text = ShowNum(m2C_FubenSettlement.RewardExp);
             
-            GameObject gameObject1 = UnityEngine.Object.Instantiate(prefab, self.View.E_RewardListScrollRect.transform.Find("Content").gameObject.transform);
+            GameObject gameObject1 = AssetsReference.Instantiate(prefab, self.View.E_RewardListScrollRect.transform.Find("Content").gameObject.transform);
             Scroll_Item_CommonItem item1 = self.AddChild<Scroll_Item_CommonItem>();
             item1.BindTrans(gameObject1.transform);
             ItemInfo bagInfo1 = new ItemInfo();

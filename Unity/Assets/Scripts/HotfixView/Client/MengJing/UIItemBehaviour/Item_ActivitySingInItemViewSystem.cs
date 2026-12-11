@@ -43,7 +43,7 @@ namespace ET.Client
             int itemId = int.Parse(itemInfo[0]);    
             int itemNum = int.Parse(itemInfo[1]);
             ItemConfig itemConfig= ItemConfigCategory.Instance.Get(itemId);     
-            self.E_ItemIconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon));
+            self.E_ItemIconImage.BindSprite(self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon), self));
             self.E_ItemNumText.text = itemInfo[1];
             self.ItemInfo = new ItemInfo() { ItemID = itemId, ItemNum = itemNum };
             

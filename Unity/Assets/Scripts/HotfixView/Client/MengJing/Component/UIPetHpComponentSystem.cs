@@ -137,7 +137,7 @@ namespace ET.Client
 
             string imageHp = canAttack ? ConfigData.UI_pro_4_2 : ConfigData.UI_pro_3_2;
             Sprite sp = rc.Get<GameObject>(imageHp).GetComponent<Image>().sprite;
-            self.Img_HpValue.GetComponent<Image>().sprite = sp;
+            self.Img_HpValue.GetComponent<Image>().BindSprite(sp);
 
             self.Lal_Name = rc.Get<GameObject>("Lal_Name");
             self.Lal_JiaZuName = rc.Get<GameObject>("Lal_JiaZuName");

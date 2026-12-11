@@ -96,9 +96,9 @@ namespace ET.Client
 
             string[] itemInfo = GlobalValueConfigCategory.Instance.Value_39.Split('@')[0].Split(';');
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, ItemConfigCategory.Instance.Get(int.Parse(itemInfo[0])).Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_ItemImageIconImage.sprite = sp;
+            self.E_ItemImageIconImage.BindSprite(sp);
             long haveNumber = self.Root().GetComponent<BagComponentC>().GetItemNumber(int.Parse(itemInfo[0]));
             self.E_Text_CostNumberText.text = string.Format("{0}/{1}", haveNumber, itemInfo[1]);
 

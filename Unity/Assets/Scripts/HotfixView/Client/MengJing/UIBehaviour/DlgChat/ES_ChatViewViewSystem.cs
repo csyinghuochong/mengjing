@@ -75,8 +75,8 @@ namespace ET.Client
                     Scroll_Item_FriendChatItem item = self.AddChild<Scroll_Item_FriendChatItem>();
                     string path = "Assets/Bundles/UI/Item/Item_FriendChatItem.prefab";
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.E_FriendChatItemsLoopVerticalScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.E_FriendChatItemsLoopVerticalScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(go.transform);
                     self.ScrollItemFriendChatItems.Add(i, item);
                 }

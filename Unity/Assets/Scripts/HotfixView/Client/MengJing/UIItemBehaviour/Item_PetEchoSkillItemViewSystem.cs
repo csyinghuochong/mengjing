@@ -23,7 +23,7 @@ namespace ET.Client
 			SkillConfig skillConfig = SkillConfigCategory.Instance.Get(skillid);
 			string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.SkillIcon);
 			ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-			Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+			Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
 			SkillSetComponentC skillSetComponentC = self.Root().GetComponent<SkillSetComponentC>();	
 			bool active = skillSetComponentC.GetPetEchoSkillList().Contains(skillid);

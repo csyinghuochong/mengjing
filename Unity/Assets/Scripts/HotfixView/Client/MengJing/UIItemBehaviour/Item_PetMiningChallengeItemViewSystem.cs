@@ -80,9 +80,9 @@ namespace ET.Client
                     self.PetIcon_List[i].gameObject.SetActive(true);
                     PetConfig petConfig = PetConfigCategory.Instance.Get(rolePetInfo.ConfigId);
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                    self.PetIcon_List[i].sprite = sp;
+                    self.PetIcon_List[i].BindSprite(sp);
                     self.PetNumber++;
                 }
             }

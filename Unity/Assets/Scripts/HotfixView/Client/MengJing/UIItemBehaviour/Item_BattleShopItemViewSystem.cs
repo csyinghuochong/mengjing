@@ -42,7 +42,7 @@ namespace ET.Client
             int costType = self.StoreSellConfig.SellType;
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, costType.ToString());
-            self.E_Image_goldImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            self.E_Image_goldImage.BindSprite(self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self));
 
             ItemInfo bagInfo = new();
             bagInfo.ItemNum = storeSellConfig.SellItemNum;

@@ -13,8 +13,8 @@ namespace ET.Client
         {
             // 生成骰子
             var path = ABPathHelper.GetUnitPath("Component/shaizi");
-            var bundleGameObject = await root.GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(path);
-            GameObject gameObject = UnityEngine.Object.Instantiate(bundleGameObject, GlobalComponent.Instance.Unit);
+            // 实例化，预制体引用跟随实例
+            GameObject gameObject = await root.GetComponent<ResourcesLoaderComponent>().LoadGameObjectAsync(path, GlobalComponent.Instance.Unit);
             Unit myUnit = UnitHelper.GetMyUnitFromClientScene(root);
             // 初始位置
             gameObject.transform.position = (Vector3)myUnit.Position + new Vector3(0, 3f, 0);

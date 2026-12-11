@@ -207,7 +207,7 @@ namespace ET.Client
 		private static void RefreshGemTalentInfo(this ES_GemTalent self, GemTalentConfig gemTalentConfig, Sprite displayIcon)
 		{
 			self.DisplayGemTalentId = gemTalentConfig?.Id ?? 0;
-			self.E_GemTalentIconImage.sprite = displayIcon;
+			self.E_GemTalentIconImage.BindSprite(displayIcon);
 			self.E_GemTalentIconImage.enabled = displayIcon != null;
 
 			if (gemTalentConfig == null)

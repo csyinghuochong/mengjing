@@ -96,7 +96,7 @@ namespace ET.Client
             int childCount = self.EG_SkillIPositionSetRectTransform.childCount;
             for (int i = 0; i < childCount; i++)
             {
-                GameObject go = UnityEngine.Object.Instantiate(self.EG_SkillIconItemRectTransform.gameObject);
+                GameObject go = AssetsReference.Instantiate(self.EG_SkillIconItemRectTransform.gameObject);
                 go.SetActive(false);
                 CommonViewHelper.SetParent(go, self.EG_SkillIPositionSetRectTransform.GetChild(i).gameObject);
                 self.SkillSetIconRightList.Add(go);
@@ -163,9 +163,9 @@ namespace ET.Client
                     SkillConfig skillConfig = SkillConfigCategory.Instance.Get(SkillHelp.GetWeaponSkill(skillPro.SkillID,
                         UnitHelper.GetEquipType(self.Root()), skillSetComponent.SkillList));
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.SkillIcon);
-                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-                    itemgo.transform.Find("Img_Mask/Img_SkillIcon").GetComponent<Image>().sprite = sp;
+                    itemgo.transform.Find("Img_Mask/Img_SkillIcon").GetComponent<Image>().BindSprite(sp);
                 }
             }
         }

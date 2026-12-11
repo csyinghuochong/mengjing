@@ -30,10 +30,10 @@ namespace ET.Client
             int totalsize = size[0] * size[1];
 
             GameObject cellItem = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<GameObject>(ABPathHelper.GetUGUIPath("Item/Item_CellDungeonCellItem"));
+                    .LoadAssetSync<GameObject>(ABPathHelper.GetUGUIPath("Item/Item_CellDungeonCellItem"), self);
             for (int i = 0; i < totalsize; i++)
             {
-                GameObject itemGO = UnityEngine.Object.Instantiate(cellItem, self.View.EG_CellContainerRectTransform, true);
+                GameObject itemGO = AssetsReference.Instantiate(cellItem, self.View.EG_CellContainerRectTransform, true);
                 itemGO.SetActive(true);
                 itemGO.transform.localScale = Vector3.one;
                 itemGO.transform.localPosition = Vector3.zero;

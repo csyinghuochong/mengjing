@@ -201,8 +201,8 @@ namespace ET.Client
             int occ = self.Root().GetComponent<UserInfoComponentC>().UserInfo.Occ;
             self.E_Button_Switch_0Button.gameObject.SetActive(occ == 3);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, equipIndex == 0 ? "c12" : "c11");
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_Button_Switch_0Image.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_Button_Switch_0Image.BindSprite(sp);
         }
 
         public static void OnCardTranfer(this ES_MainSkill self, int runraceid)

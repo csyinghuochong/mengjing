@@ -34,9 +34,9 @@ namespace ET.Client
 
             PetConfig petConfig = PetConfigCategory.Instance.Get(petId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_Image_ItemIcon.GetComponent<Image>().sprite = sp;
+            self.E_Image_ItemIcon.GetComponent<Image>().BindSprite(sp);
             self.E_Label_ItemName_Active.GetComponent<Text>().text = petConfig.PetName;
             self.E_Label_ItemName_InActive.GetComponent<Text>().text = petConfig.PetName;
 

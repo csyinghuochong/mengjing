@@ -119,11 +119,6 @@ namespace ET.Client
 		[EntitySystem]
 		private static void Destroy(this ES_SkillAugment self)
 		{
-			ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-			for (int i = 0; i < self.AssetList.Count; i++)
-			{
-				resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-			}
 
 			self.AssetList.Clear();
 			self.ScrollItemSkillAugmentItems.Clear();
@@ -152,8 +147,8 @@ namespace ET.Client
 						self.AssetList.Add(SkillAugmentItemPrefabPath);
 					}
 
-					GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(SkillAugmentItemPrefabPath);
-					GameObject itemGameObject = UnityEngine.Object.Instantiate(prefab, content);
+					GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(SkillAugmentItemPrefabPath, self);
+					GameObject itemGameObject = AssetsReference.Instantiate(prefab, content);
 					item.BindTrans(itemGameObject.transform);
 					self.ScrollItemSkillAugmentItems.Add(i, item);
 				}
@@ -438,7 +433,7 @@ namespace ET.Client
 			}
 
 			string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.SkillIcon);
-			iconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+			iconImage.BindSprite(self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self));
 			iconImage.gameObject.SetActive(true);
 		}
 
@@ -500,7 +495,7 @@ namespace ET.Client
 			}
 
 			string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, augmentConfig.Icon);
-			iconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+			iconImage.BindSprite(self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self));
 			CommonViewHelper.SetImageGray(self.Root(), iconImage.gameObject, !isUnlocked);
 			self.RegisterSkillAugmentItemClick(item, augmentId);
 			item.gameObject.SetActive(true);

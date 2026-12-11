@@ -123,7 +123,7 @@ namespace ET.Client
                 {
                     nowItem = item;
                     item.E_OutLineImgImage.gameObject.SetActive(true);
-                    self.E_JingHeImgImage.sprite = item.E_IconImgImage.gameObject.activeSelf ? item.E_IconImgImage.sprite : self.OldSprite;
+                    self.E_JingHeImgImage.BindSprite(item.E_IconImgImage.gameObject.activeSelf ? item.E_IconImgImage.sprite : self.OldSprite);
                 }
             }
 

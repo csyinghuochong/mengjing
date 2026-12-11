@@ -176,7 +176,7 @@ namespace ET.Client
         {
             long instanceid = self.InstanceId;
             var path = ABPathHelper.GetUGUIPath("Common/UIGemChapter");
-            var bundleGameObject = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(path);
+            var bundleGameObject = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(path, self);
             if (instanceid != self.InstanceId)
             {
                 return;
@@ -226,7 +226,7 @@ namespace ET.Client
 
             foreach (var item in chapterMakeids)
             {
-                GameObject itemSpace = UnityEngine.Object.Instantiate(bundleGameObject, self.View.EG_MakeListNodeRectTransform);
+                GameObject itemSpace = AssetsReference.Instantiate(bundleGameObject, self.View.EG_MakeListNodeRectTransform);
                 itemSpace.SetActive(true);
                 UIGemChapterComponent ui_2 = self.AddChild<UIGemChapterComponent, GameObject>(itemSpace);
                 ui_2.SetClickAction(self.OnSelectMakeItem);

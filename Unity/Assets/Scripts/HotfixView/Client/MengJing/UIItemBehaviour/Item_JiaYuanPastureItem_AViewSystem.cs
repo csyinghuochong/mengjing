@@ -52,8 +52,8 @@ namespace ET.Client
             {
                 self.E_Text_NameText.text = jiaYuanPastureConfig.Name;
 
-                Material mat = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Material>(ABPathHelper.GetMaterialPath("UI_Hui"));
-                self.ES_ModelShow.E_RenderRawImage.material = mat;
+                Material mat = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Material>(ABPathHelper.GetMaterialPath("UI_Hui"), self);
+                self.ES_ModelShow.E_RenderRawImage.BindMaterial(mat);
                 self.E_Text_RenKouText.gameObject.SetActive(false);
                 self.E_Text_Tip11Text.gameObject.SetActive(false);
                 self.E_Text_Tip12Text.gameObject.SetActive(false);

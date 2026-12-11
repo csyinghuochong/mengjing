@@ -57,9 +57,9 @@ namespace ET.Client
         {
             self.uiTransform = transform;
 
-            GameObject go1 = UnityEngine.Object.Instantiate(self.ES_TaskType_0.uiTransform.gameObject, self.ES_TaskType_0.uiTransform.parent);
+            GameObject go1 = AssetsReference.Instantiate(self.ES_TaskType_0.uiTransform.gameObject, self.ES_TaskType_0.uiTransform.parent);
             go1.name = "ES_TaskType_1";
-            GameObject go2 = UnityEngine.Object.Instantiate(self.ES_TaskType_0.uiTransform.gameObject, self.ES_TaskType_0.uiTransform.parent);
+            GameObject go2 = AssetsReference.Instantiate(self.ES_TaskType_0.uiTransform.gameObject, self.ES_TaskType_0.uiTransform.parent);
             go2.name = "ES_TaskType_2";
 
             self.ES_TaskType_1 = self.AddChild<ES_TaskType, Transform>(go1.transform);

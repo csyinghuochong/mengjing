@@ -115,7 +115,7 @@ namespace ET.Client
                 self.PetBattleList.Add(unit.Id, new());
                 if (camp == CampEnum.CampPlayer_1)
                 {
-                    GameObject gameObject = UnityEngine.Object.Instantiate(self.View.EG_UIPetHpRectTransform.gameObject);
+                    GameObject gameObject = AssetsReference.Instantiate(self.View.EG_UIPetHpRectTransform.gameObject);
                     CommonViewHelper.SetParent(gameObject, self.View.EG_PetHpNodeRectTransform.gameObject);
                     gameObject.SetActive(true);
 
@@ -128,7 +128,7 @@ namespace ET.Client
                 if (unit.Type == UnitType.Pet)
                 {
                     self.EnemyNumber++;
-                    GameObject gameObject = UnityEngine.Object.Instantiate(self.View.EG_UIMonsterHpRectTransform.gameObject);
+                    GameObject gameObject = AssetsReference.Instantiate(self.View.EG_UIMonsterHpRectTransform.gameObject);
                     CommonViewHelper.SetParent(gameObject, self.View.EG_MonsterHpNodeRectTransform.gameObject);
                     gameObject.SetActive(true);
 
@@ -142,7 +142,7 @@ namespace ET.Client
                 if (unit.Type == UnitType.Monster)
                 {
                     self.EnemyNumber++;
-                    GameObject gameObject = UnityEngine.Object.Instantiate(self.View.EG_UIMonsterHpRectTransform.gameObject);
+                    GameObject gameObject = AssetsReference.Instantiate(self.View.EG_UIMonsterHpRectTransform.gameObject);
                     CommonViewHelper.SetParent(gameObject, self.View.EG_MonsterHpNodeRectTransform.gameObject);
                     gameObject.SetActive(true);
 

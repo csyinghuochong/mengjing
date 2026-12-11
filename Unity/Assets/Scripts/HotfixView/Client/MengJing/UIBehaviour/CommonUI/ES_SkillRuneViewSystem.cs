@@ -33,15 +33,6 @@ namespace ET.Client
 		{
 			if (self.AssetList != null)
 			{
-				ResourcesLoaderComponent resourcesLoaderComponent = self.Root()?.GetComponent<ResourcesLoaderComponent>();
-				if (resourcesLoaderComponent != null)
-				{
-					for (int i = 0; i < self.AssetList.Count; i++)
-					{
-						resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-					}
-				}
-
 				self.AssetList.Clear();
 			}
 
@@ -185,14 +176,14 @@ namespace ET.Client
 						self.AssetList.Add(SkillRuneItemPrefabPath);
 					}
 
-					GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(SkillRuneItemPrefabPath);
+					GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(SkillRuneItemPrefabPath, self);
 					if (prefab == null)
 					{
 						Log.Error($"技能符文条目预制体加载失败：{SkillRuneItemPrefabPath}");
 						return;
 					}
 
-					GameObject go = UnityEngine.Object.Instantiate(prefab, contentTrans);
+					GameObject go = AssetsReference.Instantiate(prefab, contentTrans);
 					Scroll_Item_SkillRuneItem item = self.AddChild<Scroll_Item_SkillRuneItem>();
 					item.BindTrans(go.transform);
 					self.RuneItems.Add(item);
@@ -408,7 +399,7 @@ namespace ET.Client
 			}
 
 			string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, icon);
-			return self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+			return self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 		}
 	}
 

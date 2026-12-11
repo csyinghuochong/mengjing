@@ -45,9 +45,9 @@ namespace ET.Client
             
             ItemConfig sellTypeItemConfig = ItemConfigCategory.Instance.Get(StoreSellConfigCategory.Instance.Get(shopid).SellType);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, sellTypeItemConfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_GoldImgImage.sprite = sp;
+            self.E_GoldImgImage.BindSprite(sp);
 
             self.ShowItems.Clear();
             while (shopid > 0)

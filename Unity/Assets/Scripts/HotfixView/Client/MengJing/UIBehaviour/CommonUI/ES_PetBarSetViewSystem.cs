@@ -67,11 +67,6 @@ namespace ET.Client
         [EntitySystem]
         private static void Destroy(this ES_PetBarSet self)
         {
-            ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            for (int i = 0; i < self.AssetList.Count; i++)
-            {
-                resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-            }
 
             self.AssetList.Clear();
             self.AssetList = null;
@@ -229,8 +224,8 @@ namespace ET.Client
                         self.AssetList.Add(path);
                     }
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.E_PetBarSetPetSelectItemsScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.E_PetBarSetPetSelectItemsScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(go.transform);
                     self.ScrollItemPetbarSetPetSelectItems.Add(i, item);
                 }
@@ -299,8 +294,8 @@ namespace ET.Client
                         self.AssetList.Add(path);
                     }
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.E_PetbarSetPetItemsScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.E_PetbarSetPetItemsScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(go.transform);
                     self.ScrollItemPetbarSetPetItems.Add(i, item);
                 }
@@ -371,7 +366,7 @@ namespace ET.Client
         {
             self.EG_PetIconRectTransform.gameObject.SetActive(true);
             Scroll_Item_PetbarSetPetItem item = self.ScrollItemPetbarSetPetItems[index];
-            self.EG_PetIconRectTransform.Find("Icon").GetComponent<Image>().sprite = item.E_IconImage.sprite;
+            self.EG_PetIconRectTransform.Find("Icon").GetComponent<Image>().BindSprite(item.E_IconImage.sprite);
 
             // self.E_PetbarSetPetItemsLoopVerticalScrollRect.OnBeginDrag(pdata);
         }
@@ -496,8 +491,8 @@ namespace ET.Client
                         self.AssetList.Add(path);
                     }
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.E_PetbarSetSkillItemsScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.E_PetbarSetSkillItemsScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(go.transform);
                     self.ScrollItemPetbarSetSkillItems.Add(i, item);
                 }
@@ -507,9 +502,9 @@ namespace ET.Client
                 int skillId = self.ShowSKillIds[i];
                 SkillConfig skillConfig = SkillConfigCategory.Instance.Get(skillId);
                 string path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.SkillIcon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1, self);
                 scrollItemPetbarSetSkillItem.E_XuanZhongImage.gameObject.SetActive(false);
-                scrollItemPetbarSetSkillItem.E_IconImage.sprite = sp;
+                scrollItemPetbarSetSkillItem.E_IconImage.BindSprite(sp);
                 scrollItemPetbarSetSkillItem.E_NameText.text = skillConfig.SkillName;
                 bool activated = self.ActivatedSKillIds.Contains(skillId);
                 CommonViewHelper.SetImageGray(self.Root(), scrollItemPetbarSetSkillItem.E_IconImage.gameObject, !activated);
@@ -604,7 +599,7 @@ namespace ET.Client
             {
                 self.EG_SkillIconRectTransform.gameObject.SetActive(true);
                 Scroll_Item_PetbarSetSkillItem item = self.ScrollItemPetbarSetSkillItems[index];
-                self.EG_SkillIconRectTransform.Find("mask/Icon").GetComponent<Image>().sprite = item.E_IconImage.sprite;
+                self.EG_SkillIconRectTransform.Find("mask/Icon").GetComponent<Image>().BindSprite(item.E_IconImage.sprite);
             }
 
             // self.E_PetbarSetSkillItemsLoopVerticalScrollRect.OnBeginDrag(pdata);

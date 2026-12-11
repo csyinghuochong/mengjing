@@ -38,8 +38,8 @@ namespace ET.Client
             if (!string.IsNullOrEmpty(taskConfig.TaskIcon))
             {
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.TaskIcon, taskConfig.TaskIcon.ToString());
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-                self.E_ImageIconImage.sprite = sp;
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+                self.E_ImageIconImage.BindSprite(sp);
             }
 
             self.E_ItemNumberText.text = string.Format(" +{0}", taskConfig.TaskCoin);

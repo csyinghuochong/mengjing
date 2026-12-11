@@ -38,7 +38,6 @@ namespace ET.Client
         [EntitySystem]
         private static void Destroy(this ES_RoleGem self)
         {
-            self.Root()?.GetComponent<ResourcesLoaderComponent>()?.UnLoadAsset(GemTalentPrefabPath);
             self.DestroyWidget();
         }
 
@@ -191,14 +190,14 @@ namespace ET.Client
             if (gemTalent == null)
             {
                 GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>()
-                        .LoadAssetSync<GameObject>(GemTalentPrefabPath);
+                        .LoadAssetSync<GameObject>(GemTalentPrefabPath, self);
                 if (prefab == null)
                 {
                     Log.Error($"宝石天赋预制体加载失败：{GemTalentPrefabPath}");
                     return;
                 }
 
-                GameObject go = UnityEngine.Object.Instantiate(prefab, self.uiTransform);
+                GameObject go = AssetsReference.Instantiate(prefab, self.uiTransform);
                 gemTalent = self.AddChild<ES_GemTalent, Transform>(go.transform);
                 self.GemTalent = gemTalent;
             }

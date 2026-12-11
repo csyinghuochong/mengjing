@@ -76,8 +76,8 @@ namespace ET.Client
             if (mapCamera == null)
             {
                 var path = ABPathHelper.GetUnitPath("Component/MapCamera");
-                GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                mapCamera = UnityEngine.Object.Instantiate(prefab);
+                GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
+                mapCamera = AssetsReference.Instantiate(prefab);
                 mapCamera.name = "MapCamera";
             }
 
@@ -197,7 +197,7 @@ namespace ET.Client
 
         public static GameObject InstantiateIcon(this DlgMapBig self, GameObject go, Vector3 position, string name)
         {
-            GameObject gameObject = UnityEngine.Object.Instantiate(go, go.transform.parent, true);
+            GameObject gameObject = AssetsReference.Instantiate(go, go.transform.parent, true);
             gameObject.transform.localScale = Vector3.one;
             self.SetMapPoint((RectTransform)gameObject.transform, self.WorldToMapPosition(position));
             gameObject.transform.Find("Text").GetComponent<Text>().text = name;
@@ -276,7 +276,7 @@ namespace ET.Client
                 }
                 else
                 {
-                    go = UnityEngine.Object.Instantiate(self.View.EG_teamerPostionRectTransform.gameObject,
+                    go = AssetsReference.Instantiate(self.View.EG_teamerPostionRectTransform.gameObject,
                         self.View.EG_teamerPostionRectTransform.transform.parent, true);
                     go.transform.localScale = Vector3.one;
                     self.TeamerPointList.Add(go);
@@ -717,7 +717,7 @@ namespace ET.Client
                 return self.PathPointList[index];
             }
 
-            GameObject go = UnityEngine.Object.Instantiate(self.View.EG_pathPointRectTransform.gameObject,
+            GameObject go = AssetsReference.Instantiate(self.View.EG_pathPointRectTransform.gameObject,
                 self.View.EG_pathPointRectTransform.transform.parent, true);
             go.transform.localScale = Vector3.one * 2f;
             self.PathPointList.Add(go);

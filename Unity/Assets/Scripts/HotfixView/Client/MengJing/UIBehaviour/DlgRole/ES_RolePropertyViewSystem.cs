@@ -135,10 +135,10 @@ namespace ET.Client
                 return;
             }
 
-            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(prefabPath);
+            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(prefabPath, self);
             for (int i = items.Count; i < count; i++)
             {
-                GameObject go = UnityEngine.Object.Instantiate(prefab, content, false);
+                GameObject go = AssetsReference.Instantiate(prefab, content, false);
                 T item = self.AddChild<T>();
                 item.BindTrans(go.transform);
                 items.Add(item);

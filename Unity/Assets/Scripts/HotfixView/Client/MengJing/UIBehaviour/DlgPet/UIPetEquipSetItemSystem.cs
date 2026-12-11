@@ -50,13 +50,6 @@ namespace ET.Client
         private static void Destroy(this UIPetEquipSetItem self)
         {
             self.Root().GetComponent<TimerComponent>().Remove(ref self.PointDownTime);
-            for (int i = 0; i < self.AssetPath.Count; i++)
-            {
-                if (!string.IsNullOrEmpty(self.AssetPath[i]))
-                {
-                    self.Root().GetComponent<ResourcesLoaderComponent>().UnLoadAsset(self.AssetPath[i]);
-                }
-            }
 
             self.AssetPath = null;
         }
@@ -146,26 +139,26 @@ namespace ET.Client
                 ItemConfig itemconfig = ItemConfigCategory.Instance.Get(bagInfo.ItemID);
 
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemconfig.Icon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
                 if (!self.AssetPath.Contains(path))
                 {
                     self.AssetPath.Add(path);
                 }
 
                 self.Img_EquipIcon.SetActive(true);
-                self.Img_EquipIcon.GetComponent<Image>().sprite = sp;
+                self.Img_EquipIcon.GetComponent<Image>().BindSprite(sp);
 
                 //设置品质
                 string ItemQuality = FunctionUI.ItemQualiytoPath(itemconfig.ItemQuality);
                 self.Img_EquipQuality.SetActive(true);
                 string path2 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, ItemQuality);
-                Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2);
+                Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2, self);
                 if (!self.AssetPath.Contains(path2))
                 {
                     self.AssetPath.Add(path2);
                 }
 
-                self.Img_EquipQuality.GetComponent<Image>().sprite = sp2;
+                self.Img_EquipQuality.GetComponent<Image>().BindSprite(sp2);
 
                 //显示绑定
                 if (bagInfo.isBinging)

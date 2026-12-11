@@ -201,7 +201,7 @@ namespace ET.Client
                     }
                     else
                     {
-                        GameObject obj = UnityEngine.Object.Instantiate(self.E_SkillDescriptionItemTextText.gameObject);
+                        GameObject obj = AssetsReference.Instantiate(self.E_SkillDescriptionItemTextText.gameObject);
                         obj.SetActive(true);
                         CommonViewHelper.SetParent(obj, self.EG_SkillDescriptionListNodeRectTransform.gameObject);
                         self.SkillDescriptionList.Add(obj);

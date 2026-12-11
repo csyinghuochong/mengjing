@@ -294,7 +294,7 @@ namespace ET.Client
             UIEventComponent.Instance.GetUIEventHandler(id).BeforeUnload(baseWindow);
             if(baseWindow.IsPreLoad)
             {
-                self.Scene().GetComponent<ResourcesLoaderComponent>().UnLoadAsset(baseWindow.UIPrefabGameObject.name.StringToAB());
+                // 窗口实例通过LoadGameObject创建，销毁后预制体引用自动释放
                 UnityEngine.Object.Destroy( baseWindow.UIPrefabGameObject);
                 baseWindow.UIPrefabGameObject = null;
             }
@@ -630,18 +630,18 @@ namespace ET.Client
                 return;
             }
 
-            GameObject go  = null;
-
-            if (self.IScene is Room)
+            ResourcesLoaderComponent resourcesLoaderComponent = self.IScene is Room
+                    ? self.Scene<Room>().GetComponent<ResourcesLoaderComponent>()
+                    : self.Scene<Scene>().GetComponent<ResourcesLoaderComponent>();
+            // 实例化并绑定预制体引用，窗口实例销毁后自动释放
+            GameObject go = resourcesLoaderComponent.LoadGameObjectSync(value.StringToAB());
+            if (go == null)
             {
-                go = self.Scene<Room>().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(value.StringToAB());
+                Log.Error($"{baseWindow.WindowID} load failed: {value}");
+                return;
             }
-            else
-            {
-                go = self.Scene<Scene>().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(value.StringToAB());
-            }
-            baseWindow.UIPrefabGameObject      = UnityEngine.Object.Instantiate(go);
-            baseWindow.UIPrefabGameObject.name = go.name;
+            baseWindow.UIPrefabGameObject      = go;
+            baseWindow.UIPrefabGameObject.name = go.name.Replace("(Clone)", string.Empty);
             
             UIEventComponent.Instance.GetUIEventHandler(baseWindow.WindowID).OnInitWindowCoreData(baseWindow);
             
@@ -666,18 +666,18 @@ namespace ET.Client
                 return;
             }
             
-            GameObject go  = null;
-
-            if (self.IScene is Room)
+            ResourcesLoaderComponent resourcesLoaderComponent = self.IScene is Room
+                    ? self.Scene<Room>().GetComponent<ResourcesLoaderComponent>()
+                    : self.Scene<Scene>().GetComponent<ResourcesLoaderComponent>();
+            // 实例化并绑定预制体引用，窗口实例销毁后自动释放
+            GameObject go = await resourcesLoaderComponent.LoadGameObjectAsync(value.StringToAB());
+            if (go == null)
             {
-                go = await self.Scene<Room>().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(value.StringToAB());
+                Log.Error($"{baseWindow.WindowID} load failed: {value}");
+                return;
             }
-            else
-            {
-                go = await self.Scene<Scene>().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(value.StringToAB());
-            }
-            baseWindow.UIPrefabGameObject      = UnityEngine.Object.Instantiate(go);
-            baseWindow.UIPrefabGameObject.name = go.name;
+            baseWindow.UIPrefabGameObject      = go;
+            baseWindow.UIPrefabGameObject.name = go.name.Replace("(Clone)", string.Empty);
             
             UIEventComponent.Instance.GetUIEventHandler(baseWindow.WindowID).OnInitWindowCoreData(baseWindow);
             

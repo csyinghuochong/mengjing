@@ -36,8 +36,8 @@ namespace ET.Client
             self.magicId = magicId;
             PetMagicCardConfig petMagicCardConfig = PetMagicCardConfigCategory.Instance.Get(magicId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, petMagicCardConfig.Icon.ToString());
-            Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_IconImage.sprite = sprite;
+            Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_IconImage.BindSprite(sprite);
             self.E_NameText.text = petMagicCardConfig.Name;
         }
 

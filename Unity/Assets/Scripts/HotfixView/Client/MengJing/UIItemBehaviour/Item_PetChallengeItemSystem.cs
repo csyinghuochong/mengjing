@@ -64,8 +64,8 @@ namespace ET.Client
             self.E_Start_0.gameObject.SetActive(star >= 1);
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.MonsterIcon, petfubenConf.ShowIcon);
-            Sprite sp = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<Sprite>(path);
-            self.E_ImageIcon.sprite = sp;
+            Sprite sp = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<Sprite>(path, self);
+            self.E_ImageIcon.BindSprite(sp);
 
             CommonViewHelper.SetImageGray(self.Root(), self.E_ImageDi.gameObject, locked);
             CommonViewHelper.SetImageGray(self.Root(), self.E_ImageIcon.gameObject, locked);

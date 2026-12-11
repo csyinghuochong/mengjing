@@ -34,14 +34,14 @@ namespace ET.Client
             self.ZodiacList.Add(go);
             for (int i = 0; i < 11; i++)
             {
-                self.ZodiacList.Add(UnityEngine.Object.Instantiate(go, self.EG_ZodiacListRectTransform));
+                self.ZodiacList.Add(AssetsReference.Instantiate(go, self.EG_ZodiacListRectTransform));
             }
 
             go = self.EG_EquipSuitPropertyListRectTransform.GetChild(0).gameObject;
             self.EquipSuitPropertyList.Add(go);
             for (int i = 0; i < 2; i++)
             {
-                self.EquipSuitPropertyList.Add(UnityEngine.Object.Instantiate(go, self.EG_EquipSuitPropertyListRectTransform));
+                self.EquipSuitPropertyList.Add(AssetsReference.Instantiate(go, self.EG_EquipSuitPropertyListRectTransform));
             }
         }
 
@@ -80,7 +80,7 @@ namespace ET.Client
                 }
             }
 
-            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
             BagComponentC bagComponentC = self.Root().GetComponent<BagComponentC>();
             List<ItemInfo> equipList = bagComponentC.GetItemsByLoc(ItemLocType.ItemLocEquip);
             int startId = 1600101 + index * 100;
@@ -126,11 +126,11 @@ namespace ET.Client
                     }
                 }
                 
-                item.transform.Find("Img_Quality").GetComponent<Image>().sprite = sp;
+                item.transform.Find("Img_Quality").GetComponent<Image>().BindSprite(sp);
 
                 ItemConfig itemConfig = ItemConfigCategory.Instance.Get(startId);
 
-                item.transform.Find("Img_Icon").GetComponent<Image>().sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon));
+                item.transform.Find("Img_Icon").GetComponent<Image>().BindSprite(resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon), self));
                 CommonViewHelper.SetImageGray(self.Root(), item.transform.Find("Img_Icon").gameObject, itemInfo == null);
                 
                 item.transform.Find("Text_Name").GetComponent<Text>().text = itemConfig.ItemName;

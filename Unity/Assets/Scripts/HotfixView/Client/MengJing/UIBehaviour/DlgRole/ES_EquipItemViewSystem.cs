@@ -47,18 +47,18 @@ namespace ET.Client
             ItemConfig itemconfig = ItemConfigCategory.Instance.Get(bagInfo.ItemID);
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemconfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
             self.E_EquipIconImage.gameObject.SetActive(true);
-            self.E_EquipIconImage.sprite = sp;
+            self.E_EquipIconImage.BindSprite(sp);
 
             //设置品质
             string ItemQuality = type == 0 ? FunctionUI.ItemQualiytoPath(itemconfig.ItemQuality) : FunctionUI.ItemQualiytoPath_2(itemconfig.ItemQuality);
             self.E_EquipQualityImage.gameObject.SetActive(true);
             string path2 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, ItemQuality);
-            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2);
+            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2, self);
 
-            self.E_EquipQualityImage.sprite = sp2;
+            self.E_EquipQualityImage.BindSprite(sp2);
 
             //显示绑定
             self.E_BangDingImage.gameObject.SetActive(bagInfo.isBinging);

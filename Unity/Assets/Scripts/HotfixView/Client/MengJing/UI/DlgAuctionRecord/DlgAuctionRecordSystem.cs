@@ -35,7 +35,7 @@ namespace ET.Client
 
             for (int i = 0; i < response.RecordList.Count; i++)
             {
-                GameObject gameObject = UnityEngine.Object.Instantiate(self.View.EG_UIAuctionRecordItemRectTransform.gameObject);
+                GameObject gameObject = AssetsReference.Instantiate(self.View.EG_UIAuctionRecordItemRectTransform.gameObject);
                 gameObject.SetActive(true);
                 CommonViewHelper.SetParent(gameObject, self.View.EG_BuildingListRectTransform.gameObject);
                 ReferenceCollector rc = gameObject.GetComponent<ReferenceCollector>();

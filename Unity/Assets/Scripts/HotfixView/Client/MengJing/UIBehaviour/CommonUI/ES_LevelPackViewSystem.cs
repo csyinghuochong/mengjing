@@ -46,8 +46,8 @@ namespace ET.Client
                 {
                     Scroll_Item_LevelPackItem item = self.AddChild<Scroll_Item_LevelPackItem>();
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(prefabPath);
-                    GameObject gameObject = UnityEngine.Object.Instantiate(prefab, self.E_LevelPackItemsScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(prefabPath, self);
+                    GameObject gameObject = AssetsReference.Instantiate(prefab, self.E_LevelPackItemsScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(gameObject.transform);
                     self.ScrollItemLevelPackItems.Add(i, item);
                 }

@@ -79,9 +79,9 @@ namespace ET.Client
 
 				if (visibleCount == self.RewardItems.Count)
 				{
-					prefab ??= self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(CommonItemPrefabPath);
+					prefab ??= self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(CommonItemPrefabPath, self);
 					Scroll_Item_CommonItem newItem = self.AddChild<Scroll_Item_CommonItem>();
-					newItem.BindTrans(UnityEngine.Object.Instantiate(prefab, rewardList).transform);
+					newItem.BindTrans(AssetsReference.Instantiate(prefab, rewardList).transform);
 					newItem.SetCacheMode(true);
 					self.RewardItems.Add(newItem);
 				}

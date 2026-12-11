@@ -122,9 +122,9 @@ namespace ET.Client
 
                 PetConfig petConfig = PetConfigCategory.Instance.Get(rolePetInfo.ConfigId);
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                self.E_ImagePetIconImage.sprite = sp;
+                self.E_ImagePetIconImage.BindSprite(sp);
 
                 long walkTime = jiaYuanPet.StartTime > 0 ? TimeHelper.ServerNow() - jiaYuanPet.StartTime : 0;
                 self.E_Text_Tip_121Text.text = string.Format("已经散步:{0}", TimeHelper.ShowLeftTime(walkTime));

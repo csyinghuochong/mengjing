@@ -43,13 +43,13 @@ namespace ET.Client
 
             string qualityiconLine = FunctionUI.ItemQualityLine(itemconf.ItemQuality);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconLine);
-            Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
-            self.E_QualityLineImage.sprite = sp;
+            Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
+            self.E_QualityLineImage.BindSprite(sp);
 
             string qualityiconBack = FunctionUI.ItemQualityBack(itemconf.ItemQuality);
             string path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconBack);
-            Sprite sp1 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path1);
-            self.E_QualityBgImage.sprite = sp1;
+            Sprite sp1 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path1, self);
+            self.E_QualityBgImage.BindSprite(sp1);
 
             //类型描述
             string itemTypename = "消耗品";
@@ -147,9 +147,9 @@ namespace ET.Client
             //显示道具Icon
             string ItemIcon = itemconf.Icon;
             string path2 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, ItemIcon);
-            Sprite sp2 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path2);
+            Sprite sp2 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path2, self);
 
-            self.E_ItemIconImage.sprite = sp2;
+            self.E_ItemIconImage.BindSprite(sp2);
 
             // 显示封印
             self.E_FengYinImage.gameObject.SetActive(itemconf.EquipType == 101);

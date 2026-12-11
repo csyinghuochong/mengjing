@@ -79,7 +79,7 @@ namespace ET.Client
                 ES_CommonItem uIItemComponent = null;
                 int needitmeid = int.Parse(iteminfos[i].Split(';')[0]);
 
-                GameObject go = UnityEngine.Object.Instantiate(self.EG_MakeItemRectTransform.gameObject);
+                GameObject go = AssetsReference.Instantiate(self.EG_MakeItemRectTransform.gameObject);
                 CommonViewHelper.SetParent(go, self.EG_MakeItemListRectTransform.gameObject);
                 uIItemComponent = self.AddChild<ES_CommonItem, Transform>(go.transform);
                 uIItemComponent.E_LockButton.AddListener(self.OnImage_Lock);

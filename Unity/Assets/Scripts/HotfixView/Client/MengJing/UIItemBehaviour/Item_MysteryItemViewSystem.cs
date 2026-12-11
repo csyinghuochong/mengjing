@@ -76,15 +76,15 @@ namespace ET.Client
 
             ItemConfig itemConfig = ItemConfigCategory.Instance.Get(mysteryConfig.SellType);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_Image_goldImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_Image_goldImage.BindSprite(sp);
             
             ItemConfig itemConfig1 = ItemConfigCategory.Instance.Get(mysteryConfig.SellItemID);
             string qualityiconStr = FunctionUI.BigItemQualiytoPath(itemConfig1.ItemQuality);
             string path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconStr);
             
-            Sprite sp1 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1);
-            self.E_Image_bg.sprite = sp1;
+            Sprite sp1 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1, self);
+            self.E_Image_bg.BindSprite(sp1);
         }
     }
 }

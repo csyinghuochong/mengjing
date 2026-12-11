@@ -42,9 +42,9 @@ namespace ET.Client
 
             SkillConfig skillConfig = SkillConfigCategory.Instance.Get(skillId);
             string path = ABPathHelper.GetAtlasPath_2(aBAtlasTypes, skillConfig.SkillIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.View.E_Image_SkillIconImage.sprite = sp;
+            self.View.E_Image_SkillIconImage.BindSprite(sp);
 
             self.View.E_Lab_SkillNameText.text = skillConfig.SkillName;
             

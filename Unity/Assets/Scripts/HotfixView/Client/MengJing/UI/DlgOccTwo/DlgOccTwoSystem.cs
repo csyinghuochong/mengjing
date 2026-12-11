@@ -74,24 +74,24 @@ namespace ET.Client
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, $"OccTwo_{OccTwoID[0]}");
-            Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+            Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-            self.View.E_Button_ZhiYe_1Image.sprite = sp;
+            self.View.E_Button_ZhiYe_1Image.BindSprite(sp);
 
             path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, $"OccTwo_{OccTwoID[1]}");
-            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-            self.View.E_Button_ZhiYe_2Image.sprite = sp;
+            self.View.E_Button_ZhiYe_2Image.BindSprite(sp);
 
             path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, $"OccTwo_{OccTwoID[2]}");
-            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-            self.View.E_Button_ZhiYe_3Image.sprite = sp;
+            self.View.E_Button_ZhiYe_3Image.BindSprite(sp);
 
             path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, $"Occ_{occ}");
-            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-            self.View.E_Image_ZhiYeImage.sprite = sp;
+            self.View.E_Image_ZhiYeImage.BindSprite(sp);
         }
 
         public static void OnButton_ZhiYe(this DlgOccTwo self, int index)
@@ -141,22 +141,22 @@ namespace ET.Client
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
 
             string path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, string.Format("HuJia_{0}", occupationTwoConfig.ArmorMastery));
-            Sprite sp1 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path1);
+            Sprite sp1 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path1, self);
 
-            self.View.E_Image_WuQi_ZhuanImage.sprite = sp1;
+            self.View.E_Image_WuQi_ZhuanImage.BindSprite(sp1);
 
             path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, string.Format("WuQi_{0}", occupationTwoConfig.WeaponType));
-            sp1 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path1);
+            sp1 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path1, self);
 
-            self.View.E_Image_WuQi_TypeImage.sprite = sp1;
+            self.View.E_Image_WuQi_TypeImage.BindSprite(sp1);
 
             self.View.E_Lab_HuJiaText.text = string.Format("{0}专精", self.showType[occupationTwoConfig.ArmorMastery]);
             self.View.E_Lab_WuQiText.text = string.Format("{0}专精", self.showType[occupationTwoConfig.WeaponType]);
 
             path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, string.Format("OccTwo_{0}", occupationTwoConfig.Id));
-            sp1 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path1);
+            sp1 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path1, self);
 
-            self.View.E_Image_ZhiYe_4Image.sprite = sp1;
+            self.View.E_Image_ZhiYe_4Image.BindSprite(sp1);
 
             self.View.EG_OccNengLi_1RectTransform.Find("Text_NengLiValue").GetComponent<Text>().text = occupationTwoConfig.Capacitys[0].ToString();
             self.View.EG_OccNengLi_2RectTransform.Find("Text_NengLiValue").GetComponent<Text>().text = occupationTwoConfig.Capacitys[1].ToString();
@@ -172,11 +172,11 @@ namespace ET.Client
                     occupationTwoConfig.Capacitys[2] * 1f / 100f;
 
             var path = ABPathHelper.GetUGUIPath("Item/Item_CommonSkillItem");
-            var bundleGameObject = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
+            var bundleGameObject = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
             int[] skills = occupationTwoConfig.ShowTalentSkill;
             for (int i = 0; i < skills.Length; i++)
             {
-                GameObject go = UnityEngine.Object.Instantiate(bundleGameObject);
+                GameObject go = AssetsReference.Instantiate(bundleGameObject);
                 CommonViewHelper.SetParent(go, self.View.EG_SkillContainerRectTransform.gameObject);
                 go.SetActive(true);
                 go.transform.localScale = Vector3.one * 1f;

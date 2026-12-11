@@ -129,7 +129,7 @@ namespace ET.Client
                     continue;
                 }
 
-                GameObject gameObject = UnityEngine.Object.Instantiate(self.E_TextDesc1Text.gameObject);
+                GameObject gameObject = AssetsReference.Instantiate(self.E_TextDesc1Text.gameObject);
                 CommonViewHelper.SetParent(gameObject, self.EG_DescListNodeRectTransform.gameObject);
                 gameObject.SetActive(true);
                 gameObject.GetComponent<Text>().text = descList[i];
@@ -161,8 +161,8 @@ namespace ET.Client
             self.E_Text_NeedLvText.text = talentConfig.LearnRoseLv.ToString();
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, talentConfig.Icon.ToString());
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_TianFuIconImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_TianFuIconImage.BindSprite(sp);
             CommonViewHelper.SetImageGray(self.Root(), self.E_TianFuIconImage.gameObject, !active);
 
             ES_SkillTianFuItem itemIndex = self.Items[self.Position - 1];

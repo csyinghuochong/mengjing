@@ -83,7 +83,7 @@ namespace ET.Client
             self.EG_MaxNodeRectTransform.gameObject.SetActive(qianghuaLevel >= maxLevel - 1);
             self.EG_NextNodeRectTransform.gameObject.SetActive(!self.EG_MaxNodeRectTransform.gameObject.activeSelf);
 
-            self.E_EquipIconImage.sprite = selectedItem.Image_EquipIconImage.sprite;
+            self.E_EquipIconImage.BindSprite(selectedItem.Image_EquipIconImage.sprite);
             self.E_QiangHuaNameText.text = ItemViewData.ItemSubType3Name[subType];
             self.E_QiangHuaLvText.text = $"+{qianghuaLevel}";
             self.E_QiangHuaLevelText.text = string.Format("{0}级", qianghuaLevel);

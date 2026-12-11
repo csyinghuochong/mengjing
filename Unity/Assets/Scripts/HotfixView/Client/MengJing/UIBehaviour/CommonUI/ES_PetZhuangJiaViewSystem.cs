@@ -57,7 +57,7 @@ namespace ET.Client
             }
 
             ES_PetZhuangJiaItem item = self.UIPetZhuangJiaItemList[position];
-            self.E_IconImage.sprite = item.E_ImageIconImage.sprite;
+            self.E_IconImage.BindSprite(item.E_ImageIconImage.sprite);
 
             self.OnUpdateUI();
         }
@@ -126,7 +126,7 @@ namespace ET.Client
                         attributeStr = $"{ItemViewHelp.GetAttributeName(numericType)}提升{int.Parse(attributeInfo[1])}点";
                     }
 
-                    GameObject go = UnityEngine.Object.Instantiate(self.E_ProText.gameObject, self.EG_ProListRectTransform);
+                    GameObject go = AssetsReference.Instantiate(self.E_ProText.gameObject, self.EG_ProListRectTransform);
                     go.SetActive(true);
                     go.GetComponent<Text>().text = attributeStr;
                 }

@@ -114,7 +114,7 @@ namespace ET.Client
                     }
                     else
                     {
-                        GameObject go = UnityEngine.Object.Instantiate(self.View.EG_PlayerInfoItem_OtherRectTransform.gameObject);
+                        GameObject go = AssetsReference.Instantiate(self.View.EG_PlayerInfoItem_OtherRectTransform.gameObject);
                         go.GetComponentInChildren<Text>().text = string.Format("第{0}名 {1}", i + 1, response.RankList[i].PlayerName);
 
                         go.SetActive(true);
@@ -170,7 +170,7 @@ namespace ET.Client
                     }
                     else
                     {
-                        GameObject go = GameObject.Instantiate(self.View.EG_PlayerInfoItem_OtherRectTransform.gameObject);
+                        GameObject go = AssetsReference.Instantiate(self.View.EG_PlayerInfoItem_OtherRectTransform.gameObject);
                         go.GetComponentInChildren<Text>().text = string.Format("第{0}名 {1}", i + 1, message.RankList[i].PlayerName);
 
                         go.SetActive(true);

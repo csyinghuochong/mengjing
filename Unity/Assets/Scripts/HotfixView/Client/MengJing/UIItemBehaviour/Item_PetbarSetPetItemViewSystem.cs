@@ -30,8 +30,8 @@ namespace ET.Client
 
             PetSkinConfig petSkinConfig = PetSkinConfigCategory.Instance.Get(rolePetInfo.SkinId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petSkinConfig.IconID.ToString());
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_IconImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_IconImage.BindSprite(sp);
             self.E_NameText.text = rolePetInfo.PetName;
             self.E_LvText.text = string.Format("等级:{0}", rolePetInfo.PetLv);
             self.E_XuanZhongImage.gameObject.SetActive(false);

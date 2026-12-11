@@ -71,11 +71,11 @@ namespace ET.Client
             self.E_NameText_No1Text.text = response.RankList[0].PlayerName;
             self.E_HuntNumText_No1Text.text = string.Format("狩猎数量:{0}", response.RankList[0].KillNumber);
             self.E_HeadImage_No1Image.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, response.RankList[0].Occ.ToString()));
+                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, response.RankList[0].Occ.ToString()), self);
 
             for (int i = 1; i < response.RankList.Count; i++)
             {
-                GameObject go = UnityEngine.Object.Instantiate(self.EG_UIHuntRankingPlayerInfoItemRectTransform.gameObject);
+                GameObject go = AssetsReference.Instantiate(self.EG_UIHuntRankingPlayerInfoItemRectTransform.gameObject);
                 go.SetActive(true);
                 CommonViewHelper.SetParent(go, self.EG_HuntRankingListNodeRectTransform.gameObject);
                 ReferenceCollector rc = go.GetComponent<ReferenceCollector>();

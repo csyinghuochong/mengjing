@@ -16,11 +16,6 @@ namespace ET.Client
         [EntitySystem]
         private static void Destroy(this Scroll_Item_ActivityTeHuiItem self)
         {
-            ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            for (int i = 0; i < self.AssetList.Count; i++)
-            {
-                resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-            }
 
             self.AssetList.Clear();
             self.AssetList = null;
@@ -64,9 +59,9 @@ namespace ET.Client
             if (!string.IsNullOrEmpty(ItemIcon))
             {
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, ItemIcon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                self.E_ImageBoxImage.sprite = sp;
+                self.E_ImageBoxImage.BindSprite(sp);
             }
 
             self.E_TipText.text = received ? "每个账号每日限定(1/1)" : "每个账号每日限定(0/1)";
@@ -102,8 +97,8 @@ namespace ET.Client
                         self.AssetList.Add(path);
                     }
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.E_RewardItemsScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.E_RewardItemsScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(go.transform);
                     self.ScrollItemRewardItems.Add(i, item);
                 }

@@ -98,10 +98,10 @@ namespace ET.Client
 
                 PetConfig petConfig = PetConfigCategory.Instance.Get(rankPetInfo.PetConfigId[i]);
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
                 self.ImageIconList[number].SetActive(true);
-                self.ImageIconList[number].GetComponent<Image>().sprite = sp;
+                self.ImageIconList[number].GetComponent<Image>().BindSprite(sp);
                 self.E_Lab_PaiMingText.text = rankPetInfo.RankId.ToString();
                 self.PetIdList.Add(rankPetInfo.PetUId[i]);
                 number++;

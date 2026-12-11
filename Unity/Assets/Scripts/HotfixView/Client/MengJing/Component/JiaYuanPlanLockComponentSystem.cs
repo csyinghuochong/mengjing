@@ -77,8 +77,8 @@ namespace ET.Client
         {
             self.UIPosition = self.GameObject.transform;
             string path = ABPathHelper.GetUGUIPath("Blood/UISceneItem");
-            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-            self.HeadBar = UnityEngine.Object.Instantiate(prefab, self.Root().GetComponent<GlobalComponent>().Unit, true);
+            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
+            self.HeadBar = AssetsReference.Instantiate(prefab, self.Root().GetComponent<GlobalComponent>().Unit, true);
             self.HeadBar.transform.SetParent(self.Root().GetComponent<GlobalComponent>().NormalRoot);
             self.HeadBar.transform.localScale = Vector3.one;
             self.HeadBarUI = self.HeadBar.GetComponent<HeadBarUI>();

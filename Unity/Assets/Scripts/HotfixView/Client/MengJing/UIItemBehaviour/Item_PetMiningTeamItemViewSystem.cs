@@ -75,7 +75,7 @@ namespace ET.Client
         public static void UpdatePetTeam(this Scroll_Item_PetMiningTeamItem self, List<long> petlist)
         {
             var path = ABPathHelper.GetUGUIPath("Item/Item_PetFormationItem_2");
-            var bundleGameObject = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
+            var bundleGameObject = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
 
             for (int i = 0; i < self.FormationItemComponents.Length; i++)
             {
@@ -85,7 +85,7 @@ namespace ET.Client
                 Scroll_Item_PetFormationItem item = self.FormationItemComponents[i];
                 if (rolePetInfo != null && item == null)
                 {
-                    GameObject goItem = GameObject.Instantiate(bundleGameObject);
+                    GameObject goItem = AssetsReference.Instantiate(bundleGameObject);
                     CommonViewHelper.SetParent(goItem, self.PetIcon_di_List[i]);
                     goItem.transform.localScale = Vector3.one * 0.6f;
                     item = self.AddChild<Scroll_Item_PetFormationItem>();
@@ -115,10 +115,10 @@ namespace ET.Client
             self.IconItemDrag.SetActive(true);
             PetConfig petConfig = PetConfigCategory.Instance.Get(binfo.ConfigId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
             GameObject icon = self.IconItemDrag.transform.Find("ImageIcon").gameObject;
-            icon.GetComponent<Image>().sprite = sp;
+            icon.GetComponent<Image>().BindSprite(sp);
             CommonViewHelper.SetParent(self.IconItemDrag, self.uiTransform.parent.parent.gameObject);
         }
 

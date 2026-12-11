@@ -26,9 +26,9 @@ namespace ET.Client
             SkillBuffConfig skillBufConfig = SkillBuffConfigCategory.Instance.Get(buffid);
 
             string path = ABPathHelper.GetAtlasPath_2(aBAtlasTypes, bufficon);
-            Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.View.E_Image_SkillIconImage.sprite = sprite;
+            self.View.E_Image_SkillIconImage.BindSprite(sprite);
 
             self.View.E_Lab_SkillNameText.text = skillBufConfig.BuffName;
             self.View.E_Lab_SkillDesText.text = skillBufConfig.BuffDescribe;

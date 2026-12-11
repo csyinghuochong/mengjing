@@ -33,8 +33,8 @@ namespace ET.Client
             {
                 var path_1 = ABPathHelper.GetTextPath("RandName_Xing");
                 var path_2 = ABPathHelper.GetTextPath("RandName_Name");
-                TextAsset textAsset1 = await resourcesLoaderComponent.LoadAssetAsync<TextAsset>(path_1);
-                TextAsset textAsset2 = await resourcesLoaderComponent.LoadAssetAsync<TextAsset>(path_2);
+                TextAsset textAsset1 = await resourcesLoaderComponent.LoadAssetAsync<TextAsset>(path_1, self);
+                TextAsset textAsset2 = await resourcesLoaderComponent.LoadAssetAsync<TextAsset>(path_2, self);
                 self.LoadWWW_Xing(textAsset1.text);
                 self.LoadWWW_Name(textAsset2.text);
             }
@@ -120,7 +120,7 @@ namespace ET.Client
         {
             self.DefaultLanguage = PlayerPrefsHelp.GetString(PlayerPrefsHelp.Localization, LanguageType.Chinese);
 
-            GameObject go = UnityEngine.Object.Instantiate(new GameObject());
+            GameObject go = AssetsReference.Instantiate(new GameObject());
             UnityEngine.Object.DontDestroyOnLoad(go);
             go.name = "[I2LocalizeMgr]";
             go.AddComponent<LanguageSource>();
@@ -208,7 +208,7 @@ namespace ET.Client
 
             var assetName = self.GetLanguageAssetName(language);
 
-            var assetTextAsset = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<TextAsset>(assetName);
+            var assetTextAsset = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<TextAsset>(assetName, self);
             if (assetTextAsset == null)
             {
                 Log.Error($"没有加载到目标语言资源 {language}");

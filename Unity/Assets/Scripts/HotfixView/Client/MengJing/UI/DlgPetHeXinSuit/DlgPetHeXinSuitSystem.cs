@@ -24,7 +24,7 @@ namespace ET.Client
         {
             foreach (KeyValuePair<int, string> valuePair in ConfigData.PetSuitProperty)
             {
-                GameObject go = UnityEngine.Object.Instantiate(self.View.E_UIPetHeXinSuitItemImage.gameObject);
+                GameObject go = AssetsReference.Instantiate(self.View.E_UIPetHeXinSuitItemImage.gameObject);
                 self.UpdateItemInfo(go, valuePair.Key, valuePair.Key == id);
                 go.SetActive(true);
                 CommonViewHelper.SetParent(go, self.View.EG_UIPetHeXinSuitItemListNodeRectTransform.gameObject);
@@ -68,7 +68,7 @@ namespace ET.Client
                     str = proName + "+" + float.Parse(pro[1]);
                 }
 
-                GameObject go = UnityEngine.Object.Instantiate(rc.Get<GameObject>("PropertyText"));
+                GameObject go = AssetsReference.Instantiate(rc.Get<GameObject>("PropertyText"));
                 go.GetComponent<Text>().text = str;
                 go.SetActive(true);
                 CommonViewHelper.SetParent(go, rc.Get<GameObject>("PropertyTextListNode"));

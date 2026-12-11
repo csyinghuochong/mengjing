@@ -29,7 +29,7 @@ namespace ET.Client
             self.ChapterId = chapterId;
 
             self.View.E_ChapterImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, string.Format("mapText{0}", chapterId)));
+                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, string.Format("mapText{0}", chapterId)), self);
 
             UserInfo userinfo = self.Root().GetComponent<UserInfoComponentC>().UserInfo;
             self.OnNanDu_Button(PlayerPrefsHelp.GetChapterDifficulty(string.Format("{0}{1}", userinfo.UserId, self.ChapterId)));

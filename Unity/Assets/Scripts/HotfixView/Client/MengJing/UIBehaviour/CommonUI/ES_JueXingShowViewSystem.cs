@@ -89,9 +89,9 @@ namespace ET.Client
             SkillConfig skillConfig = SkillConfigCategory.Instance.Get(juexingid);
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.SkillIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_ImageSkillIconImage.sprite = sp;
+            self.E_ImageSkillIconImage.BindSprite(sp);
 
             self.E_Text_GoldText.text = string.Format("消耗：{0}金币", occupationJueXingConfig.costGold);
 

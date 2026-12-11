@@ -37,7 +37,7 @@ namespace ET.Client
             int childCount = self.EG_SkillIPositionSetRectTransform.transform.childCount;
             for (int i = 0; i < childCount; i++)
             {
-                GameObject go = UnityEngine.Object.Instantiate(self.EG_SkillIconItemRectTransform.gameObject);
+                GameObject go = AssetsReference.Instantiate(self.EG_SkillIconItemRectTransform.gameObject);
                 go.SetActive(false);
                 CommonViewHelper.SetParent(go, self.EG_SkillIPositionSetRectTransform.transform.GetChild(i).gameObject);
                 self.SkillSetIconList.Add(go);
@@ -69,18 +69,18 @@ namespace ET.Client
                     SkillConfig skillConfig = SkillConfigCategory.Instance.Get(SkillHelp.GetWeaponSkill(skillPro.SkillID,
                         UnitHelper.GetEquipType(self.Root()), skillSetComponent.SkillList));
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.SkillIcon);
-                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                    itemgo.transform.Find("Img_Mask/Img_SkillIcon").GetComponent<Image>().sprite = sp;
+                    itemgo.transform.Find("Img_Mask/Img_SkillIcon").GetComponent<Image>().BindSprite(sp);
                 }
 
                 if (skillPro.SkillSetType == (int)SkillSetEnum.Item)
                 {
                     ItemConfig itemConfig = ItemConfigCategory.Instance.Get(skillPro.SkillID);
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                    itemgo.transform.Find("Img_Mask/Img_SkillIcon").GetComponent<Image>().sprite = sp;
+                    itemgo.transform.Find("Img_Mask/Img_SkillIcon").GetComponent<Image>().BindSprite(sp);
                 }
             }
         }
@@ -173,15 +173,15 @@ namespace ET.Client
 
         public static void BeginDrag(this ES_SkillSet self, ItemInfo binfo, PointerEventData pdata)
         {
-            self.SkillIconItemCopy = UnityEngine.Object.Instantiate(self.EG_SkillIconItemRectTransform.gameObject);
+            self.SkillIconItemCopy = AssetsReference.Instantiate(self.EG_SkillIconItemRectTransform.gameObject);
             self.SkillIconItemCopy.SetActive(true);
             CommonViewHelper.SetParent(self.SkillIconItemCopy, self.uiTransform.parent.parent.gameObject);
 
             ItemConfig itemconfig = ItemConfigCategory.Instance.Get(binfo.ItemID);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemconfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.SkillIconItemCopy.transform.Find("Img_Mask/Img_SkillIcon").GetComponent<Image>().sprite = sp;
+            self.SkillIconItemCopy.transform.Find("Img_Mask/Img_SkillIcon").GetComponent<Image>().BindSprite(sp);
         }
 
         public static void Draging(this ES_SkillSet self, ItemInfo binfo, PointerEventData pdata)

@@ -330,7 +330,7 @@ namespace ET.Client
                 {
                     meshRenderer.material.shader = GlobalHelp.Find(StringBuilderData.RimLight);
                     Texture2D texture2D = self.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<Texture2D>("Assets/Bundles/Unit/RimLight.png");
+                            .LoadAssetSync<Texture2D>("Assets/Bundles/Unit/RimLight.png", self);
                     meshRenderer.material.SetColor("_Diffuse", Color.white); // 表面颜色
                     meshRenderer.material.SetColor("_RimColor", Color.white); // 边缘颜色
                     meshRenderer.material.SetTexture("_RimMask", texture2D);
@@ -341,7 +341,7 @@ namespace ET.Client
                 {
                     meshRenderer.material.shader = GlobalHelp.Find(StringBuilderData.RimLight);
                     Texture2D texture2D = self.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<Texture2D>("Assets/Bundles/Unit/RimLight.png");
+                            .LoadAssetSync<Texture2D>("Assets/Bundles/Unit/RimLight.png", self);
                     meshRenderer.material.SetColor("_Diffuse", Color.white); // 表面颜色
                     meshRenderer.material.SetColor("_RimColor", Color.white); // 边缘颜色
                     meshRenderer.material.SetTexture("_RimMask", texture2D);

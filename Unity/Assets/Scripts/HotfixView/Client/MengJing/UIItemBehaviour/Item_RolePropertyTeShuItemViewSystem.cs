@@ -27,7 +27,7 @@ namespace ET.Client
             if (!string.IsNullOrEmpty(showPropertyList.IconID))
             {
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PropertyIcon, showPropertyList.IconID);
-                self.E_IconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                self.E_IconImage.BindSprite(self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self));
 
                 self.E_IconImage.gameObject.SetActive(true);
             }

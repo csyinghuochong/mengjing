@@ -54,11 +54,6 @@ namespace ET.Client
             self.Button_Close = null;
             self.UIShouJiItemComponents.Clear();
             self.UIShouJiItemComponents = null;
-            ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            for (int i = 0; i < self.AssetList.Count; i++)
-            {
-                resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-            }
 
             self.AssetList.Clear();
             self.AssetList = null;
@@ -158,8 +153,8 @@ namespace ET.Client
                         self.AssetList.Add(path);
                     }
 
-                    var bundleGameObject = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject gameObject = UnityEngine.Object.Instantiate(bundleGameObject,
+                    var bundleGameObject = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject gameObject = AssetsReference.Instantiate(bundleGameObject,
                         self.E_ScrollViewScrollRect.transform.Find("Viewport/Content").gameObject.transform);
                     self.UIShouJiItemComponents.Add(self.AddChild<UIShouJiItemComponent, GameObject>(gameObject));
                 }

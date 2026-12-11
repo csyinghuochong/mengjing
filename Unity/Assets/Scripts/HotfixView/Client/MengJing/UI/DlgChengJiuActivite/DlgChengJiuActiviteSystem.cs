@@ -20,9 +20,9 @@ namespace ET.Client
             self.View.E_Text_ChengJiuPointText.text = chengJiuConfig.RewardNum.ToString();
             self.View.E_Text_ChengJiuNameText.text = chengJiuConfig.Name;
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ChengJiuIcon, chengJiuConfig.Icon.ToString());
-            Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.View.E_ChengJiuIconImage.sprite = sprite;
+            self.View.E_ChengJiuIconImage.BindSprite(sprite);
 
             long instanceId = self.InstanceId;
             await self.Root().GetComponent<TimerComponent>().WaitAsync(3000);

@@ -69,9 +69,9 @@ namespace ET.Client
             self.View.E_Text_CostNameText.text = itemConfig.ItemName;
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.View.E_ImageCostImage.sprite = sp;
+            self.View.E_ImageCostImage.BindSprite(sp);
 
             //显示副本
             BagComponentC bagComponent = self.Root().GetComponent<BagComponentC>();

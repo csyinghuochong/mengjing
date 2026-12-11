@@ -142,10 +142,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_RoleBag.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_rolebag = this.AddChild<ES_RoleBag, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -162,11 +161,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_RoleProperty.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<GameObject>("Assets/Bundles/UI/Common/ES_RoleProperty.prefab");
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync("Assets/Bundles/UI/Common/ES_RoleProperty.prefab", this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_roleproperty = this.AddChild<ES_RoleProperty, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -183,11 +180,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_RoleGem.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<GameObject>("Assets/Bundles/UI/Common/ES_RoleGem.prefab");
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync("Assets/Bundles/UI/Common/ES_RoleGem.prefab", this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_rolegem = this.AddChild<ES_RoleGem, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -204,11 +199,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_RoleHuiShou.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<GameObject>("Assets/Bundles/UI/Common/ES_RoleHuiShou.prefab");
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync("Assets/Bundles/UI/Common/ES_RoleHuiShou.prefab", this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_rolehuishou = this.AddChild<ES_RoleHuiShou, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -225,11 +218,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_RoleQiangHua.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<GameObject>("Assets/Bundles/UI/Common/ES_RoleQiangHua.prefab");
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync("Assets/Bundles/UI/Common/ES_RoleQiangHua.prefab", this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_roleqianghua = this.AddChild<ES_RoleQiangHua, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -246,11 +237,9 @@ namespace ET.Client
 		        if (es == null)
 		        {
 			        string path = "Assets/Bundles/UI/Common/ES_RoleZodiac.prefab";
-			        GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>()
-					        .LoadAssetSync<GameObject>("Assets/Bundles/UI/Common/ES_RoleZodiac.prefab");
-			        GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+			        // 实例化并绑定预制体引用，实例销毁后自动释放
+			        GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync("Assets/Bundles/UI/Common/ES_RoleZodiac.prefab", this.EG_SubViewRectTransform);
 			        go.SetActive(true);
-			        this.AssetList.Add(path);
 			        this.m_es_roleZodiac = this.AddChild<ES_RoleZodiac, Transform>(go.transform);
 			        go.SetActive(false);
 		        }
@@ -267,11 +256,9 @@ namespace ET.Client
 		        if (es == null)
 		        {
 			        string path = "Assets/Bundles/UI/Common/ES_Rune.prefab";
-			        GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>()
-					        .LoadAssetSync<GameObject>(path);
-			        GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+			        // 实例化并绑定预制体引用，实例销毁后自动释放
+			        GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
 			        go.SetActive(true);
-			        this.AssetList.Add(path);
 			        this.m_es_rune = this.AddChild<ES_Rune, Transform>(go.transform);
 			        go.SetActive(false);
 		        }
@@ -298,11 +285,6 @@ namespace ET.Client
 			this.m_es_rune = null;
 			this.uiTransform = null;
 			
-			ResourcesLoaderComponent resourcesLoaderComponent = this.Root().GetComponent<ResourcesLoaderComponent>();
-			for (int i = 0; i < this.AssetList.Count; i++)
-			{
-				resourcesLoaderComponent.UnLoadAsset(this.AssetList[i]);
-			}
 			this.AssetList.Clear();
 			this.AssetList = null;
 		}

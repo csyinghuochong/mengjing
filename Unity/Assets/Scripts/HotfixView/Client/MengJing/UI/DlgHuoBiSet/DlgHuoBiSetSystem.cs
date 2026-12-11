@@ -183,12 +183,12 @@ namespace ET.Client
             if (titleIcon != "Default")
             {
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.TiTleIcon, titleIcon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-                self.View.E_TitleIconImage.sprite = sp;
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+                self.View.E_TitleIconImage.BindSprite(sp);
             }
             else
             {
-                self.View.E_TitleIconImage.sprite = self.DefaultTitleIconSprite;
+                self.View.E_TitleIconImage.BindSprite(self.DefaultTitleIconSprite);
             }
 
             self.View.E_TitleTextText.text = title;

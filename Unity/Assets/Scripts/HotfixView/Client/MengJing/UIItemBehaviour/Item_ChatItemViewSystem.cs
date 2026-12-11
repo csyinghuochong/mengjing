@@ -85,7 +85,7 @@ namespace ET.Client
                 self.E_HeadIconXiTongImage.gameObject.SetActive(false);
 
                 self.E_HeadIconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                        .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, chatInfo.Occ.ToString()));
+                        .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, chatInfo.Occ.ToString()), self);
 
                 self.uiTransform.gameObject.SetActive(true);
             }

@@ -36,7 +36,7 @@ namespace ET.Client
             for (int i = 0; i < response.PetMingRecords.Count; i++)
             {
                 PetMingRecord petMingRecord = response.PetMingRecords[i];
-                GameObject gameObject = UnityEngine.Object.Instantiate(self.View.EG_UIPetMiningRecordItemRectTransform.gameObject);
+                GameObject gameObject = AssetsReference.Instantiate(self.View.EG_UIPetMiningRecordItemRectTransform.gameObject);
                 gameObject.SetActive(true);
 
                 MineBattleConfig mineBattleConfig = MineBattleConfigCategory.Instance.Get(petMingRecord.MineType);

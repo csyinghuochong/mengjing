@@ -88,9 +88,7 @@ namespace ET.Client
         
         public static async ETTask<string> LoadAssetSync(this GameObjectLoadComponent self,  string path, long formId, Action<GameObject, long> action)
         {
-            ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            GameObject prefab = await resourcesLoaderComponent.LoadAssetAsync<GameObject>(path);
-            GameObjectPoolHelper.InitPoolFormGamObjectAsync(path, prefab, 3);
+            await self.InitPoolAsync(path);
             if (action != null)
             {
                 GameObject  gameObject = GameObjectPoolHelper.GetObjectFromPool(path);
@@ -100,6 +98,30 @@ namespace ET.Client
             return path;
         }
         
+        /// <summary>
+        /// 加载预制体并创建对象池。对象池持有一次手动引用，对象池销毁时(DisposeUnUse/DisposeAll)通过UnLoadAsset(path)释放。
+        /// </summary>
+        private static async ETTask InitPoolAsync(this GameObjectLoadComponent self, string path)
+        {
+            EntityRef<GameObjectLoadComponent> selfRef = self;
+            ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
+            GameObject prefab = await resourcesLoaderComponent.LoadAssetAsync<GameObject>(path);
+            if (prefab == null)
+            {
+                return;
+            }
+
+            self = selfRef;
+            if (self == null || GameObjectPoolHelper.HaveObject(path))
+            {
+                // 对象池已经存在（并发加载）或组件已销毁，释放这次多出来的引用
+                resourcesLoaderComponent.UnLoadAsset(path);
+                return;
+            }
+
+            GameObjectPoolHelper.InitPoolFormGamObjectAsync(path, prefab, 3);
+        }
+
          public static void OnUpdate(this GameObjectLoadComponent self)
          {
              // if (self.WaitLoadingList.Count == 0)
@@ -155,9 +177,7 @@ namespace ET.Client
              
              Debug.Log(($"OnUpdateOnUpdate1111: {load.Path}"));
              
-             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-             GameObject prefab = await resourcesLoaderComponent.LoadAssetAsync<GameObject>(path);
-             GameObjectPoolHelper.InitPoolFormGamObjectAsync(path, prefab, 3);
+             await self.InitPoolAsync(path);
              
              Debug.Log(($"OnUpdateOnUpdate22222: {load.Path}"));
              

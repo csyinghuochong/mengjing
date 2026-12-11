@@ -52,16 +52,16 @@ namespace ET.Client
             self.ES_CommonItem.E_ItemNameText.GetComponent<Outline>().effectColor = FunctionUI.QualityReturnColor(itemQuality);
 
             ResourcesLoaderComponent resourcesLoader = self.Root().GetComponent<ResourcesLoaderComponent>();
-            self.E_BGImage.overrideSprite = itemQuality >= 2 && itemQuality <= 5
+            self.E_BGImage.BindOverrideSprite(itemQuality >= 2 && itemQuality <= 5
                     ? resourcesLoader.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon,
-                        FunctionUI.BigItemQualiytoPath(itemQuality)))
-                    : null;
+                        FunctionUI.BigItemQualiytoPath(itemQuality)), self)
+                    : null);
 
             ItemConfig itemConfig = ItemConfigCategory.Instance.Get(storeSellConfig.SellType);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-            Sprite sp = resourcesLoader.LoadAssetSync<Sprite>(path);
+            Sprite sp = resourcesLoader.LoadAssetSync<Sprite>(path, self);
 
-            self.E_Image_goldImage.sprite = sp;
+            self.E_Image_goldImage.BindSprite(sp);
         }
 	}
 }

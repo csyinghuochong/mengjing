@@ -29,8 +29,8 @@ namespace ET.Client
             self.E_LvTextText.text = unionKeJiConfig.QiangHuaLv == 0 ? "未研究" : string.Format("等级：{0}", unionKeJiConfig.QiangHuaLv.ToString());
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, unionKeJiConfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_IconImgImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_IconImgImage.BindSprite(sp);
 
             CommonViewHelper.SetImageGray(self.Root(), self.E_IconImgImage.gameObject, unionKeJiConfig.QiangHuaLv == 0);
         }

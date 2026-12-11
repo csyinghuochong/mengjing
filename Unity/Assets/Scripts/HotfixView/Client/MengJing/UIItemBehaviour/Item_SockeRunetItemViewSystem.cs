@@ -37,7 +37,7 @@ namespace ET.Client
 			Sprite iconSprite = self.GetParent<ES_Rune>().LoadRuneIcon(runeConfig.Icon);
 			if (iconSprite != null)
 			{
-				self.E_IconImage.sprite = iconSprite;
+				self.E_IconImage.BindSprite(iconSprite);
 			}
 
 			self.E_NameText.text = runeConfig.Name;

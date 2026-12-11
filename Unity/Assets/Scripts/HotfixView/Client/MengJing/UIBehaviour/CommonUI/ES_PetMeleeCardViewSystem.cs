@@ -62,11 +62,11 @@ namespace ET.Client
                     PetSkinConfig petSkinConfig = PetSkinConfigCategory.Instance.Get(rolePetInfo.SkinId);
 
                     self.E_IconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petSkinConfig.IconID.ToString()));
+                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petSkinConfig.IconID.ToString()), self);
                     self.E_Icon2Image.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Image_164"));
+                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Image_164"), self);
                     self.E_BackImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Image_160"));
+                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Image_160"), self);
                     self.E_Cost_ActiveText.text = ConfigData.PetMeleeMainPetCost.ToString();
                     self.E_Cost_InactiveText.text = ConfigData.PetMeleeMainPetCost.ToString();
                     self.E_TypeText.text = "主战卡";
@@ -81,11 +81,11 @@ namespace ET.Client
                     PetConfig petTuJianConfig = PetConfigCategory.Instance.Get(self.PetMeleeCardInfo.ConfigId);
 
                     self.E_IconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petTuJianConfig.HeadIcon.ToString()));
+                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petTuJianConfig.HeadIcon.ToString()), self);
                     self.E_Icon2Image.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Image_163"));
+                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Image_163"), self);
                     self.E_BackImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Image_157"));
+                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Image_157"), self);
                     self.E_Cost_ActiveText.text = GlobalValueConfigCategory.Instance.PetMeleeCostMoLi.ToString();
                     self.E_Cost_InactiveText.text = GlobalValueConfigCategory.Instance.PetMeleeCostMoLi.ToString();
                     self.E_TypeText.text = "辅战卡";
@@ -100,11 +100,11 @@ namespace ET.Client
                     PetMagicCardConfig petMagicCardConfig = PetMagicCardConfigCategory.Instance.Get(self.PetMeleeCardInfo.ConfigId);
 
                     self.E_IconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, petMagicCardConfig.Icon.ToString()));
+                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, petMagicCardConfig.Icon.ToString()), self);
                     self.E_Icon2Image.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Image_165"));
+                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Image_165"), self);
                     self.E_BackImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Image_161"));
+                            .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Image_161"), self);
                     self.E_Cost_ActiveText.text = petMagicCardConfig.Cost.ToString();
                     self.E_Cost_InactiveText.text = petMagicCardConfig.Cost.ToString();
                     self.E_TypeText.text = "魔法卡";
@@ -262,7 +262,7 @@ namespace ET.Client
 
             if (self.CardIconGameObject == null)
             {
-                self.CardIconGameObject = UnityEngine.Object.Instantiate(self.uiTransform.gameObject, self.uiTransform.parent.parent);
+                self.CardIconGameObject = AssetsReference.Instantiate(self.uiTransform.gameObject, self.uiTransform.parent.parent);
                 self.CardIconGameObject.transform.localScale = new Vector3(0.5f, 0.5f, 1f);
                 self.CardIconGameObject.GetComponent<CanvasGroup>().alpha = 1f;
                 self.CardIconGameObject.GetComponent<CanvasGroup>().blocksRaycasts = false; // 防止拖动到丢弃按钮上时，出现些小问题

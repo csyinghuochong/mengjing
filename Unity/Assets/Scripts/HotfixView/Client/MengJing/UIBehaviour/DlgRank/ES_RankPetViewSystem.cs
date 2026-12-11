@@ -22,9 +22,9 @@ namespace ET.Client
             self.E_RankRewardButton.AddListener(() => {self.ES_RankPetReward.uiTransform.gameObject.SetActive(true);});
 
             self.PetUIList.Add(self.ES_RankPetItem);
-            self.PetUIList.Add(self.AddChild<ES_RankPetItem, Transform>(UnityEngine.Object.Instantiate(self.ES_RankPetItem.uiTransform.gameObject, self.EG_PetListNodeRectTransform).transform));
-            self.PetUIList.Add(self.AddChild<ES_RankPetItem, Transform>(UnityEngine.Object.Instantiate(self.ES_RankPetItem.uiTransform.gameObject, self.EG_PetListNodeRectTransform).transform));
-            self.PetUIList.Add(self.AddChild<ES_RankPetItem, Transform>(UnityEngine.Object.Instantiate(self.ES_RankPetItem.uiTransform.gameObject, self.EG_PetListNodeRectTransform).transform));
+            self.PetUIList.Add(self.AddChild<ES_RankPetItem, Transform>(AssetsReference.Instantiate(self.ES_RankPetItem.uiTransform.gameObject, self.EG_PetListNodeRectTransform).transform));
+            self.PetUIList.Add(self.AddChild<ES_RankPetItem, Transform>(AssetsReference.Instantiate(self.ES_RankPetItem.uiTransform.gameObject, self.EG_PetListNodeRectTransform).transform));
+            self.PetUIList.Add(self.AddChild<ES_RankPetItem, Transform>(AssetsReference.Instantiate(self.ES_RankPetItem.uiTransform.gameObject, self.EG_PetListNodeRectTransform).transform));
 
             self.ImageIconList = new GameObject[5];
             self.ImageIconList[0] = self.E_ImageIcon1Image.gameObject;
@@ -92,10 +92,10 @@ namespace ET.Client
                 RolePetInfo rankPetInfo = petComponentC.GetPetInfoByID(petList[i]);
                 PetConfig petConfig = PetConfigCategory.Instance.Get(rankPetInfo.ConfigId);
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
                 self.ImageIconList[number].SetActive(true);
-                self.ImageIconList[number].GetComponent<Image>().sprite = sp;
+                self.ImageIconList[number].GetComponent<Image>().BindSprite(sp);
 
                 combat += rankPetInfo.PetPingFen;
                 number++;

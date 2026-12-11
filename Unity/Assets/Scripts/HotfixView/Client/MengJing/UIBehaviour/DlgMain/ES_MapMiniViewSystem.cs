@@ -257,7 +257,7 @@ namespace ET.Client
                 return unitgo;
             }
 
-            GameObject go = UnityEngine.Object.Instantiate(self.EG_HeadItemRectTransform.gameObject, self.EG_HeadItemRectTransform.parent,
+            GameObject go = AssetsReference.Instantiate(self.EG_HeadItemRectTransform.gameObject, self.EG_HeadItemRectTransform.parent,
                 true);
             go.transform.localScale = Vector3.one;
             go.SetActive(true);
@@ -285,8 +285,8 @@ namespace ET.Client
             if (mapCamera == null)
             {
                 var path = ABPathHelper.GetUnitPath("Component/MapCamera");
-                GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                mapCamera = UnityEngine.Object.Instantiate(prefab, GameObject.Find("Global").transform);
+                GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
+                mapCamera = AssetsReference.Instantiate(prefab, GameObject.Find("Global").transform);
                 mapCamera.name = "MapCamera";
             }
 

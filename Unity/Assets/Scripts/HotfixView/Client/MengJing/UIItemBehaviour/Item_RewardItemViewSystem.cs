@@ -25,11 +25,11 @@ namespace ET.Client
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             ItemConfig itemConfig = ItemConfigCategory.Instance.Get(bagInfo.ItemID);
 
-            self.E_ItemQualityImage.overrideSprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(
-                ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, FunctionUI.ItemQualiytoPath(itemConfig.ItemQuality)));
+            self.E_ItemQualityImage.BindOverrideSprite(resourcesLoaderComponent.LoadAssetSync<Sprite>(
+                ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, FunctionUI.ItemQualiytoPath(itemConfig.ItemQuality)), self));
 
-            self.E_ItemIconImage.overrideSprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon));
+            self.E_ItemIconImage.BindOverrideSprite(
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon), self));
 
             self.E_ItemNumText.text = string.Format("x{0}", ItemViewHelp.ReturnNumStr(bagInfo.ItemNum));
 
@@ -77,8 +77,8 @@ namespace ET.Client
 
             UIParticle.gameObject.SetActive(true);
             CommonViewHelper.DestoryChild(UIParticle.gameObject);
-            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-            GameObject go = UnityEngine.Object.Instantiate(prefab, UIParticle, true);
+            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
+            GameObject go = AssetsReference.Instantiate(prefab, UIParticle, true);
             go.transform.localPosition = Vector3.zero;
 
             uiParticle.particles.Clear();

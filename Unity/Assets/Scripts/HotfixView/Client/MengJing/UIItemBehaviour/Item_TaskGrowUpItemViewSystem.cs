@@ -52,20 +52,20 @@ namespace ET.Client
 
         public static void SetLocked(this Scroll_Item_TaskGrowUpItem self, bool locked)
         {
-            self.E_SeasonIconImage.material = locked ? self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<Material>(ABPathHelper.GetMaterialPath("UI_Hui")) : null;
+            self.E_SeasonIconImage.BindMaterial(locked ? self.Root().GetComponent<ResourcesLoaderComponent>()
+                    .LoadAssetSync<Material>(ABPathHelper.GetMaterialPath("UI_Hui"), self) : null);
             self.EG_Lock.gameObject.SetActive(locked);    
         }
         
         public static void SetOpened(this Scroll_Item_TaskGrowUpItem self)
         {
-            self.E_SeasonIconImage.material = null;
+            self.E_SeasonIconImage.BindMaterial(null);
             self.EG_Lock.gameObject.SetActive(false);    
         }
         
         public static void SetCompleted(this Scroll_Item_TaskGrowUpItem self)
         {
-            self.E_SeasonIconImage.material = null;
+            self.E_SeasonIconImage.BindMaterial(null);
             self.EG_Lock.gameObject.SetActive(false);    
             self.EG_Completed.gameObject.SetActive(true);
         }

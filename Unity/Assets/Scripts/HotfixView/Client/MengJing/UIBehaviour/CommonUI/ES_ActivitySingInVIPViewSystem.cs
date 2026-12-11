@@ -68,28 +68,28 @@ namespace ET.Client
             List<ActivityConfig> list = ActivityConfigCategory.Instance.GetByType((int)ActivityEnum.Type_27);
             string[] itemInfo = list[0].Par_2.Split(';');
             self.E_Reward1EventTrigger.transform.Find("ItemIcon").GetComponent<Image>().sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemInfo[0]));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemInfo[0]), self);
             self.E_Reward1EventTrigger.transform.Find("ItemNum").GetComponent<Text>().text = itemInfo[1];
             self.E_Reward1EventTrigger.transform.Find("Text").GetComponent<Text>().text =
                     string.Format("累计签到{0}天", list[0].Par_1);
 
             itemInfo = list[1].Par_2.Split(';');
             self.E_Reward2EventTrigger.transform.Find("ItemIcon").GetComponent<Image>().sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemInfo[0]));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemInfo[0]), self);
             self.E_Reward2EventTrigger.transform.Find("ItemNum").GetComponent<Text>().text = itemInfo[1];
             self.E_Reward2EventTrigger.transform.Find("Text").GetComponent<Text>().text =
                     string.Format("累计签到{0}天", list[1].Par_1);
 
             itemInfo = list[2].Par_2.Split(';');
             self.E_Reward3EventTrigger.transform.Find("ItemIcon").GetComponent<Image>().sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemInfo[0]));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemInfo[0]), self);
             self.E_Reward3EventTrigger.transform.Find("ItemNum").GetComponent<Text>().text = itemInfo[1];
             self.E_Reward3EventTrigger.transform.Find("Text").GetComponent<Text>().text =
                     string.Format("累计签到{0}天", list[2].Par_1);
 
             itemInfo = list[3].Par_2.Split(';');
             self.E_Reward4EventTrigger.transform.Find("ItemIcon").GetComponent<Image>().sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemInfo[0]));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemInfo[0]), self);
             self.E_Reward4EventTrigger.transform.Find("ItemNum").GetComponent<Text>().text = itemInfo[1];
             self.E_Reward4EventTrigger.transform.Find("Text").GetComponent<Text>().text =
                     string.Format("累计签到{0}天", list[3].Par_1);

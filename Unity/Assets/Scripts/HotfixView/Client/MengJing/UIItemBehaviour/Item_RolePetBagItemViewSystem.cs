@@ -39,9 +39,9 @@ namespace ET.Client
 
             PetSkinConfig petSkinConfig = PetSkinConfigCategory.Instance.Get(rolePetInfo.SkinId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petSkinConfig.IconID.ToString());
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_Image_ItemIconImage.sprite = sp;
+            self.E_Image_ItemIconImage.BindSprite(sp);
             self.E_Label_ItemNameText.text = rolePetInfo.PetName;
 
             self.E_Image_ItemButtonButton.AddListener(self.OnImage_ItemButton);

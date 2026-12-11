@@ -377,9 +377,9 @@ namespace ET.Client
             self.ES_ModelShow.SetShow(false);
             
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.MonsterIcon, monsterConfig.MonsterHeadIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
             self.E_Boss_Icon.gameObject.SetActive(true);
-            self.E_Boss_Icon.sprite = sp;
+            self.E_Boss_Icon.BindSprite(sp);
         }
 
         public static void ShowBossHPBar(this ES_MainHpBar self, Unit unit)

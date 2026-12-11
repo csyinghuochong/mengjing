@@ -326,7 +326,7 @@ namespace ET.Client
             if (icon != null)
             {
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, longYinConfig.Icon);
-                icon.sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                icon.BindSprite(self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self));
             }
 
             return true;
@@ -436,8 +436,8 @@ namespace ET.Client
             }
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, longYinConfig.Icon);
-            Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_LongYinIconImage.sprite = sprite;
+            Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_LongYinIconImage.BindSprite(sprite);
             CommonViewHelper.SetImageGray(self.Root(), self.E_LongYinIconImage.gameObject, curLevel <= 0);
 
             //未激活时显示激活按钮，已满级则隐藏

@@ -41,11 +41,6 @@ namespace ET.Client
         [EntitySystem]
         private static void Destroy(this ES_SkillLearn self)
         {
-            ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            for (int i = 0; i < self.AssetList.Count; i++)
-            {
-                resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-            }
 
             self.AssetList.Clear();
             self.AssetList = null;
@@ -226,8 +221,8 @@ namespace ET.Client
                         self.AssetList.Add(path);
                     }
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.E_SkillLearnItemsScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.E_SkillLearnItemsScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(go.transform);
                     self.ScrollItemSkillLearnItems.Add(i, item);
                 }
@@ -299,8 +294,8 @@ namespace ET.Client
             SkillConfig skillWeaponConfig = self.GetSelectedWeaponSkill();
             int baseskill = SkillHelp.GetBaseSkill(skillWeaponConfig.Id);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillWeaponConfig.SkillIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_SkillIconImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_SkillIconImage.BindSprite(sp);
             self.E_SkillLvText.text = LanguageComponent.Instance.LoadLocalization("等级 ") + skillWeaponConfig.SkillLv;
             self.E_SkillNameText.text = skillWeaponConfig.SkillName;
             self.E_SkillTypeText.text = self.IsZhuDongSkill(skillBaseConfig.SkillType) ? "主动技能" : "被动技能";
@@ -424,7 +419,7 @@ namespace ET.Client
                     if (hasRune)
                     {
                         string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, runeConfig.Icon);
-                        iconImage.sprite = root.GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                        iconImage.BindSprite(root.GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self));
                     }
                 }
 
@@ -545,14 +540,14 @@ namespace ET.Client
             }
 
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(SkillRunePrefabPath);
+            GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(SkillRunePrefabPath, self);
             if (prefab == null)
             {
                 Log.Error($"技能符文背包预制体加载失败：{SkillRunePrefabPath}");
                 return null;
             }
 
-            GameObject go = UnityEngine.Object.Instantiate(prefab, parentTrans);
+            GameObject go = AssetsReference.Instantiate(prefab, parentTrans);
             go.SetActive(false);
 
             if (!self.AssetList.Contains(SkillRunePrefabPath))

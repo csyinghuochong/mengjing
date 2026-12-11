@@ -19,17 +19,17 @@ namespace ET.Client
 
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             self.View.E_Icon_1_1Image.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "1"));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "1"), self);
             self.View.E_Icon_1_2Image.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "1"));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "1"), self);
             self.View.E_Icon_2_1Image.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "2"));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "2"), self);
             self.View.E_Icon_2_2Image.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "2"));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "2"), self);
             self.View.E_Icon_3_1Image.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "3"));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "3"), self);
             self.View.E_Icon_3_2Image.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "3"));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "3"), self);
 
             self.View.E_FunctionSetBtnToggleGroup.OnSelectIndex(0);
         }
@@ -186,8 +186,8 @@ namespace ET.Client
                     Scroll_Item_CreateRoleSkillItem item = self.AddChild<Scroll_Item_CreateRoleSkillItem>();
                     string path = "Assets/Bundles/UI/Item/Item_CreateRoleSkillItem.prefab";
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.View.EG_SkillListNodeRectTransform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.View.EG_SkillListNodeRectTransform);
                     item.BindTrans(go.transform);
                     self.ScrollItemCreateRoleSkillItems.Add(i, item);
                 }
@@ -218,9 +218,9 @@ namespace ET.Client
             CommonViewHelper.DestoryChild(rootTrans.gameObject);
             
             string path = ABPathHelper.GetUnitPath($"Player/{OccupationConfigCategory.Instance.Get(occ).ModelAsset}");
-            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
+            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
             
-            GameObject go = UnityEngine.Object.Instantiate(prefab, rootTrans, true);
+            GameObject go = AssetsReference.Instantiate(prefab, rootTrans, true);
             ChangeEquipHelper changeEquipHelper = self.GetComponent<ChangeEquipHelper>() ?? self.AddComponent<ChangeEquipHelper>();
             changeEquipHelper.WeaponId = self.GetWeaponId(bagInfo, occ);
             changeEquipHelper.EquipIndex = equipIndex;

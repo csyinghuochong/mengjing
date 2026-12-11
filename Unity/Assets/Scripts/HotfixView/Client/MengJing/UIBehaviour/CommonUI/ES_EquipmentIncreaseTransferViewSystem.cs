@@ -197,15 +197,15 @@ namespace ET.Client
         public static void BeginDrag(this ES_EquipmentIncreaseTransfer self, ItemInfo binfo, PointerEventData pdata)
         {
             self.IsHoldDown = false;
-            self.UICommonItem_Copy = UnityEngine.Object.Instantiate(self.ES_CommonItem_1.uiTransform.gameObject);
+            self.UICommonItem_Copy = AssetsReference.Instantiate(self.ES_CommonItem_1.uiTransform.gameObject);
             self.UICommonItem_Copy.SetActive(true);
             CommonViewHelper.SetParent(self.UICommonItem_Copy, self.uiTransform.parent.parent.gameObject);
 
             ItemConfig itemconfig = ItemConfigCategory.Instance.Get(binfo.ItemID);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemconfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.UICommonItem_Copy.transform.Find("E_ItemIcon").GetComponent<Image>().sprite = sp;
+            self.UICommonItem_Copy.transform.Find("E_ItemIcon").GetComponent<Image>().BindSprite(sp);
             self.UICommonItem_Copy.transform.Find("E_ItemIcon").gameObject.SetActive(true);
             self.UICommonItem_Copy.transform.Find("E_ItemQuality").gameObject.SetActive(false);
             self.UICommonItem_Copy.transform.Find("E_Binding").gameObject.SetActive(false);

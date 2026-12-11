@@ -38,9 +38,9 @@ namespace ET.Client
             self.SkinId = skinId;
             PetSkinConfig skillConfig = PetSkinConfigCategory.Instance.Get(skinId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, skillConfig.IconID.ToString());
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_Image_ItemIconImage.sprite = sp;
+            self.E_Image_ItemIconImage.BindSprite(sp);
             self.E_TextSkinNameText.text = skillConfig.Name;
             CommonViewHelper.SetImageGray(self.Root(), self.E_Image_ItemIconImage.gameObject, !unlocked);
             CommonViewHelper.SetImageGray(self.Root(), self.E_Image_ItemQualityImage.gameObject, !unlocked);

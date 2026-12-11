@@ -118,8 +118,8 @@ namespace ET.Client
         public static void ShowIcon(this ES_CommonItem self, string itemIcon)
         {
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_ItemIconImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_ItemIconImage.BindSprite(sp);
         }
 
         public static void UpdateUnLock(this ES_CommonItem self, bool actived)
@@ -166,8 +166,8 @@ namespace ET.Client
             
             UIParticle.gameObject.SetActive(true);
             CommonViewHelper.DestoryChild(UIParticle.gameObject);
-            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-            GameObject go = UnityEngine.Object.Instantiate(prefab, UIParticle, true);
+            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
+            GameObject go = AssetsReference.Instantiate(prefab, UIParticle, true);
             go.transform.localPosition = Vector3.zero;
             
             Coffee.UIExtensions.UIParticle uiParticle = UIParticle.GetComponent<Coffee.UIExtensions.UIParticle>();
@@ -212,12 +212,12 @@ namespace ET.Client
                 ItemConfig itemConfig = ItemConfigCategory.Instance.Get(bagInfo.ItemID);
 
                 self.E_ItemQualityImage.gameObject.SetActive(true);
-                self.E_ItemQualityImage.overrideSprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(
-                    ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, FunctionUI.ItemQualiytoPath(itemConfig.ItemQuality)));
+                self.E_ItemQualityImage.BindOverrideSprite(resourcesLoaderComponent.LoadAssetSync<Sprite>(
+                    ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, FunctionUI.ItemQualiytoPath(itemConfig.ItemQuality)), self));
 
                 self.E_ItemIconImage.gameObject.SetActive(true);
-                self.E_ItemIconImage.overrideSprite =
-                        resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon));
+                self.E_ItemIconImage.BindOverrideSprite(
+                        resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon), self));
 
                 self.E_ItemNumText.gameObject.SetActive(true);
                 self.E_ItemNumText.text = ItemViewHelp.ReturnNumStr(bagInfo.ItemNum);

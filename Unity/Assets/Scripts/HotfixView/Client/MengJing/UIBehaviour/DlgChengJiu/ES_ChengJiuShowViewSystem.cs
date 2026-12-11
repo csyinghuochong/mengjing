@@ -57,8 +57,8 @@ namespace ET.Client
 
             foreach (int type in showType)
             {
-                GameObject go1 = UnityEngine.Object.Instantiate(self.UIChengJiuShowType, self.LeftContent.transform);
-                GameObject go2 = UnityEngine.Object.Instantiate(self.UIChengJiuShowChapterItemListNode, self.LeftContent.transform);
+                GameObject go1 = AssetsReference.Instantiate(self.UIChengJiuShowType, self.LeftContent.transform);
+                GameObject go2 = AssetsReference.Instantiate(self.UIChengJiuShowChapterItemListNode, self.LeftContent.transform);
                 UIChengJiuShowType uiChengJiuShowType = self.AddChild<UIChengJiuShowType, GameObject, GameObject>(go1, go2);
                 go1.SetActive(true);
                 uiChengJiuShowType.Init(type, self.OnType, self.OnChapter);

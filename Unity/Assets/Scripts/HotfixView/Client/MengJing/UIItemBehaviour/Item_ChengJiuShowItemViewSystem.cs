@@ -40,9 +40,9 @@ namespace ET.Client
             self.E_Lab_TaskDesText.text = chengJiuConfig.Des;
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ChengJiuIcon, chengJiuConfig.Icon.ToString());
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_Ima_IconImage.sprite = sp;
+            self.E_Ima_IconImage.BindSprite(sp);
 
             self.E_Lab_ChengJiuNumText.text = string.Format("{0}", chengJiuConfig.RewardNum);
         }

@@ -65,7 +65,7 @@ namespace ET.Client
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             self.E_ImageHeadImage.sprite =
                     resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon,
-                        teamPlayerInfo.Occ.ToString()));
+                        teamPlayerInfo.Occ.ToString()), self);
         }
     }
 }

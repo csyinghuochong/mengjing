@@ -54,8 +54,8 @@ namespace ET.Client
 
             self.UIPosition = unit.GetComponent<GameObjectComponent>().GameObject.transform.Find("Head");
             string path = ABPathHelper.GetUGUIPath("Blood/UISceneItem");
-            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-            self.GameObject = UnityEngine.Object.Instantiate(prefab, GlobalComponent.Instance.BloodMonster.transform);
+            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
+            self.GameObject = AssetsReference.Instantiate(prefab, GlobalComponent.Instance.BloodMonster.transform);
             self.GameObject.transform.localScale = Vector3.one;
             self.HeadBarUI = self.GameObject.GetComponent<HeadBarUI>();
             self.HeadBarUI.enabled = true;

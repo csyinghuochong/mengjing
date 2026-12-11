@@ -84,8 +84,8 @@ namespace ET.Client
             ReferenceCollector rc = self.View.EG_PetSkinIconRectTransform.GetComponent<ReferenceCollector>();
             PetSkinConfig skillConfig = PetSkinConfigCategory.Instance.Get(rolePetInfo.SkinId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, skillConfig.IconID.ToString());
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            rc.Get<GameObject>("Image_ItemIcon").GetComponent<Image>().sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            rc.Get<GameObject>("Image_ItemIcon").GetComponent<Image>().BindSprite(sp);
             rc.Get<GameObject>("TextSkinName").GetComponent<Text>().text = skillConfig.Name;
             rc.Get<GameObject>("JiHuoSet").SetActive(true);
 
@@ -186,9 +186,9 @@ namespace ET.Client
         private static void StartShowImg(this DlgPetChouKaGet self, GameObject startObj)
         {
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Start_2");
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            startObj.GetComponent<Image>().sprite = sp;
+            startObj.GetComponent<Image>().BindSprite(sp);
         }
         public static void OnBianYiDiButton(this DlgPetChouKaGet self)
         {

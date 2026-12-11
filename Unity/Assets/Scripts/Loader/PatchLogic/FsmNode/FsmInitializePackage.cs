@@ -8,6 +8,12 @@ using YooAsset;
 
 internal class FsmInitializePackage : IStateNode
 {
+    /// <summary>
+    /// 资源包引用计数为0时自动卸载（与参考项目ResourceModule.AutoUnloadBundleWhenUnused一致，默认关闭，
+    /// 由ResourcesLoaderComponent在释放资源后统一调用UnloadUnusedAssetsAsync卸载）。
+    /// </summary>
+    public static bool AutoUnloadBundleWhenUnused = false;
+
     private StateMachine _machine;
 
     void IStateNode.OnCreate(StateMachine machine)
@@ -44,6 +50,7 @@ internal class FsmInitializePackage : IStateNode
             var packageRoot = buildResult.PackageRootDirectory;
             var createParameters = new EditorSimulateModeParameters();
             createParameters.EditorFileSystemParameters = FileSystemParameters.CreateDefaultEditorFileSystemParameters(packageRoot);
+            createParameters.AutoUnloadBundleWhenUnused = AutoUnloadBundleWhenUnused;
             initializationOperation = package.InitializeAsync(createParameters);
         }
 
@@ -52,6 +59,7 @@ internal class FsmInitializePackage : IStateNode
         {
             var createParameters = new OfflinePlayModeParameters();
             createParameters.BuildinFileSystemParameters = FileSystemParameters.CreateDefaultBuildinFileSystemParameters();
+            createParameters.AutoUnloadBundleWhenUnused = AutoUnloadBundleWhenUnused;
             initializationOperation = package.InitializeAsync(createParameters);
         }
 
@@ -64,6 +72,7 @@ internal class FsmInitializePackage : IStateNode
             var createParameters = new HostPlayModeParameters();
             createParameters.BuildinFileSystemParameters = FileSystemParameters.CreateDefaultBuildinFileSystemParameters();
             createParameters.CacheFileSystemParameters = FileSystemParameters.CreateDefaultCacheFileSystemParameters(remoteServices);
+            createParameters.AutoUnloadBundleWhenUnused = AutoUnloadBundleWhenUnused;
             initializationOperation = package.InitializeAsync(createParameters);
         }
 
@@ -77,10 +86,12 @@ internal class FsmInitializePackage : IStateNode
             string packageRoot = $"{WeChatWASM.WX.env.USER_DATA_PATH}/__GAME_FILE_CACHE/yoo"; //注意：如果有子目录，请修改此处！
             IRemoteServices remoteServices = new RemoteServices(defaultHostServer, fallbackHostServer);
             createParameters.WebServerFileSystemParameters = WechatFileSystemCreater.CreateFileSystemParameters(packageRoot, remoteServices);
+            createParameters.AutoUnloadBundleWhenUnused = AutoUnloadBundleWhenUnused;
             initializationOperation = package.InitializeAsync(createParameters);
 #else
             var createParameters = new WebPlayModeParameters();
             createParameters.WebServerFileSystemParameters = FileSystemParameters.CreateDefaultWebServerFileSystemParameters();
+            createParameters.AutoUnloadBundleWhenUnused = AutoUnloadBundleWhenUnused;
             initializationOperation = package.InitializeAsync(createParameters);
 #endif
         }

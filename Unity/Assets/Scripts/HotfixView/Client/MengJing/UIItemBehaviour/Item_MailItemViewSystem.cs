@@ -33,7 +33,7 @@ namespace ET.Client
                 self.E_ItemIconImage.gameObject.SetActive(true);
                 ItemInfoProto itemInfoProto = mailInfo.ItemList[0];
                 self.E_ItemIconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                        .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemInfoProto.ItemID.ToString()));
+                        .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemInfoProto.ItemID.ToString()), self);
             }
             else
             {

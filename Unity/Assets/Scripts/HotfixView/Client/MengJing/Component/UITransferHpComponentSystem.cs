@@ -56,7 +56,7 @@ namespace ET.Client
             DungeonTransferConfig monsterConfig = DungeonTransferConfigCategory.Instance.Get(transferId);
             string path = ABPathHelper.GetUGUIPath("Blood/UITransfer");
             GameObject prefab = await ResourcesComponent.Instance.LoadAssetAsync<GameObject>(path);
-            self.HeadBar = UnityEngine.Object.Instantiate(prefab, GlobalComponent.Instance.Unit, true);
+            self.HeadBar = AssetsReference.Instantiate(prefab, GlobalComponent.Instance.Unit, true);
             self.HeadBar.transform.SetParent(GlobalComponent.Instance.BloodMonster.transform);
             self.HeadBar.transform.localScale = Vector3.one;
 

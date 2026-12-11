@@ -86,10 +86,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_ZhanQuLevel.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_zhanqulevel = this.AddChild<ES_ZhanQuLevel, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -106,10 +105,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_ZhanQuCombat.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_zhanqucombat = this.AddChild<ES_ZhanQuCombat, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -126,10 +124,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_FirstWin.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_firstwin = this.AddChild<ES_FirstWin, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -146,10 +143,9 @@ namespace ET.Client
 		        if (es == null)
 		        {
 			        string path = "Assets/Bundles/UI/Common/ES_ActivityLogin.prefab";
-			        GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-			        GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+			        // 实例化并绑定预制体引用，实例销毁后自动释放
+			        GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
 			        go.SetActive(true);
-			        this.AssetList.Add(path);
 			        this.m_es_activitylogin = this.AddChild<ES_ActivityLogin, Transform>(go.transform);
 			        go.SetActive(false);
 		        }
@@ -166,10 +162,9 @@ namespace ET.Client
 		        if (es == null)
 		        {
 			        string path = "Assets/Bundles/UI/Common/ES_LevelPack.prefab";
-			        GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-			        GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+			        // 实例化并绑定预制体引用，实例销毁后自动释放
+			        GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
 			        go.SetActive(true);
-			        this.AssetList.Add(path);
 			        this.m_es_levelpack = this.AddChild<ES_LevelPack, Transform>(go.transform);
 			        go.SetActive(false);
 		        }

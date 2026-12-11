@@ -28,11 +28,6 @@ namespace ET.Client
         [EntitySystem]
         private static void Destroy(this ES_Story self)
         {
-            ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            for (int i = 0; i < self.AssetList.Count; i++)
-            {
-                resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-            }
 
             self.AssetList.Clear();
             self.ShowStoryConfigs.Clear();
@@ -267,7 +262,7 @@ namespace ET.Client
                 {
                     prefab ??= self.LoadItemPrefab(StoryChoiceItemPrefabPath);
                     Scroll_Item_StoryChoiceItem newItem = self.AddChild<Scroll_Item_StoryChoiceItem>();
-                    GameObject itemGameObject = UnityEngine.Object.Instantiate(prefab, content);
+                    GameObject itemGameObject = AssetsReference.Instantiate(prefab, content);
                     newItem.BindTrans(itemGameObject.transform);
                     self.ScrollItemStoryChoiceItems.Add(i, newItem);
                     itemRef = newItem;
@@ -621,7 +616,7 @@ namespace ET.Client
                 self.AssetList.Add(path);
             }
 
-            return self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
+            return self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
         }
 
         private static void ClearStoryDetails(this ES_Story self)

@@ -44,9 +44,9 @@ namespace ET.Client
             self.Index = index;
             self.E_Text_NameText.text = ConfigData.PetShouHuAttri[index].Value;
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, string.Format("ShouHu_{0}", index));
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_ImageIconImage.sprite = sp;
+            self.E_ImageIconImage.BindSprite(sp);
 
             PetComponentC petComponent = self.Root().GetComponent<PetComponentC>();
             if (index >= petComponent.PetShouHuList.Count)

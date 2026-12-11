@@ -18,15 +18,15 @@ namespace ET.Client
 
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             self.View.E_HeadIcomImage1Image.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "1"));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "1"), self);
             self.View.E_HeadIcomImage2Image.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "2"));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "2"), self);
             self.View.E_HeadIcomImage3Image.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "3"));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "3"), self);
 
             GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<GameObject>("Assets/Bundles/UI/Item/Item_PetMatchRankShowItem");
-            GameObject gameObject = UnityEngine.Object.Instantiate(prefab, self.View.EG_MyRankShowRectTransform);
+                    .LoadAssetSync<GameObject>("Assets/Bundles/UI/Item/Item_PetMatchRankShowItem", self);
+            GameObject gameObject = AssetsReference.Instantiate(prefab, self.View.EG_MyRankShowRectTransform);
             self.MyRankShowItem = self.AddChild<Scroll_Item_PetMatchRankShowItem>();
             self.MyRankShowItem.BindTrans(gameObject.transform);
             self.View.EG_MyRankShowRectTransform.gameObject.SetActive(false);

@@ -172,9 +172,9 @@ namespace ET.Client
             CommonViewHelper.DestoryChild(rootTrans.gameObject);
             
             string path = ABPathHelper.GetUnitPath($"Player/{OccupationConfigCategory.Instance.Get(occ).ModelAsset}");
-            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
+            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
             
-            GameObject go = UnityEngine.Object.Instantiate(prefab, rootTrans, true);
+            GameObject go = AssetsReference.Instantiate(prefab, rootTrans, true);
             ChangeEquipHelper changeEquipHelper = self.GetComponent<ChangeEquipHelper>() ?? self.AddComponent<ChangeEquipHelper>();
             changeEquipHelper.WeaponId = self.GetWeaponId(bagInfo, occ);
             changeEquipHelper.EquipIndex = equipIndex;

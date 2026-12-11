@@ -133,7 +133,7 @@ namespace ET.Client
             self.ChapterId = shouJiConfig.Id;
             self.UpdateStarInfo(shouJiConfig);
             var path = ABPathHelper.GetUGUIPath("Item/UIShouJiItem");
-            var bundleGameObject = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
+            var bundleGameObject = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
             int itemNum = 0;
             int itemId = shouJiConfig.ItemListID;
             long instanceId = self.InstanceId;
@@ -163,7 +163,7 @@ namespace ET.Client
                     return;
                 }
 
-                GameObject go = UnityEngine.Object.Instantiate(bundleGameObject);
+                GameObject go = AssetsReference.Instantiate(bundleGameObject);
                 CommonViewHelper.SetParent(go, self.ItemNode);
                 ShouJiItemConfig shouJiItemConfig = ShouJiItemConfigCategory.Instance.Get(itemId);
                 self.AddChild<UIShouJiItemComponent, GameObject>(go).OnUpdateUI(shouJiConfig.Id, shouJiItemConfig);

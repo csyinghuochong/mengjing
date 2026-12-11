@@ -128,9 +128,9 @@ namespace ET.Client
             self.ReSetTexture(renderTextureSize);
 
             string path = ABPathHelper.GetUnitPath(string.Format("Player/{0}", OccupationConfigCategory.Instance.Get(occ).ModelAsset));
-            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
+            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
 
-            GameObject go = UnityEngine.Object.Instantiate(prefab, self.ModelParent, true);
+            GameObject go = AssetsReference.Instantiate(prefab, self.ModelParent, true);
             ChangeEquipHelper changeEquipHelper = self.GetComponent<ChangeEquipHelper>();
             changeEquipHelper.WeaponId = self.GetWeaponId(bagInfo, occ);
             changeEquipHelper.EquipIndex = equipIndex;
@@ -166,8 +166,8 @@ namespace ET.Client
             self.ReSetTexture(renderTextureSize);
 
             var path = ABPathHelper.GetUnitPath(string.Format("Player/{0}", OccupationConfigCategory.Instance.Get(occ).ModelAsset));
-            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-            GameObject go = UnityEngine.Object.Instantiate(prefab, self.ModelParent, true);
+            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
+            GameObject go = AssetsReference.Instantiate(prefab, self.ModelParent, true);
             ChangeEquipHelper changeEquipHelper = self.GetComponent<ChangeEquipHelper>();
             changeEquipHelper.WeaponId = self.GetWeaponId(bagInfo, occ);
             changeEquipHelper.EquipIndex = 0;
@@ -215,13 +215,13 @@ namespace ET.Client
             self.ReSetTexture(renderTextureSize);
 
             string path = ABPathHelper.GetUnitPath(assetPath);
-            GameObject prefab = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(path);
+            GameObject prefab = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(path, self);
             if (prefab == null)
             {
                 Log.Error(string.Format("prefab == null: {0}", path));
             }
 
-            GameObject go = UnityEngine.Object.Instantiate(prefab, self.ModelParent, true);
+            GameObject go = AssetsReference.Instantiate(prefab, self.ModelParent, true);
             LayerHelp.ChangeLayerAll(go.transform, LayerEnum.RenderTexture);
 
             go.transform.localScale = Vector3.one;
@@ -250,13 +250,13 @@ namespace ET.Client
             for (int i = 0; i < assetPath.Count; i++)
             {
                 var path = ABPathHelper.GetUnitPath(initpath + assetPath[i]);
-                GameObject prefab = await resourcesLoaderComponent.LoadAssetAsync<GameObject>(path);
+                GameObject prefab = await resourcesLoaderComponent.LoadAssetAsync<GameObject>(path, self);
                 if (instanceId != self.InstanceId)
                 {
                     return;
                 }
 
-                GameObject go = UnityEngine.Object.Instantiate(prefab, self.ModelParent, true);
+                GameObject go = AssetsReference.Instantiate(prefab, self.ModelParent, true);
                 LayerHelp.ChangeLayerAll(go.transform, LayerEnum.RenderTexture);
                 go.transform.SetParent(self.ModelParent);
                 go.transform.localScale = Vector3.one;

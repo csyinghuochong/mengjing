@@ -149,8 +149,8 @@ namespace ET.Client
             self.E_Text_NameText.text = itemConfig.ItemName;
             
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_PetEggIconImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_PetEggIconImage.BindSprite(sp);
 
             if (rolePetEgg.Value == 0)
             {

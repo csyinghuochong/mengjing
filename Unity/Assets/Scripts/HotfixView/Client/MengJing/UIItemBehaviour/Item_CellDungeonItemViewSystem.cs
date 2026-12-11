@@ -34,8 +34,8 @@ namespace ET.Client
 
             // string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.MonsterIcon, cellGenerateConfig.BossIcon.ToString());
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.MonsterIcon, 70001004.ToString());
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_ImageBossIconImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_ImageBossIconImage.BindSprite(sp);
         }
 
         public static void OnClick(this Scroll_Item_CellDungeonItem self)

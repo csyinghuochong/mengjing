@@ -72,10 +72,10 @@ namespace ET.Client
         public static void OnInitUI(this ES_CellDungeonCellMini self)
         {
             GameObject cellItem = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<GameObject>(ABPathHelper.GetUGUIPath("Item/Item_CellDungeonCellItem"));
+                    .LoadAssetSync<GameObject>(ABPathHelper.GetUGUIPath("Item/Item_CellDungeonCellItem"), self);
             for (int i = 0; i < 9; i++)
             {
-                GameObject cellitem = UnityEngine.Object.Instantiate(cellItem, self.cellContainer.transform, true);
+                GameObject cellitem = AssetsReference.Instantiate(cellItem, self.cellContainer.transform, true);
                 cellitem.SetActive(true);
                 cellitem.transform.localScale = Vector3.one * 0.4f;
                 cellitem.transform.localPosition = Vector3.zero;

@@ -19,9 +19,9 @@ namespace ET.Client
             self.uiTransform = transform;
 
             self.PetList.Add(self.ES_PetEggListItem);
-            self.PetList.Add(self.AddChild<ES_PetEggListItem, Transform>(UnityEngine.Object.Instantiate(self.ES_PetEggListItem.uiTransform.gameObject, self.EG_PetNodeListRectTransform).transform));
-            self.PetList.Add(self.AddChild<ES_PetEggListItem, Transform>(UnityEngine.Object.Instantiate(self.ES_PetEggListItem.uiTransform.gameObject, self.EG_PetNodeListRectTransform).transform));
-            self.PetList.Add(self.AddChild<ES_PetEggListItem, Transform>(UnityEngine.Object.Instantiate(self.ES_PetEggListItem.uiTransform.gameObject, self.EG_PetNodeListRectTransform).transform));
+            self.PetList.Add(self.AddChild<ES_PetEggListItem, Transform>(AssetsReference.Instantiate(self.ES_PetEggListItem.uiTransform.gameObject, self.EG_PetNodeListRectTransform).transform));
+            self.PetList.Add(self.AddChild<ES_PetEggListItem, Transform>(AssetsReference.Instantiate(self.ES_PetEggListItem.uiTransform.gameObject, self.EG_PetNodeListRectTransform).transform));
+            self.PetList.Add(self.AddChild<ES_PetEggListItem, Transform>(AssetsReference.Instantiate(self.ES_PetEggListItem.uiTransform.gameObject, self.EG_PetNodeListRectTransform).transform));
 
             self.E_Btn_ClosePetEggSelectButton.AddListener(() => { self.EG_PetEggSelectRootRectTransform.gameObject.SetActive(false); });
             
@@ -31,11 +31,6 @@ namespace ET.Client
         [EntitySystem]
         private static void Destroy(this ES_PetEggList self)
         {
-            ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            for (int i = 0; i < self.AssetList.Count; i++)
-            {
-                resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-            }
 
             self.AssetList.Clear();
             self.AssetList = null;
@@ -148,8 +143,8 @@ namespace ET.Client
                         self.AssetList.Add(path);
                     }
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.E_PetEggSelectItemsScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.E_PetEggSelectItemsScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(go.transform);
                     self.ScrollItemPetEggSelectItems.Add(i, item);
                 }

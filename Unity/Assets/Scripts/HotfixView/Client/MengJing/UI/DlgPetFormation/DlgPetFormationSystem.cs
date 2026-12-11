@@ -208,10 +208,10 @@ namespace ET.Client
             self.View.E_IconItemDragImage.gameObject.SetActive(true);
             PetConfig petConfig = PetConfigCategory.Instance.Get(binfo.ConfigId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
             GameObject icon = self.View.E_IconItemDragImage.transform.Find("ImageIcon").gameObject;
-            icon.GetComponent<Image>().sprite = sp;
+            icon.GetComponent<Image>().BindSprite(sp);
             CommonViewHelper.SetParent(self.View.E_IconItemDragImage.gameObject, self.View.uiTransform.gameObject);
         }
 

@@ -76,7 +76,7 @@ namespace ET.Client
             self.E_ButtonBuyButton.AddListenerAsync(self.OnButtonBuy);
             self.E_Text_NumberText.gameObject.SetActive(false);
             self.E_Text_TipText.gameObject.SetActive(false);
-            self.ES_CommonItem.E_ItemIconImage.material = null;
+            self.ES_CommonItem.E_ItemIconImage.BindMaterial(null);
 
             MysteryConfig mysteryConfig = MysteryConfigCategory.Instance.Get(mysteryItemInfo.MysteryId);
             self.MysteryItemInfo = mysteryItemInfo;
@@ -88,9 +88,9 @@ namespace ET.Client
             {
                 ItemConfig itemConfig = ItemConfigCategory.Instance.Get(mysteryConfig.SellType);
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                self.E_Image_goldImage.sprite = sp;
+                self.E_Image_goldImage.BindSprite(sp);
                 self.E_Image_goldImage.gameObject.SetActive(true);
                 self.E_Text_valueText.gameObject.SetActive(true);
                 self.E_Text_valueText.text = mysteryConfig.SellValue.ToString();
@@ -100,8 +100,8 @@ namespace ET.Client
                 self.E_Text_TipText.gameObject.SetActive(true);
                 self.E_Text_TipText.text = string.Format("家园{0}级开启", mysteryConfig.JiaYuanLv);
 
-                Material mat = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Material>(ABPathHelper.GetMaterialPath("UI_Hui"));
-                self.ES_CommonItem.E_ItemIconImage.material = mat;
+                Material mat = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Material>(ABPathHelper.GetMaterialPath("UI_Hui"), self);
+                self.ES_CommonItem.E_ItemIconImage.BindMaterial(mat);
                 self.E_Image_goldImage.gameObject.SetActive(false);
                 self.E_Text_valueText.gameObject.SetActive(false);
             }

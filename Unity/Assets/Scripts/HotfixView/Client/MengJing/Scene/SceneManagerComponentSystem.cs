@@ -73,8 +73,8 @@ namespace ET.Client
             
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             
-            // 释放前一个场景的所有资源
-            resourcesLoaderComponent.UnLoadAllAsset();
+            // 回收前一个场景零引用的资源（仍被引用的UI等资源不受影响）
+            resourcesLoaderComponent.UnloadUnusedAssets();
             
             Resources.UnloadUnusedAssets();
             GC.Collect();
@@ -115,8 +115,8 @@ namespace ET.Client
             
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             
-            // 释放前一个场景的所有资源
-            resourcesLoaderComponent.UnLoadAllAsset();
+            // 回收前一个场景零引用的资源（仍被引用的UI等资源不受影响）
+            resourcesLoaderComponent.UnloadUnusedAssets();
             
             await Resources.UnloadUnusedAssets();
             GC.Collect();
@@ -127,8 +127,8 @@ namespace ET.Client
                 
             self.Root().GetComponent<GameObjectLoadComponent>().DisposeAll();
 
-            // 释放前一个场景的所有资源
-            resourcesLoaderComponent.UnLoadAllAsset();
+            // 回收前一个场景零引用的资源（仍被引用的UI等资源不受影响）
+            resourcesLoaderComponent.UnloadUnusedAssets();
 
             await Resources.UnloadUnusedAssets();
             GC.Collect();
@@ -149,7 +149,7 @@ namespace ET.Client
             //动态生成场景
             if (SettingData.UseSceneAOI)
             {
-                TextAsset mapconfig = await resourcesLoaderComponent.LoadAssetAsync<TextAsset>(ABPathHelper.GetMapConfigPath(paramss));
+                TextAsset mapconfig = await resourcesLoaderComponent.LoadAssetAsync<TextAsset>(ABPathHelper.GetMapConfigPath(paramss), self);
                 if (mapconfig!=null && mapconfig.bytes!=null)
                 {
                     Debug.Log("mapconfig!=null" + path);

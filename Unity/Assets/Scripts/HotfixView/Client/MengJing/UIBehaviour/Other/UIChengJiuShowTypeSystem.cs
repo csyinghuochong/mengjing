@@ -72,7 +72,7 @@ namespace ET.Client
                     }
                     else
                     {
-                        GameObject go = UnityEngine.Object.Instantiate(temp, self.UIChengJiuShowChapterItemListNode.transform);
+                        GameObject go = AssetsReference.Instantiate(temp, self.UIChengJiuShowChapterItemListNode.transform);
                         item = self.AddChild<UIChengJiuShowChapterItem, GameObject>(go);
                         item.Init(self.ChengJiuType, showChapter[i], self.OnChapter);
                         self.UIChengJiuShowChapterItems.Add(item);

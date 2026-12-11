@@ -61,9 +61,9 @@ namespace ET.Client
 
             //显示图标
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PropertyIcon, self.jiayuanDaShi[int.Parse(proinfo[0])]);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_ImageProIconImage.sprite = sp;
+            self.E_ImageProIconImage.BindSprite(sp);
         }
     }
 }

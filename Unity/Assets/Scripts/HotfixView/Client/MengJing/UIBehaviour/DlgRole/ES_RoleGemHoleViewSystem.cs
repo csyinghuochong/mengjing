@@ -69,8 +69,8 @@ namespace ET.Client
             self.uiTransform.gameObject.SetActive(true);
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, ItemViewData.GemHoleBack[holeId]);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_HoleBackImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_HoleBackImage.BindSprite(sp);
             self.E_HoleNameText.text = ItemViewData.GemHoleName[holeId];
 
             if (gemId == 0)
@@ -84,8 +84,8 @@ namespace ET.Client
             bagInfo.ItemID = gemId;
             self.Baginfo = bagInfo;
             ItemConfig itemConfig = ItemConfigCategory.Instance.Get(bagInfo.ItemID);
-            self.E_ItemIconImage.overrideSprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon));
+            self.E_ItemIconImage.BindOverrideSprite(self.Root().GetComponent<ResourcesLoaderComponent>()
+                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon), self));
         }
     }
 }

@@ -47,8 +47,8 @@ namespace ET.Client
 
             self.E_NameText.text =  nowUnionKeJiConfig.EquipSpaceName.Substring(0, Regex.Match(nowUnionKeJiConfig.EquipSpaceName, @"\d").Index);            
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, nowUnionKeJiConfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_ImageIconImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_ImageIconImage.BindSprite(sp);
             CommonViewHelper.SetImageGray(self.Root(), self.E_ImageIconImage.gameObject, curlv == 0);
         }
 

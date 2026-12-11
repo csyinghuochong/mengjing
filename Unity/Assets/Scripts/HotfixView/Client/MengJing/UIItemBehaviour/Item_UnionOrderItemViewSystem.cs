@@ -39,8 +39,8 @@ namespace ET.Client
 			
 			TaskConfig taskConfig = TaskConfigCategory.Instance.Get(taskPro.taskID);
 			string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.TaskIcon, taskConfig.TaskIcon);
-			Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-			self.E_TaskIconImage.sprite = sp;
+			Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+			self.E_TaskIconImage.BindSprite(sp);
 
 			if (taskConfig.TargetType == TaskTargetType.ItemID_Number_2)
 			{

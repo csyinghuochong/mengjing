@@ -125,9 +125,9 @@ namespace ET.Client
             // 宠物A
             PetSkinConfig petSkinConfig = PetSkinConfigCategory.Instance.Get(rolePetA.SkinId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petSkinConfig.IconID.ToString());
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
             ReferenceCollector rc = self.View.EG_PetItemARectTransform.transform.GetComponent<ReferenceCollector>();
-            rc.Get<GameObject>("Image_ItemIcon").GetComponent<Image>().sprite = sp;
+            rc.Get<GameObject>("Image_ItemIcon").GetComponent<Image>().BindSprite(sp);
             rc.Get<GameObject>("Label_ItemName").GetComponent<Text>().text = rolePetA.PetName;
             self.PetAbaseSkillId.Clear();
             PetConfig petConfig = PetConfigCategory.Instance.Get(rolePetA.ConfigId);
@@ -143,9 +143,9 @@ namespace ET.Client
             // 宠物B
             petSkinConfig = PetSkinConfigCategory.Instance.Get(rolePetB.SkinId);
             path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petSkinConfig.IconID.ToString());
-            sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
             rc = self.View.EG_PetItemBRectTransform.transform.GetComponent<ReferenceCollector>();
-            rc.Get<GameObject>("Image_ItemIcon").GetComponent<Image>().sprite = sp;
+            rc.Get<GameObject>("Image_ItemIcon").GetComponent<Image>().BindSprite(sp);
             rc.Get<GameObject>("Label_ItemName").GetComponent<Text>().text = rolePetB.PetName;
             self.PetBbaseSkillId.Clear();
             petConfig = PetConfigCategory.Instance.Get(rolePetB.ConfigId);

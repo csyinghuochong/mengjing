@@ -39,9 +39,9 @@ namespace ET.Client
             self.E_ImHeXinShow.gameObject.SetActive(hexin);
             MineBattleConfig mineBattleConfig = MineBattleConfigCategory.Instance.Get(mingType);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, mineBattleConfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_ImageIcon.sprite = sp;
+            self.E_ImageIcon.BindSprite(sp);
 
             self.E_TextMine.text = string.Format("{0}{1}", mineBattleConfig.Name, (hexin ? "(核心矿)" : string.Empty));
 
@@ -82,9 +82,9 @@ namespace ET.Client
                         self.E_PetIconList[i].gameObject.SetActive(true);
                         PetConfig petConfig = PetConfigCategory.Instance.Get(confids[i]);
                         string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-                        Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                        Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                        self.E_PetIconList[i].sprite = sp;
+                        self.E_PetIconList[i].BindSprite(sp);
                     }
                 }
             }

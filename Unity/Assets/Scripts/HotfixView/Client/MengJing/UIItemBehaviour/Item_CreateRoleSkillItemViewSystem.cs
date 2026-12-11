@@ -35,9 +35,9 @@ namespace ET.Client
             }
 
             string path = ABPathHelper.GetAtlasPath_2(SkillAtlas, skillConfig.SkillIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_ImageIconImage.sprite = sp;
+            self.E_ImageIconImage.BindSprite(sp);
             self.SkillAtlas = SkillAtlas;
             self.addTip = addtip;
 

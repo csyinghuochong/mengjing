@@ -52,10 +52,9 @@ namespace ET.Client
 				if (es == null)
 				{
 					string path = "Assets/Bundles/UI/Common/ES_UnionMystery_A.prefab";
-					GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-					GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewNodeRectTransform);
+					// 实例化并绑定预制体引用，实例销毁后自动释放
+					GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewNodeRectTransform);
 					go.SetActive(true);
-					this.AssetList.Add(path);
 					this.m_es_unionmystery_a = this.AddChild<ES_UnionMystery_A, Transform>(go.transform);
 					go.SetActive(false);
 				}
@@ -72,10 +71,9 @@ namespace ET.Client
 				if (es == null)
 				{
 					string path = "Assets/Bundles/UI/Common/ES_UnionMystery_B.prefab";
-					GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-					GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewNodeRectTransform);
+					// 实例化并绑定预制体引用，实例销毁后自动释放
+					GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewNodeRectTransform);
 					go.SetActive(true);
-					this.AssetList.Add(path);
 					this.m_es_unionmystery_b = this.AddChild<ES_UnionMystery_B, Transform>(go.transform);
 					go.SetActive(false);
 				}
@@ -104,11 +102,6 @@ namespace ET.Client
 			this.m_es_unionmystery_b = null;
 			this.uiTransform = null;
 			
-			ResourcesLoaderComponent resourcesLoaderComponent = this.Root().GetComponent<ResourcesLoaderComponent>();
-			for (int i = 0; i < this.AssetList.Count; i++)
-			{
-				resourcesLoaderComponent.UnLoadAsset(this.AssetList[i]);
-			}
 			this.AssetList.Clear();
 			this.AssetList = null;
 		}

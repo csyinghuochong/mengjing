@@ -45,9 +45,9 @@ namespace ET.Client
                     self.BagInfo = equiplist[i];
                     self.E_IconImgImage.gameObject.SetActive(true);
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                    self.E_IconImgImage.sprite = sp;
+                    self.E_IconImgImage.BindSprite(sp);
                     self.E_NameTextText.text = itemConfig.ItemName;
                     break;
                 }

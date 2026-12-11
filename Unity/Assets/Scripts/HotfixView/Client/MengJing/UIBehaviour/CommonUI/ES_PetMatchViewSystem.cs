@@ -56,7 +56,7 @@ namespace ET.Client
 			self.MainPetItemList.Add(self.MainPetItem);
 			for (int i = 1; i < 6; i++)
 			{
-				GameObject go = UnityEngine.Object.Instantiate(self.MainPetItem, self.MainPetItem.transform.parent);
+				GameObject go = AssetsReference.Instantiate(self.MainPetItem, self.MainPetItem.transform.parent);
 				self.MainPetItemList.Add(go);
 			}
 		}
@@ -73,14 +73,14 @@ namespace ET.Client
 					RolePetInfo rolePetInfo = petComponent.GetPetInfoByID(petId);
 					PetSkinConfig petSkinConfig = PetSkinConfigCategory.Instance.Get(rolePetInfo.SkinId);
 					string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petSkinConfig.IconID.ToString());
-					sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+					sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 				}
 
 				GameObject go = self.MainPetItemList[i];
 				if (sprite != null)
 				{
 					go.transform.Find("Mask/Icon").gameObject.SetActive(true);
-					go.transform.Find("Mask/Icon").GetComponent<Image>().sprite = sprite;
+					go.transform.Find("Mask/Icon").GetComponent<Image>().BindSprite(sprite);
 				}
 				else
 				{

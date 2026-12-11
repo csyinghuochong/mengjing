@@ -39,11 +39,6 @@ namespace ET.Client
         [EntitySystem]
         private static void Destroy(this ES_RoleXiLianShow self)
         {
-            ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            for (int i = 0; i < self.AssetList.Count; i++)
-            {
-                resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-            }
 
             self.AssetList.Clear();
             self.AssetList = null;
@@ -82,8 +77,8 @@ namespace ET.Client
                                 self.AssetList.Add(path);
                             }
 
-                            GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                            GameObject go = UnityEngine.Object.Instantiate(prefab,
+                            GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                            GameObject go = AssetsReference.Instantiate(prefab,
                                 self.E_XiLianShowEquipItemsScrollRect.transform.Find("Content").gameObject.transform);
                             item.BindTrans(go.transform);
                             self.ScrollItemXiLianShowEquipItems.Add(i, item);
@@ -243,7 +238,7 @@ namespace ET.Client
                 self.AssetList.Add(path);
             }
 
-            GameObject prefab = resourcesLoader.LoadAssetSync<GameObject>(path);
+            GameObject prefab = resourcesLoader.LoadAssetSync<GameObject>(path, self);
             self.ShowXiLianAttribute(bagComponent.GetEquipList(), bagInfo, prefab, self.E_XiLianShowEquipPropertyItemsScrollRect.transform.Find("Content").gameObject);
         }
 
@@ -859,7 +854,7 @@ namespace ET.Client
 
         public static GameObject ShowPropertyText_2(this ES_RoleXiLianShow self, int showIcon, string showText, string showType, GameObject proItem, GameObject parObj, int change = 0)
         {
-            GameObject go = UnityEngine.Object.Instantiate(proItem, parObj.transform, true);
+            GameObject go = AssetsReference.Instantiate(proItem, parObj.transform, true);
             go.transform.localScale = new Vector3(1, 1, 1);
 
             go.transform.Find("Image_BasePro").gameObject.SetActive(showIcon == 0);
@@ -942,10 +937,10 @@ namespace ET.Client
             ItemConfig itemConfig = ItemConfigCategory.Instance.Get(bagInfo.ItemID);
 
             self.E_XuanZhonItemItemIconImage.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon), self);
 
             self.E_XuanZhonItemItemQualityImage.sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(
-                ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, FunctionUI.ItemQualiytoPath(itemConfig.ItemQuality)));
+                ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, FunctionUI.ItemQualiytoPath(itemConfig.ItemQuality)), self);
 
             self.E_XuanZhonItemNameText.text = itemConfig.ItemName;
             self.E_XuanZhonItemNameText.color = FunctionUI.QualityReturnColorDi(itemConfig.ItemQuality);
@@ -960,7 +955,7 @@ namespace ET.Client
             }
 
             self.E_CostItemIconImage.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemCost[0].ToString()));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemCost[0].ToString()), self);
 
             self.E_Text_CostValueText.text = string.Format("x {0}", itemCost[1]);
         }

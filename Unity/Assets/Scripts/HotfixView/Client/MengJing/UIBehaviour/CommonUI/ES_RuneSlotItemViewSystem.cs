@@ -66,7 +66,7 @@ namespace ET.Client
             Sprite iconSprite = self.GetParent<ES_Rune>().LoadRuneIcon(runeIconName);
             if (iconSprite != null)
             {
-                self.E_ImageIconImage.sprite = iconSprite;
+                self.E_ImageIconImage.BindSprite(iconSprite);
             }
         }
 

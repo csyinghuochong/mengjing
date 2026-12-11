@@ -69,10 +69,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_ActivityYueKa.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_activityyueka = this.AddChild<ES_ActivityYueKa, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -89,10 +88,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_ActivityMaoXian.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_activitymaoxian = this.AddChild<ES_ActivityMaoXian, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -109,10 +107,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_ActivityToken.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_activitytoken = this.AddChild<ES_ActivityToken, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -129,10 +126,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_ActivityTeHui.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_activitytehui = this.AddChild<ES_ActivityTeHui, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -149,10 +145,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_ActivitySingleRecharge.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_activitysinglerecharge = this.AddChild<ES_ActivitySingleRecharge, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -173,11 +168,6 @@ namespace ET.Client
 			this.m_es_activitysinglerecharge = null;
 			this.uiTransform = null;
 			
-			ResourcesLoaderComponent resourcesLoaderComponent = this.Root().GetComponent<ResourcesLoaderComponent>();
-			for (int i = 0; i < this.AssetList.Count; i++)
-			{
-				resourcesLoaderComponent.UnLoadAsset(this.AssetList[i]);
-			}
 			this.AssetList.Clear();
 			this.AssetList = null;
 		}

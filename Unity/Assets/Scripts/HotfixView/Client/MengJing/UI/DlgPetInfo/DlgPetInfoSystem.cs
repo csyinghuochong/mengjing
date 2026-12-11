@@ -195,9 +195,9 @@ namespace ET.Client
 
                 Image ImageIcon = itemTransform.Find("Node_2/ImageIcon").gameObject.GetComponent<Image>();
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                ImageIcon.sprite = sp;
+                ImageIcon.BindSprite(sp);
 
                 petheXinLv.Add(itemConfig.UseLv);
             }
@@ -206,7 +206,7 @@ namespace ET.Client
             int lv5number = 0;
             int lv8number = 0;
             int lv10number = 0;
-            Material mat = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Material>(ABPathHelper.GetMaterialPath("UI_Hui"));
+            Material mat = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Material>(ABPathHelper.GetMaterialPath("UI_Hui"), self);
             for (int i = 0; i < petheXinLv.Count; i++)
             {
                 if (petheXinLv[i] >= 5)
@@ -229,36 +229,36 @@ namespace ET.Client
             if (lv10number >= 3)
             {
                 self.View.E_PetHeXinSuitButton.GetComponentInChildren<Text>().text = "高级核心";
-                self.View.E_PetHeXinSuitButton.GetComponent<Image>().material = null;
+                self.View.E_PetHeXinSuitButton.GetComponent<Image>().BindMaterial(null);
                 index = 3;
                 self.PetHeXinSuit = 10;
             }
             else if (lv8number >= 3)
             {
                 self.View.E_PetHeXinSuitButton.GetComponentInChildren<Text>().text = "中级核心";
-                self.View.E_PetHeXinSuitButton.GetComponent<Image>().material = null;
+                self.View.E_PetHeXinSuitButton.GetComponent<Image>().BindMaterial(null);
                 index = 2;
                 self.PetHeXinSuit = 8;
             }
             else if (lv5number >= 3)
             {
                 self.View.E_PetHeXinSuitButton.GetComponentInChildren<Text>().text = "初级核心";
-                self.View.E_PetHeXinSuitButton.GetComponent<Image>().material = null;
+                self.View.E_PetHeXinSuitButton.GetComponent<Image>().BindMaterial(null);
                 index = 1;
                 self.PetHeXinSuit = 5;
             }
             else
             {
                 self.View.E_PetHeXinSuitButton.GetComponentInChildren<Text>().text = "初级核心";
-                self.View.E_PetHeXinSuitButton.GetComponent<Image>().material = mat;
+                self.View.E_PetHeXinSuitButton.GetComponent<Image>().BindMaterial(mat);
                 index = 1;
                 self.PetHeXinSuit = 0;
             }
 
             // 更换图标
             string path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "hexin" + index);
-            Sprite sp1 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1);
-            self.View.E_PetHeXinSuitButton.GetComponent<Image>().sprite = sp1;
+            Sprite sp1 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1, self);
+            self.View.E_PetHeXinSuitButton.GetComponent<Image>().BindSprite(sp1);
         }
 
         /// <summary>
@@ -317,9 +317,9 @@ namespace ET.Client
             self.View.E_TextLevelText.text = string.Format("等级: {0}", itemConfig.UseLv);
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.View.E_ImageIconImage.sprite = sp;
+            self.View.E_ImageIconImage.BindSprite(sp);
 
             self.ShowAttributeItemList(itemConfig.ItemUsePar, self.View.EG_AttributeListNodeRectTransform.gameObject,
                 self.View.EG_TextAttributeItemRectTransform.gameObject);
@@ -338,7 +338,7 @@ namespace ET.Client
                 string[] attributeInfo = attributeinfos[i].Split(';');
                 int numberType = int.Parse(attributeInfo[0]);
                 float numberValue = float.Parse(attributeInfo[1]);
-                GameObject gameObject = GameObject.Instantiate(attributeItem);
+                GameObject gameObject = AssetsReference.Instantiate(attributeItem);
                 gameObject.SetActive(true);
                 CommonViewHelper.SetParent(gameObject, itemNodeList);
                 string icon = ItemViewHelp.GetAttributeIcon(numberType);
@@ -348,9 +348,9 @@ namespace ET.Client
                 if (!string.IsNullOrEmpty(icon))
                 {
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PropertyIcon, icon);
-                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                    gameObject.transform.Find("Img_Icon").GetComponent<Image>().sprite = sp;
+                    gameObject.transform.Find("Img_Icon").GetComponent<Image>().BindSprite(sp);
                 }
 
                 int showType = NumericHelp.GetNumericValueType(numberType);
@@ -384,8 +384,8 @@ namespace ET.Client
 
             self.View.E_Text_ShouHuText.text = ConfigData.PetShouHuAttri[rolePetInfo.ShouHuPos - 1].Value;
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, string.Format("ShouHu_{0}", rolePetInfo.ShouHuPos - 1));
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.View.E_ImageShouHuImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.View.E_ImageShouHuImage.BindSprite(sp);
 
             //更新宠物是否进化
             if (rolePetInfo.UpStageStatus == 0 || rolePetInfo.UpStageStatus == 1)
@@ -617,7 +617,7 @@ namespace ET.Client
             }
             else
             {
-                gameObject = UnityEngine.Object.Instantiate(itemObj);
+                gameObject = AssetsReference.Instantiate(itemObj);
                 CommonViewHelper.SetParent(gameObject, parentObj);
                 gameObject.SetActive(true);
             }
@@ -626,9 +626,9 @@ namespace ET.Client
             if (iconid.Length > 0)
             {
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PropertyIcon, iconid);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                gameObject.transform.Find("ImageIcon").GetComponent<Image>().sprite = sp;
+                gameObject.transform.Find("ImageIcon").GetComponent<Image>().BindSprite(sp);
             }
         }
 

@@ -53,7 +53,7 @@ namespace ET.Client
                 string[] items = activityConfig.Par_3.Split('@');
                 string[] item = items[0].Split(';');
                 ItemConfig itemConfig = ItemConfigCategory.Instance.Get(int.Parse(item[0]));
-                itemTransform.Find("Img_ItemIcon").GetComponent<Image>().sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon));
+                itemTransform.Find("Img_ItemIcon").GetComponent<Image>().BindSprite(resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon), self));
                 itemTransform.Find("Text_ItemName").GetComponent<Text>().text = $"{itemConfig.ItemName} x {item[1]}";
                 itemTransform.Find("Text_ItemName").GetComponent<Text>().color = FunctionUI.QualityReturnColorDi(itemConfig.ItemQuality);
 

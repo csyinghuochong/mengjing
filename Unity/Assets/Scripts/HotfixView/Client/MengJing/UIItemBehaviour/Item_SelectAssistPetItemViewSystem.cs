@@ -26,8 +26,8 @@ namespace ET.Client
             self.PetTuJianConfigId = petTuJianConfigId;
             PetConfig petTuJianConfig = PetConfigCategory.Instance.Get(petTuJianConfigId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petTuJianConfig.HeadIcon.ToString());
-            Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_IconImage.sprite = sprite;
+            Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_IconImage.BindSprite(sprite);
             self.E_NameText.text = petTuJianConfig.PetName;
         }
 

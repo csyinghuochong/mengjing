@@ -125,14 +125,14 @@ namespace ET.Client
             self.IsHoldDown = false;
             self.BagInfo = null;
             self.Root().GetComponent<UIComponent>().CloseWindow(WindowID.WindowID_ItemTips);
-            self.BagItemCopy = UnityEngine.Object.Instantiate(self.View.E_ImagePetHexinItemIconImage.gameObject, self.View.uiTransform);
+            self.BagItemCopy = AssetsReference.Instantiate(self.View.E_ImagePetHexinItemIconImage.gameObject, self.View.uiTransform);
             self.BagItemCopy.SetActive(true);
 
             ItemConfig itemconfig = ItemConfigCategory.Instance.Get(binfo.ItemID);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemconfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.BagItemCopy.GetComponent<Image>().sprite = sp;
+            self.BagItemCopy.GetComponent<Image>().BindSprite(sp);
         }
 
         private static void Draging(this DlgPetHeXinHeCheng self, ItemInfo binfo, PointerEventData pdata)

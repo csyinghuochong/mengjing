@@ -40,8 +40,8 @@ namespace ET.Client
                     Scroll_Item_FriendListItem item = self.AddChild<Scroll_Item_FriendListItem>();
                     string path = "Assets/Bundles/UI/Item/Item_FriendListItem.prefab";
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.E_FriendListItemsLoopVerticalScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.E_FriendListItemsLoopVerticalScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(go.transform);
                     self.ScrollItemFriendListItems.Add(i, item);
                 }

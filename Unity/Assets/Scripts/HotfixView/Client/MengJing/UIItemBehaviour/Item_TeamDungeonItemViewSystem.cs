@@ -55,7 +55,7 @@ namespace ET.Client
 
                 self.ImagePlayerList[i].transform.Find("ImageMask/ImageHead").GetComponent<Image>().sprite = self.Root()
                         .GetComponent<ResourcesLoaderComponent>()
-                        .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, teamPlayerInfo.Occ.ToString()));
+                        .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, teamPlayerInfo.Occ.ToString()), self);
             }
 
             switch (sceneType)
@@ -104,8 +104,8 @@ namespace ET.Client
                     }
 
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.TiTleIcon, cellGenerateConfig.Icon);
-                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-                    self.E_ImageIcon.sprite = sp;
+                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+                    self.E_ImageIcon.BindSprite(sp);
                     
                     self.E_Text_NameText.text = string.Format("{0}{1}", cellGenerateConfig.ChapterName, addStr);
                     self.E_Text_TuijianText.text = string.Format("推荐等级： {0}-{1}级", cellGenerateConfig.EnterLv, cellGenerateConfig.EnterLv);

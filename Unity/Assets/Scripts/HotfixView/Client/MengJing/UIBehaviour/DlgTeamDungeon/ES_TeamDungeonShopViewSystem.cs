@@ -87,9 +87,9 @@ namespace ET.Client
             //更新自身拥有的货币显示
             int itemShowID = 10000149;
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemShowID.ToString());
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_ItemIconShowImage.sprite = sp;
+            self.E_ItemIconShowImage.BindSprite(sp);
             self.E_ItemNumText.text = self.Root().GetComponent<BagComponentC>().GetItemNumber(itemShowID).ToString();
 
             if (self.ScrollItemBattleShopItems != null && self.ScrollItemBattleShopItems.Count > 0)

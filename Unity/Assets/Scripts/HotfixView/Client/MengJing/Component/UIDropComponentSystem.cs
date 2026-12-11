@@ -41,13 +41,6 @@ namespace ET.Client
             self.OnDestroy();
 
             self.Root().GetComponent<TimerComponent>().Remove(ref self.Timer);
-            for (int i = 0; i < self.AssetPath.Count; i++)
-            {
-                if (!string.IsNullOrEmpty(self.AssetPath[i]))
-                {
-                    self.Root().GetComponent<ResourcesLoaderComponent>().UnLoadAsset(self.AssetPath[i]);
-                }
-            }
 
             self.AssetPath = null;
         }
@@ -134,7 +127,7 @@ namespace ET.Client
             if (self.MyUnit.GetComponent<NumericComponentC>().GetAsInt(NumericType.DropItemId) != 1)
             {
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemconfig.Icon);
-                sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
                 if (!self.AssetPath.Contains(path))
                 {
                     self.AssetPath.Add(path);

@@ -110,8 +110,8 @@ namespace ET.Client
                     self.TeamIconList[i].gameObject.SetActive(true);
                     PetConfig petConfig = PetConfigCategory.Instance.Get(rolePetInfo.ConfigId);
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-                    self.TeamIconList[i].sprite = sp;
+                    Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+                    self.TeamIconList[i].BindSprite(sp);
                 }
                 else
                 {
@@ -195,7 +195,7 @@ namespace ET.Client
                 }
                 else
                 {
-                    gameObject = GameObject.Instantiate(self.E_UIPetOccupyItem.gameObject);
+                    gameObject = AssetsReference.Instantiate(self.E_UIPetOccupyItem.gameObject);
                     gameObject.SetActive(true);
                     self.PetOccupyItemList.Add(gameObject);
                 }
@@ -205,9 +205,9 @@ namespace ET.Client
 
                 MineBattleConfig mineBattleConfig = MineBattleConfigCategory.Instance.Get(petMingPlayers[i].MineType);
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, mineBattleConfig.Icon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                Image_ItemIcon.sprite = sp;
+                Image_ItemIcon.BindSprite(sp);
 
                 float coffi = CommonHelp.GetMineCoefficient(openDay, petMingPlayers[i].MineType, petMingPlayers[i].Postion, self.PetMineExtend);
 
@@ -268,7 +268,7 @@ namespace ET.Client
                 }
                 else
                 {
-                    GameObject gameObject = GameObject.Instantiate(self.E_PetMiningItem.gameObject);
+                    GameObject gameObject = AssetsReference.Instantiate(self.E_PetMiningItem.gameObject);
                     gameObject.SetActive(true);
                     uIPetMiningItem = self.AddChild<ES_PetMiningItem, Transform>(gameObject.transform);
                     CommonViewHelper.SetParent(gameObject, self.E_PetMiningNode.gameObject);
@@ -294,8 +294,8 @@ namespace ET.Client
 
             List<string> baginfs = new List<string>() { "Back_22", "Back_22", "Back_22" };
             var path = ABPathHelper.GetJpgPath(baginfs[page]);
-            Sprite atlas = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_ImageMineDi.sprite = atlas;
+            Sprite atlas = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_ImageMineDi.BindSprite(atlas);
             self.E_Text_OccNumber.text = string.Format("当前占领{0}/{1}", occNumber, ConfigData.PetMiningList[mineType].Count);
 
             //self.PetMiningNode.GetComponent<RectTransform>().sizeDelta = new Vector2(maxWidth, self.PetMiningNode.GetComponent<RectTransform>().sizeDelta.y);

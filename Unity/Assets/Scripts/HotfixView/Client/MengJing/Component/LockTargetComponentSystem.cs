@@ -143,8 +143,8 @@ namespace ET.Client
                     path = ABPathHelper.GetEffetPath("ScenceEffect/SceneEffect_Npc_Select");
                 }
 
-                GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                self.EffectMap.Add(type, UnityEngine.Object.Instantiate(prefab));
+                GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                self.EffectMap.Add(type, AssetsReference.Instantiate(prefab));
             }
 
             self.LockUnitEffect = self.EffectMap[type];

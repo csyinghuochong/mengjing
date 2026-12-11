@@ -61,7 +61,7 @@ namespace ET.Client
 
             for (int i = 0; i < response.SoloPlayerResultInfoList.Count; i++)
             {
-                GameObject gameObject = UnityEngine.Object.Instantiate(self.View.EG_UISoloResultShowRectTransform.gameObject);
+                GameObject gameObject = AssetsReference.Instantiate(self.View.EG_UISoloResultShowRectTransform.gameObject);
                 CommonViewHelper.SetParent(gameObject, self.View.EG_SoloResultListNodeRectTransform.gameObject);
                 gameObject.SetActive(true);
                 ReferenceCollector rc = gameObject.GetComponent<ReferenceCollector>();
@@ -73,7 +73,7 @@ namespace ET.Client
                 rc.Get<GameObject>("Text_JiFen").GetComponent<Text>().text = response.SoloPlayerResultInfoList[i].Combat.ToString();
                 rc.Get<GameObject>("ImageHeadIcon").GetComponent<Image>().sprite =
                         self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(
-                            ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, response.SoloPlayerResultInfoList[i].Occ.ToString()));
+                            ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, response.SoloPlayerResultInfoList[i].Occ.ToString()), self);
             }
         }
 

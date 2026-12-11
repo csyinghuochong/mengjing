@@ -447,13 +447,13 @@ namespace ET.Client
 
                 SkillConfig skillConfig = SkillConfigCategory.Instance.Get(skillid);
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.SkillIcon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
                 if (!self.AssetPath.Contains(path))
                 {
                     self.AssetPath.Add(path);
                 }
 
-                self.E_Img_SkillIcon.gameObject.GetComponent<Image>().sprite = sp;
+                self.E_Img_SkillIcon.gameObject.GetComponent<Image>().BindSprite(sp);
 
                 self.SkillWuqiConfig = skillConfig;
                 self.SkillBaseConfig = SkillConfigCategory.Instance.Get(skillpro.SkillID);
@@ -482,13 +482,13 @@ namespace ET.Client
                 }
 
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
                 if (!self.AssetPath.Contains(path))
                 {
                     self.AssetPath.Add(path);
                 }
 
-                self.E_Img_SkillIcon.GetComponent<Image>().sprite = sp;
+                self.E_Img_SkillIcon.GetComponent<Image>().BindSprite(sp);
             }
 
             self.E_Button_Cancle.gameObject.SetActive(false);

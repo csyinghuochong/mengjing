@@ -25,7 +25,7 @@ namespace ET.Client
             self.EquipXiLianConfig = equipXiLianConfig;
 
             var bundleGameObject = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<GameObject>("Assets/Bundles/UI/Item/Item_CommonSkillItem.prefab");
+                    .LoadAssetSync<GameObject>("Assets/Bundles/UI/Item/Item_CommonSkillItem.prefab", self);
             self.E_Text_XiLianNameText.text = string.Format("{0}{1}", equipXiLianConfig.Title,
                 LanguageComponent.Instance.LoadLocalization("额外增加概率出现的特殊属性"));
 
@@ -37,7 +37,7 @@ namespace ET.Client
 
             for (int i = 0; i < xilianSkill.Count; i++)
             {
-                GameObject bagSpace = UnityEngine.Object.Instantiate(bundleGameObject);
+                GameObject bagSpace = AssetsReference.Instantiate(bundleGameObject);
                 CommonViewHelper.SetParent(bagSpace, self.EG_ItemNodeRectTransform.gameObject);
                 Scroll_Item_CommonSkillItem ui_item = self.AddChild<Scroll_Item_CommonSkillItem>();
                 ui_item.uiTransform = bagSpace.transform;

@@ -57,7 +57,7 @@ namespace ET.Client
             Unit myUnit = self.MyUnit;
             self.UIPosition = myUnit.GetComponent<GameObjectComponent>().GameObject.transform.Find("NamePosi");
             GameObject prefab = await ResourcesComponent.Instance.LoadAssetAsync<GameObject>(path);
-            self.GameObject = UnityEngine.Object.Instantiate(prefab, GlobalComponent.Instance.Unit, true);
+            self.GameObject = AssetsReference.Instantiate(prefab, GlobalComponent.Instance.Unit, true);
             self.GameObject.transform.SetParent(GlobalComponent.Instance.BloodMonster.transform);
             self.GameObject.transform.localScale = Vector3.one;
 

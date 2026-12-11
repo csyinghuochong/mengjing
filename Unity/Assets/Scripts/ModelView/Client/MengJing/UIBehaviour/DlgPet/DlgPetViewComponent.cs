@@ -52,10 +52,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_PetList.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_petlist = this.AddChild<ES_PetList, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -72,10 +71,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_PetHeCheng.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_pethecheng = this.AddChild<ES_PetHeCheng, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -92,10 +90,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_PetXiLian.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_petxilian = this.AddChild<ES_PetXiLian, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -112,10 +109,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_PetEcho.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_petecho = this.AddChild<ES_PetEcho, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -132,10 +128,9 @@ namespace ET.Client
 		        if (es == null)
 		        {
 			        string path = "Assets/Bundles/UI/Common/ES_PetZhuangJia.prefab";
-			        GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-			        GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+			        // 实例化并绑定预制体引用，实例销毁后自动释放
+			        GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
 			        go.SetActive(true);
-			        this.AssetList.Add(path);
 			        this.m_es_petezhuangjia = this.AddChild<ES_PetZhuangJia, Transform>(go.transform);
 			        go.SetActive(false);
 		        }
@@ -156,11 +151,6 @@ namespace ET.Client
 			this.m_es_petezhuangjia = null;
 			this.uiTransform = null;
 			
-			ResourcesLoaderComponent resourcesLoaderComponent = this.Root().GetComponent<ResourcesLoaderComponent>();
-			for (int i = 0; i < this.AssetList.Count; i++)
-			{
-				resourcesLoaderComponent.UnLoadAsset(this.AssetList[i]);
-			}
 			this.AssetList.Clear();
 			this.AssetList = null;
 		}

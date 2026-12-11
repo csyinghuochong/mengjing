@@ -27,16 +27,16 @@ namespace ET.Client
 
             foreach (ItemConfig itemConfig in ItemConfigCategory.Instance.GetAll().Values)
             {
-                GameObject newItem = UnityEngine.Object.Instantiate(gameObject, self.View.EG_ContentRectTransform);
+                GameObject newItem = AssetsReference.Instantiate(gameObject, self.View.EG_ContentRectTransform);
                 newItem.SetActive(true);
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-                newItem.transform.Find("Image_Icon").GetComponent<Image>().sprite = sp;
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+                newItem.transform.Find("Image_Icon").GetComponent<Image>().BindSprite(sp);
 
                 string qualityiconStr = FunctionUI.ItemQualiytoPath(itemConfig.ItemQuality);
                 string path2 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconStr);
-                Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2);
-                newItem.transform.Find("Image_Quality").GetComponent<Image>().sprite = sp2;
+                Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2, self);
+                newItem.transform.Find("Image_Quality").GetComponent<Image>().BindSprite(sp2);
 
                 newItem.transform.Find("Text_Name").GetComponent<Text>().text = itemConfig.ItemName;
                 newItem.transform.Find("Text_Name").GetComponent<Text>().color = FunctionUI.QualityReturnColorDi(itemConfig.ItemQuality);

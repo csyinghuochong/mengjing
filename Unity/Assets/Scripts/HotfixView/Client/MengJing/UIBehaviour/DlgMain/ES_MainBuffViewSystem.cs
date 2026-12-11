@@ -124,7 +124,7 @@ namespace ET.Client
                 UIMainBuffItemComponent ui_buff = self.CacheUIList.Count > 0 ? self.CacheUIList[0] : null;
                 if (ui_buff == null)
                 {
-                    ui_buff = self.AddChild<UIMainBuffItemComponent, GameObject>(GameObject.Instantiate(self.UIMainBuffItem));
+                    ui_buff = self.AddChild<UIMainBuffItemComponent, GameObject>(AssetsReference.Instantiate(self.UIMainBuffItem));
                 }
                 else
                 {

@@ -56,7 +56,7 @@ namespace ET.Client
 
                 for (int j = 0; j < bagInfos[i].ItemNum; j++)
                 {
-                    GameObject go = UnityEngine.Object.Instantiate(self.View.EG_SeedToggleRectTransform.gameObject);
+                    GameObject go = AssetsReference.Instantiate(self.View.EG_SeedToggleRectTransform.gameObject);
 
                     int index = num;
                     ES_CommonItem uI = null;

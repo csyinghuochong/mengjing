@@ -627,8 +627,8 @@ namespace ET.Client
         public static void InitEffect(this DlgJiaYuanMain self)
         {
             string path = ABPathHelper.GetEffetPath("ScenceEffect/Eff_JiaYuan_Select");
-            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-            self.SelectEffect = UnityEngine.Object.Instantiate(prefab, self.Root().GetComponent<GlobalComponent>().Unit, true);
+            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
+            self.SelectEffect = AssetsReference.Instantiate(prefab, self.Root().GetComponent<GlobalComponent>().Unit, true);
             self.SelectEffect.SetActive(false);
         }
 

@@ -22,7 +22,7 @@ namespace ET.Client
             self.FriendInfo = friendInfo;
 
             self.E_HeadIconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, friendInfo.Occ.ToString()));
+                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, friendInfo.Occ.ToString()), self);
             self.E_PlayerOnLineText.text = friendInfo.OnLineTime == 1 ? "状态:在线" : "状态:离线";
             if (friendInfo.OnLineTime != 1)
             {

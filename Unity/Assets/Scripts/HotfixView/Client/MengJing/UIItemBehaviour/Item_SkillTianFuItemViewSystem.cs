@@ -50,23 +50,23 @@ namespace ET.Client
 
             TalentConfig skillConfig = TalentConfigCategory.Instance.Get(tianfus[0]);
             string path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.Icon.ToString());
-            Sprite sp1 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1);
+            Sprite sp1 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1, self);
 
-            self.E_ImageIcon1Image.sprite = sp1;
+            self.E_ImageIcon1Image.BindSprite(sp1);
             self.E_TextName1Text.text = skillConfig.Name;
 
             skillConfig = TalentConfigCategory.Instance.Get(tianfus[1]);
             string path2 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.Icon.ToString());
-            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2);
+            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2, self);
 
-            self.E_ImageIcon2Image.sprite = sp2;
+            self.E_ImageIcon2Image.BindSprite(sp2);
             self.E_TextName2Text.text = skillConfig.Name;
 
             skillConfig = TalentConfigCategory.Instance.Get(tianfus[2]);
             string path3 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.Icon.ToString());
-            Sprite sp3 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path3);
+            Sprite sp3 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path3, self);
 
-            self.E_ImageIcon3Image.sprite = sp3;
+            self.E_ImageIcon3Image.BindSprite(sp3);
             self.E_TextName3Text.text = skillConfig.Name;
 
             self.E_TextLvText.text = string.Format("{0}级激活此天赋", skillConfig.LearnRoseLv);

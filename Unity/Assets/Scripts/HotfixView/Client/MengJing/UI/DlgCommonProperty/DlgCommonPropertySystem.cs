@@ -87,7 +87,7 @@ namespace ET.Client
 
             for (int i = 0; i < self.ShowPropertyList.Count; i++)
             {
-                GameObject go = UnityEngine.Object.Instantiate(self.View.EG_PropertyListSetRectTransform.gameObject,
+                GameObject go = AssetsReference.Instantiate(self.View.EG_PropertyListSetRectTransform.gameObject,
                     self.View.EG_ProItemSetRectTransform, true);
                 go.transform.localScale = new Vector3(1, 1, 1);
                 go.transform.localPosition = new Vector3(0, 0, 0);
@@ -107,9 +107,9 @@ namespace ET.Client
                     if (!string.IsNullOrEmpty(showList.IconID))
                     {
                         string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PropertyIcon, showList.IconID);
-                        Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                        Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                        rc.Get<GameObject>("Img_Icon").GetComponent<Image>().sprite = sp;
+                        rc.Get<GameObject>("Img_Icon").GetComponent<Image>().BindSprite(sp);
                         rc.Get<GameObject>("Img_Icon").SetActive(true);
                     }
                 }

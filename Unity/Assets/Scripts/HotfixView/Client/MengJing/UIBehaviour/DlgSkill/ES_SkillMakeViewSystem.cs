@@ -89,7 +89,7 @@ namespace ET.Client
             self.EG_SelectItem_6RectTransform.Find("Image_Select").gameObject.SetActive(makeType == 6);
 
             Transform selectInfo = self.EG_SelectInfoRectTransform;
-            selectInfo.Find("Image_Icon").GetComponent<Image>().sprite = item.Find("Image_Icon").GetComponent<Image>().sprite;
+            selectInfo.Find("Image_Icon").GetComponent<Image>().BindSprite(item.Find("Image_Icon").GetComponent<Image>().sprite);
             selectInfo.Find("Text_Name").GetComponent<Text>().text = item.Find("Text_Name").GetComponent<Text>().text;
 
             List<RewardItem> rewardItems = new List<RewardItem>();
@@ -332,7 +332,7 @@ namespace ET.Client
 
             ItemConfig itemConfig = ItemConfigCategory.Instance.Get(equipMakeConfig.MakeItemID);
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            self.E_MakeItemIconImage.sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon));
+            self.E_MakeItemIconImage.BindSprite(resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon), self));
 
             string needItems = equipMakeConfig.NeedItems;
             string[] itemsList = needItems.Split('@');
@@ -354,7 +354,7 @@ namespace ET.Client
             }
 
             //self.TextVitality.GetComponent<Text>().text = self.ZoneScene().GetComponent<UserInfoComponent>().UserInfo.Vitality.ToString();
-            self.E_HuoLiImage.sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, ItemConfigCategory.Instance.Get(4).Icon));
+            self.E_HuoLiImage.BindSprite(resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, ItemConfigCategory.Instance.Get(4).Icon), self));
             //显示消耗活力
             self.E_Lab_HuoLiText.text = $"活力:{equipMakeConfig.CostVitality}点";
             self.E_Text_CurrentText.text = string.Format("当前活力:  {0}", self.Root().GetComponent<UserInfoComponentC>().UserInfo.Vitality);
@@ -530,7 +530,7 @@ namespace ET.Client
 
             ItemConfig itemConfig = ItemConfigCategory.Instance.Get(XiLianHelper.ReturnMeltingItem(makeType));
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            self.E_MakeItemIconImage.sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon));
+            self.E_MakeItemIconImage.BindSprite(resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon), self));
         }
 
         public static void OnUpdateUI(this ES_SkillMake self)

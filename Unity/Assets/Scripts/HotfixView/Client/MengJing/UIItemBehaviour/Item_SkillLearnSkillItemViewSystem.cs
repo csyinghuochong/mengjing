@@ -42,22 +42,22 @@ namespace ET.Client
             SkillConfig skillConfig = SkillConfigCategory.Instance.Get(skillPro.SkillID);
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.SkillIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
             self.E_SkillNameTextText.text = skillConfig.SkillName;
             // 未学习显示灰色
             int baseskill = SkillConfigCategory.Instance.GetInitSkill(skillPro.SkillID);
             if (baseskill == skillPro.SkillID)
             {
-                Material mat = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Material>(ABPathHelper.GetMaterialPath("UI_Hui"));
-                self.E_SkillIconImgImage.material = mat;
+                Material mat = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Material>(ABPathHelper.GetMaterialPath("UI_Hui"), self);
+                self.E_SkillIconImgImage.BindMaterial(mat);
             }
             else
             {
-                self.E_SkillIconImgImage.material = null;
+                self.E_SkillIconImgImage.BindMaterial(null);
             }
 
-            self.E_SkillIconImgImage.sprite = sp;
+            self.E_SkillIconImgImage.BindSprite(sp);
 
             self.E_ReddotImage.gameObject.SetActive(false);
             self.E_BorderImgImage.gameObject.SetActive(false);

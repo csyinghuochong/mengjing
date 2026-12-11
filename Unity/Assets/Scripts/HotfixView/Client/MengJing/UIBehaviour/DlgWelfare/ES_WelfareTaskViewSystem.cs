@@ -27,9 +27,9 @@ namespace ET.Client
                 {
                     Image image = self.EG_DayListNodeRectTransform.GetChild(i).GetComponent<Image>();
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Img_82");
-                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-                    image.sprite = sp;
+                    image.BindSprite(sp);
                     image.rectTransform.localScale = new Vector3(1.1f, 1.1f, 1f);
                 }
                 else

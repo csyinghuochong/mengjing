@@ -27,7 +27,7 @@ namespace ET.Client
 
             self.E_TextNameText.text = jiaYuanVisit.PlayerName;
             self.E_ImageIconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, jiaYuanVisit.Occ.ToString()));
+                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, jiaYuanVisit.Occ.ToString()), self);
         }
 
         public static void OnButtonVisit(this Scroll_Item_JiaYuanVisitItem self)

@@ -136,9 +136,9 @@ namespace ET.Client
             ChengJiuRewardConfig chengJiuConfig = ChengJiuRewardConfigCategory.Instance.Get(rewardId);
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ChengJiuIcon, chengJiuConfig.Icon.ToString());
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_Image_RewardIconImage.sprite = sp;
+            self.E_Image_RewardIconImage.BindSprite(sp);
 
             self.E_Text_RewardPointText.text = string.Format("{0}成就奖励", chengJiuConfig.NeedPoint);
 

@@ -52,10 +52,9 @@ namespace ET.Client
 				if (es == null)
 				{
 					string path = "Assets/Bundles/UI/Common/ES_UnionKeJiResearch.prefab";
-					GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-					GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+					// 实例化并绑定预制体引用，实例销毁后自动释放
+					GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
 					go.SetActive(true);
-					this.AssetList.Add(path);
 					this.m_es_unionkejiresearch = this.AddChild<ES_UnionKeJiResearch, Transform>(go.transform);
 					go.SetActive(false);
 				}
@@ -72,10 +71,9 @@ namespace ET.Client
 				if (es == null)
 				{
 					string path = "Assets/Bundles/UI/Common/ES_UnionKeJiLearn.prefab";
-					GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-					GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+					// 实例化并绑定预制体引用，实例销毁后自动释放
+					GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
 					go.SetActive(true);
-					this.AssetList.Add(path);
 					this.m_es_unionkejilearn = this.AddChild<ES_UnionKeJiLearn, Transform>(go.transform);
 					go.SetActive(false);
 				}
@@ -92,11 +90,6 @@ namespace ET.Client
 			this.m_es_unionkejilearn = null;
 			this.uiTransform = null;
 			
-			ResourcesLoaderComponent resourcesLoaderComponent = this.Root().GetComponent<ResourcesLoaderComponent>();
-			for (int i = 0; i < this.AssetList.Count; i++)
-			{
-				resourcesLoaderComponent.UnLoadAsset(this.AssetList[i]);
-			}
 			this.AssetList.Clear();
 			this.AssetList = null;
 		}

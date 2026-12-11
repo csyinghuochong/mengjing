@@ -29,7 +29,7 @@ namespace ET.Client
                 bagInfoTemp.XiLianHideProLists = itemXiLians[i].XiLianHideProLists;
                 bagInfoTemp.HideSkillLists = itemXiLians[i].HideSkillLists;
 
-                GameObject itemGo = UnityEngine.Object.Instantiate(self.UIRoleXiLianTenItem);
+                GameObject itemGo = AssetsReference.Instantiate(self.UIRoleXiLianTenItem);
                 CommonViewHelper.SetParent(itemGo, self.View.EG_ItemListNodeRectTransform.gameObject);
                 itemGo.SetActive(true);
                 self.AddChild<UIRoleXiLianTenItem, GameObject>(itemGo).OnInitUI(bagInfo, bagInfoTemp, itemXiLians[i]);

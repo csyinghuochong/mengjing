@@ -238,7 +238,7 @@ namespace ET.Client
             self.CurDragIndex = skillIndex;
 
             UISkillDragComponent uiSkillDragComponent = self.UISkillDragList[skillIndex];
-            self.SkillIconItemCopy = UnityEngine.Object.Instantiate(uiSkillDragComponent.GameObject);
+            self.SkillIconItemCopy = AssetsReference.Instantiate(uiSkillDragComponent.GameObject);
             self.SkillIconItemCopy.SetActive(true);
             CommonViewHelper.SetParent(self.SkillIconItemCopy, self.UIMain);
         }

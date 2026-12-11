@@ -52,8 +52,8 @@ namespace ET.Client
 
             foreach (int type in showType)
             {
-                GameObject go1 = UnityEngine.Object.Instantiate(self.UIPetTuJianType, self.LeftContent.transform);
-                GameObject go2 = UnityEngine.Object.Instantiate(self.UIPetTuJianItemListNode, self.LeftContent.transform);
+                GameObject go1 = AssetsReference.Instantiate(self.UIPetTuJianType, self.LeftContent.transform);
+                GameObject go2 = AssetsReference.Instantiate(self.UIPetTuJianItemListNode, self.LeftContent.transform);
                 UIPetTuJianType uiChengJiuShowType = self.AddChild<UIPetTuJianType, GameObject, GameObject>(go1, go2);
                 go1.SetActive(true);
                 uiChengJiuShowType.Init(type, self.OnType, self.OnClickPetHandler);
@@ -149,23 +149,23 @@ namespace ET.Client
                         string.Format("{0}/{1}", ((float)petConfig.ZiZhi_ChengZhang_Max).ToString("0.000"), 1.25f.ToString("0.000"));
 
                 Sprite sprite17 = self.Root().GetComponent<ResourcesLoaderComponent>()
-                        .LoadAssetSync<Sprite>("Assets/Bundles/Icon/OtherIcon/Pro_17.png");
-                self.PetZiZhiItemList[0].transform.Find("ImageExpValue").GetComponent<Image>().sprite = sprite17;
+                        .LoadAssetSync<Sprite>("Assets/Bundles/Icon/OtherIcon/Pro_17.png", self);
+                self.PetZiZhiItemList[0].transform.Find("ImageExpValue").GetComponent<Image>().BindSprite(sprite17);
                 self.PetZiZhiItemList[0].transform.Find("ImageExpValue").GetComponent<Image>().fillAmount =
                         Mathf.Clamp((float)petConfig.ZiZhi_Hp_Max / 3000f, 0f, 1f);
-                self.PetZiZhiItemList[1].transform.Find("ImageExpValue").GetComponent<Image>().sprite = sprite17;
+                self.PetZiZhiItemList[1].transform.Find("ImageExpValue").GetComponent<Image>().BindSprite(sprite17);
                 self.PetZiZhiItemList[1].transform.Find("ImageExpValue").GetComponent<Image>().fillAmount =
                         Mathf.Clamp((float)petConfig.ZiZhi_Act_Max / 1500f, 0f, 1f);
-                self.PetZiZhiItemList[2].transform.Find("ImageExpValue").GetComponent<Image>().sprite = sprite17;
+                self.PetZiZhiItemList[2].transform.Find("ImageExpValue").GetComponent<Image>().BindSprite(sprite17);
                 self.PetZiZhiItemList[2].transform.Find("ImageExpValue").GetComponent<Image>().fillAmount =
                         Mathf.Clamp((float)petConfig.ZiZhi_Def_Max / 1500f, 0f, 1f);
-                self.PetZiZhiItemList[3].transform.Find("ImageExpValue").GetComponent<Image>().sprite = sprite17;
+                self.PetZiZhiItemList[3].transform.Find("ImageExpValue").GetComponent<Image>().BindSprite(sprite17);
                 self.PetZiZhiItemList[3].transform.Find("ImageExpValue").GetComponent<Image>().fillAmount =
                         Mathf.Clamp((float)petConfig.ZiZhi_Adf_Max / 1500f, 0f, 1f);
-                self.PetZiZhiItemList[4].transform.Find("ImageExpValue").GetComponent<Image>().sprite = sprite17;
+                self.PetZiZhiItemList[4].transform.Find("ImageExpValue").GetComponent<Image>().BindSprite(sprite17);
                 self.PetZiZhiItemList[4].transform.Find("ImageExpValue").GetComponent<Image>().fillAmount =
                         Mathf.Clamp((float)petConfig.ZiZhi_MageAct_Max / 1500f, 0f, 1f);
-                self.PetZiZhiItemList[5].transform.Find("ImageExpValue").GetComponent<Image>().sprite = sprite17;
+                self.PetZiZhiItemList[5].transform.Find("ImageExpValue").GetComponent<Image>().BindSprite(sprite17);
                 self.PetZiZhiItemList[5].transform.Find("ImageExpValue").GetComponent<Image>().fillAmount =
                         Mathf.Clamp((float)petConfig.ZiZhi_ChengZhang_Max / 1.25f, 0f, 1f);
             }
@@ -185,23 +185,23 @@ namespace ET.Client
                         string.Format("{0}/{1}", (float)petConfig.ZiZhi_ChengZhang_Max, (float)petConfig.ZiZhi_ChengZhang_Max);
 
                 Sprite sprite16 = self.Root().GetComponent<ResourcesLoaderComponent>()
-                        .LoadAssetSync<Sprite>("Assets/Bundles/Icon/OtherIcon/Pro_16.png");
-                self.PetZiZhiItemList[0].transform.Find("ImageExpValue").GetComponent<Image>().sprite = sprite16;
+                        .LoadAssetSync<Sprite>("Assets/Bundles/Icon/OtherIcon/Pro_16.png", self);
+                self.PetZiZhiItemList[0].transform.Find("ImageExpValue").GetComponent<Image>().BindSprite(sprite16);
                 self.PetZiZhiItemList[0].transform.Find("ImageExpValue").GetComponent<Image>().fillAmount =
                         Mathf.Clamp((float)petConfig.ZiZhi_Hp_Max / petConfig.ZiZhi_Hp_Max, 0f, 1f);
-                self.PetZiZhiItemList[1].transform.Find("ImageExpValue").GetComponent<Image>().sprite = sprite16;
+                self.PetZiZhiItemList[1].transform.Find("ImageExpValue").GetComponent<Image>().BindSprite(sprite16);
                 self.PetZiZhiItemList[1].transform.Find("ImageExpValue").GetComponent<Image>().fillAmount =
                         Mathf.Clamp((float)petConfig.ZiZhi_Act_Max / petConfig.ZiZhi_Act_Max, 0f, 1f);
-                self.PetZiZhiItemList[2].transform.Find("ImageExpValue").GetComponent<Image>().sprite = sprite16;
+                self.PetZiZhiItemList[2].transform.Find("ImageExpValue").GetComponent<Image>().BindSprite(sprite16);
                 self.PetZiZhiItemList[2].transform.Find("ImageExpValue").GetComponent<Image>().fillAmount =
                         Mathf.Clamp((float)petConfig.ZiZhi_Def_Max / petConfig.ZiZhi_Def_Max, 0f, 1f);
-                self.PetZiZhiItemList[3].transform.Find("ImageExpValue").GetComponent<Image>().sprite = sprite16;
+                self.PetZiZhiItemList[3].transform.Find("ImageExpValue").GetComponent<Image>().BindSprite(sprite16);
                 self.PetZiZhiItemList[3].transform.Find("ImageExpValue").GetComponent<Image>().fillAmount =
                         Mathf.Clamp((float)petConfig.ZiZhi_Adf_Max / petConfig.ZiZhi_Adf_Max, 0f, 1f);
-                self.PetZiZhiItemList[4].transform.Find("ImageExpValue").GetComponent<Image>().sprite = sprite16;
+                self.PetZiZhiItemList[4].transform.Find("ImageExpValue").GetComponent<Image>().BindSprite(sprite16);
                 self.PetZiZhiItemList[4].transform.Find("ImageExpValue").GetComponent<Image>().fillAmount =
                         Mathf.Clamp((float)petConfig.ZiZhi_MageAct_Max / petConfig.ZiZhi_MageAct_Max, 0f, 1f);
-                self.PetZiZhiItemList[5].transform.Find("ImageExpValue").GetComponent<Image>().sprite = sprite16;
+                self.PetZiZhiItemList[5].transform.Find("ImageExpValue").GetComponent<Image>().BindSprite(sprite16);
                 self.PetZiZhiItemList[5].transform.Find("ImageExpValue").GetComponent<Image>().fillAmount =
                         Mathf.Clamp((float)petConfig.ZiZhi_ChengZhang_Max / (float)petConfig.ZiZhi_ChengZhang_Max, 0f, 1f);
             }

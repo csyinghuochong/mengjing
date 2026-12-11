@@ -131,8 +131,8 @@ namespace ET.Client
             if (!string.IsNullOrEmpty(showPropertyList.IconID))
             {
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PropertyIcon, showPropertyList.IconID);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-                self.E_IconImage.sprite = sp;
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+                self.E_IconImage.BindSprite(sp);
             }
         }
     }

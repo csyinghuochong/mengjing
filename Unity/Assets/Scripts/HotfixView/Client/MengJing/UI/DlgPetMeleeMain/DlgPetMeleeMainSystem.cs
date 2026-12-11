@@ -284,11 +284,11 @@ namespace ET.Client
 
         private static void AddCardToPool(this DlgPetMeleeMain self, int num)
         {
-            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>("Assets/Bundles/UI/Common/ES_PetMeleeCard.prefab");
+            GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>("Assets/Bundles/UI/Common/ES_PetMeleeCard.prefab", self);
             
             for (int i = 0; i < num; i++)
             {
-                GameObject go = UnityEngine.Object.Instantiate(prefab, self.View.EG_CardPoolRectTransform);
+                GameObject go = AssetsReference.Instantiate(prefab, self.View.EG_CardPoolRectTransform);
                 go.SetActive(false);
                 ES_PetMeleeCard esPetMeleeCard = self.AddChild<ES_PetMeleeCard, Transform>(go.transform);
                 esPetMeleeCard.BattleCamp = self.BattleCamp;

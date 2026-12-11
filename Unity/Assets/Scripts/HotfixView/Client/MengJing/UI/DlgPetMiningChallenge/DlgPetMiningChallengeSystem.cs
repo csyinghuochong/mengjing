@@ -151,9 +151,9 @@ namespace ET.Client
             self.Position = position;
             MineBattleConfig mineBattleConfig = MineBattleConfigCategory.Instance.Get(mineType);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, mineBattleConfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.View.E_RawImageImage.sprite = sp;
+            self.View.E_RawImageImage.BindSprite(sp);
             self.View.E_Text_mingText.text = mineBattleConfig.Name;
 
             ServerItem serverItem = self.Root().GetComponent<PlayerInfoComponent>().ServerItem;
@@ -192,9 +192,9 @@ namespace ET.Client
                     self.PetIconList[i].gameObject.SetActive(true);
                     PetConfig petConfig = PetConfigCategory.Instance.Get(confids[i]);
                     string _path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-                    Sprite _sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(_path);
+                    Sprite _sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(_path, self);
 
-                    self.PetIconList[i].sprite = _sp;
+                    self.PetIconList[i].BindSprite(_sp);
                 }
             }
 

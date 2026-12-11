@@ -52,10 +52,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_WarehouseRole.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_warehouserole = this.AddChild<ES_WarehouseRole, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -72,10 +71,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_WarehouseAccount.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_warehouseaccount = this.AddChild<ES_WarehouseAccount, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -92,10 +90,9 @@ namespace ET.Client
                 if (es == null)
                 {
 	                string path = "Assets/Bundles/UI/Common/ES_WarehouseGem.prefab";
-                    GameObject prefab = this.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, this.EG_SubViewRectTransform);
+                    // 实例化并绑定预制体引用，实例销毁后自动释放
+                    GameObject go = this.Root().GetComponent<ResourcesLoaderComponent>().LoadGameObjectSync(path, this.EG_SubViewRectTransform);
                     go.SetActive(true);
-                    this.AssetList.Add(path);
                     this.m_es_warehousegem = this.AddChild<ES_WarehouseGem, Transform>(go.transform);
                     go.SetActive(false);
                 }
@@ -113,11 +110,6 @@ namespace ET.Client
 			this.m_es_warehousegem = null;
 			this.uiTransform = null;
 			
-			ResourcesLoaderComponent resourcesLoaderComponent = this.Root().GetComponent<ResourcesLoaderComponent>();
-			for (int i = 0; i < this.AssetList.Count; i++)
-			{
-				resourcesLoaderComponent.UnLoadAsset(this.AssetList[i]);
-			}
 			this.AssetList.Clear();
 			this.AssetList = null;
 		}

@@ -23,9 +23,9 @@ namespace ET.Client
 
             MonsterConfig monsterConfig = MonsterConfigCategory.Instance.Get(monsterConfigId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.MonsterIcon, monsterConfig.MonsterHeadIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_PhotoImage.sprite = sp;
+            self.E_PhotoImage.BindSprite(sp);
             self.E_NameText.text = monsterConfig.MonsterName;
 
             int dungeonid = SceneConfigHelper.GetFubenByMonster(monsterConfig.Id);

@@ -84,7 +84,7 @@ namespace ET.Client
 			}
 
 			string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, icon);
-			image.sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+			image.BindSprite(self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self));
 			image.gameObject.SetActive(true);
 		}
 	}

@@ -641,11 +641,6 @@ namespace ET.Client
 
         public static void BeforeUnload(this DlgMain self)
         {
-            ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            for (int i = 0; i < self.AssetList.Count; i++)
-            {
-                resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-            }
 
             self.AssetList.Clear();
             self.AssetList = null;
@@ -973,8 +968,8 @@ namespace ET.Client
                         self.AssetList.Add(path);
                     }
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.View.E_MainTaskItemsScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.View.E_MainTaskItemsScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(go.transform);
                     self.ScrollItemMainTasks.Add(i, item);
                 }
@@ -1139,8 +1134,8 @@ namespace ET.Client
                         self.AssetList.Add(path);
                     }
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.View.E_MainTeamItemsScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.View.E_MainTeamItemsScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(go.transform);
                     self.ScrollItemMainTeamItems.Add(i, item);
                 }
@@ -1333,8 +1328,8 @@ namespace ET.Client
                         self.AssetList.Add(path);
                     }
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.View.E_MainChatItemsScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.View.E_MainChatItemsScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(go.transform);
                     self.ScrollItemMainChatItems.Add(i, item);
                 }
@@ -1666,15 +1661,15 @@ namespace ET.Client
                 ReferenceCollector rc = self.View.EG_Btn_KillMonsterRewardRectTransform.GetComponent<ReferenceCollector>();
 
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                rc.Get<GameObject>("Image_ItemIcon").GetComponent<Image>().sprite = sp;
+                rc.Get<GameObject>("Image_ItemIcon").GetComponent<Image>().BindSprite(sp);
 
                 string qualityiconStr = FunctionUI.ItemQualiytoPath(itemConfig.ItemQuality);
                 string path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconStr);
-                Sprite sp1 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1);
+                Sprite sp1 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1, self);
 
-                rc.Get<GameObject>("Image_ItemQuality").GetComponent<Image>().sprite = sp1;
+                rc.Get<GameObject>("Image_ItemQuality").GetComponent<Image>().BindSprite(sp1);
                 rc.Get<GameObject>("Label_ItemNum").GetComponent<Text>().text = item[1];
 
                 string color = "FFFFFF";
@@ -1786,15 +1781,15 @@ namespace ET.Client
                 ReferenceCollector rc = self.View.EG_Btn_LvRewardRectTransform.GetComponent<ReferenceCollector>();
 
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                rc.Get<GameObject>("Image_ItemIcon").GetComponent<Image>().sprite = sp;
+                rc.Get<GameObject>("Image_ItemIcon").GetComponent<Image>().BindSprite(sp);
 
                 string qualityiconStr = FunctionUI.ItemQualiytoPath(itemConfig.ItemQuality);
                 string path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconStr);
-                Sprite sp1 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1);
+                Sprite sp1 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1, self);
 
-                rc.Get<GameObject>("Image_ItemQuality").GetComponent<Image>().sprite = sp1;
+                rc.Get<GameObject>("Image_ItemQuality").GetComponent<Image>().BindSprite(sp1);
 
                 rc.Get<GameObject>("Label_ItemNum").GetComponent<Text>().text = item[1];
 

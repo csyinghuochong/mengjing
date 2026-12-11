@@ -30,9 +30,9 @@ namespace ET.Client
             self.E_Text_RMBText.text = "￥" + recharge;
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RechageIcon, "UI_Image_Recharge_" + recharge);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_ImageIconImage.sprite = sp;
+            self.E_ImageIconImage.BindSprite(sp);
             self.E_ImageIconImage.SetNativeSize();
             self.E_ImageIconImage.transform.localScale = new Vector3(0.7f, 0.7f, 0.7f);
         }

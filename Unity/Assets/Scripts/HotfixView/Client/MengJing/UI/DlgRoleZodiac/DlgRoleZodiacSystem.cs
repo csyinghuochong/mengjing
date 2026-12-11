@@ -58,33 +58,33 @@ namespace ET.Client
                 if (page == 0)
                 {
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, "ItemQuality_2");
-                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-                    item.E_EquipQualityImage.sprite = sp;
+                    item.E_EquipQualityImage.BindSprite(sp);
                 }
 
                 if (page == 1)
                 {
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, "ItemQuality_3");
-                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-                    item.E_EquipQualityImage.sprite = sp;
+                    item.E_EquipQualityImage.BindSprite(sp);
                 }
 
                 if (page == 2)
                 {
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, "ItemQuality_4");
-                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-                    item.E_EquipQualityImage.sprite = sp;
+                    item.E_EquipQualityImage.BindSprite(sp);
                 }
 
                 if (page == 3)
                 {
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, "ItemQuality_5");
-                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-                    item.E_EquipQualityImage.sprite = sp;
+                    item.E_EquipQualityImage.BindSprite(sp);
                 }
             }
 
@@ -145,9 +145,9 @@ namespace ET.Client
                 if (ItemHelper.IfShengXiaoActiveLine(linkName, equiplist))
                 {
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, resName);
-                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+                    Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-                    obj.GetComponent<Image>().sprite = sp;
+                    obj.GetComponent<Image>().BindSprite(sp);
                     obj.SetActive(true);
                 }
             }

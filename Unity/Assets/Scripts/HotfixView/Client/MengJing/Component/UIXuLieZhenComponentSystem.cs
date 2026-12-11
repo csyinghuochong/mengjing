@@ -40,7 +40,7 @@ namespace ET.Client
             for (int i = 0; i < titleConfig.AnimatorNumber; i++)
             {
                 var path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ChengHaoIcon, string.Format("{0}/{1}", 10001, i + 1));
-                Sprite sprite = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<Sprite>(path);
+                Sprite sprite = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<Sprite>(path, self);
                 if (instanceId != self.InstanceId)
                 {
                     return;

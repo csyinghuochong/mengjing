@@ -27,13 +27,13 @@ namespace ET.Client
             PublicQiangHuaConfig publicQiangHuaConfig = PublicQiangHuaConfigCategory.Instance.Get(numericComponent.GetAsInt(NumericType.Bloodstone));
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, publicQiangHuaConfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
             CommonViewHelper.SetImageGray(self.Root(), self.E_IconLImgImage.gameObject, publicQiangHuaConfig.QiangHuaLv == 0);
             CommonViewHelper.SetImageGray(self.Root(), self.E_IconRImgImage.gameObject, publicQiangHuaConfig.QiangHuaLv == 0);
 
-            self.E_IconLImgImage.sprite = sp;
-            self.E_IconRImgImage.sprite = sp;
+            self.E_IconLImgImage.BindSprite(sp);
+            self.E_IconRImgImage.BindSprite(sp);
 
             self.E_NameLTextText.text = publicQiangHuaConfig.EquipSpaceName;
             self.E_NameRTextText.text = publicQiangHuaConfig.EquipSpaceName;

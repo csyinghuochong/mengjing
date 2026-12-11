@@ -33,7 +33,7 @@ namespace ET.Client
             self.View.ES_CommonItem.E_ItemNameText.gameObject.SetActive(true);
             
             ItemConfig sellTypeItemConfig = ItemConfigCategory.Instance.Get(itemConfig.SellMoneyType);
-            self.View.E_MoneyImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, sellTypeItemConfig.Icon));
+            self.View.E_MoneyImage.BindSprite(self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, sellTypeItemConfig.Icon), self));
             self.ChangeTotalPrices();
         }
 

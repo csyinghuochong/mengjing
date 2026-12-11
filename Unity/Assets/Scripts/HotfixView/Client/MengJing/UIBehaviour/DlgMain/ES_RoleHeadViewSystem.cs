@@ -17,7 +17,7 @@ namespace ET.Client
 
             self.UserInfoComponent = self.Root().GetComponent<UserInfoComponentC>();
             self.E_PlayerHeadIconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, self.UserInfoComponent.UserInfo.Occ.ToString()));
+                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, self.UserInfoComponent.UserInfo.Occ.ToString()), self);
 
             PlayerInfoComponent playerInfoComponent = self.Root().GetComponent<PlayerInfoComponent>();
             string serverName = playerInfoComponent.ServerItem.ServerName;
@@ -75,9 +75,9 @@ namespace ET.Client
             //宠物头像显示
             PetConfig petConfig = PetConfigCategory.Instance.Get(rolePetInfo.ConfigId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_ImagePetHeadIconImage.sprite = sp;
+            self.E_ImagePetHeadIconImage.BindSprite(sp);
             self.E_Lab_PetNameText.text = rolePetInfo.PetName;
             Unit pet = self.Root().CurrentScene().GetComponent<UnitComponent>().Get(rolePetInfo.Id);
             self.E_Lab_PetLvText.text = string.Format("{0}:{1}", LanguageComponent.Instance.LoadLocalization("等级"), rolePetInfo.PetLv);

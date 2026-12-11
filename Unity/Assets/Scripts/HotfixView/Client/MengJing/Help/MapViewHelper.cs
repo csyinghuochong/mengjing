@@ -14,7 +14,7 @@ namespace ET.Client
                 return;
             }
 
-            mapImage.sprite = null;
+            mapImage.BindSprite(null);
             mapImage.gameObject.SetActive(false);
 
             int sceneId = root.GetComponent<MapComponent>().SceneId;
@@ -24,8 +24,8 @@ namespace ET.Client
                 return;
             }
 
-            Sprite sprite = root.GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            mapImage.sprite = sprite;
+            // sprite引用跟随Image
+            Sprite sprite = root.GetComponent<ResourcesLoaderComponent>().SetSprite(mapImage, path);
             mapImage.gameObject.SetActive(sprite != null);
         }
 
@@ -221,7 +221,11 @@ namespace ET.Client
             if (shiBingSet != null)
             {
                 string path_2 = ABPathHelper.GetUGUIPath("Blood/UINpcLocal");
-                GameObject npc_go = root.GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path_2);
+                ResourcesLoaderComponent resourcesLoader = root.GetComponent<ResourcesLoaderComponent>();
+                GameObject npc_go = resourcesLoader.LoadAssetSync<GameObject>(path_2);
+                // 预制体交给场景里的NpcLocal使用，引用跟随场景对象ShiBingSet，然后释放这次手动引用
+                resourcesLoader.BindToGameObject(npc_go, shiBingSet);
+                resourcesLoader.UnloadAsset(npc_go);
                 for (int i = 0; i < shiBingSet.transform.childCount; i++)
                 {
                     GameObject shiBingItem = shiBingSet.transform.GetChild(i).gameObject;

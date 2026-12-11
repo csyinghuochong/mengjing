@@ -74,9 +74,9 @@ namespace ET.Client
             int bossId = ConfigData.SeasonBossId;
             MonsterConfig monsterConfig = MonsterConfigCategory.Instance.Get(bossId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.MonsterIcon, monsterConfig.MonsterHeadIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.View.E_MonsterHeadImgImage.sprite = sp;
+            self.View.E_MonsterHeadImgImage.BindSprite(sp);
         }
 
         private static void OnBagItemsRefresh(this DlgSeasonLordDetail self, Transform transform, int index)

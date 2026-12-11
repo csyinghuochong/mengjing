@@ -54,13 +54,13 @@ namespace ET.Client
 
             string qualityiconLine = FunctionUI.ItemQualityLine(itemConfig.ItemQuality);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconLine);
-            Sprite sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
-            self.View.E_QualityLineImage.sprite = sprite;
+            Sprite sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
+            self.View.E_QualityLineImage.BindSprite(sprite);
 
             string qualityiconBack = FunctionUI.ItemQualityBack(itemConfig.ItemQuality);
             path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconBack);
-            sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
-            self.View.E_QulityBgImage.sprite = sprite;
+            sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
+            self.View.E_QulityBgImage.BindSprite(sprite);
 
             // 类型描述
             string itemTypename = "消耗品";
@@ -88,8 +88,8 @@ namespace ET.Client
 
             // 道具Icon
             string ItemIcon = itemConfig.Icon;
-            sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, ItemIcon));
-            self.View.E_ItemIconImage.sprite = sprite;
+            sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, ItemIcon), self);
+            self.View.E_ItemIconImage.BindSprite(sprite);
 
             // 宠物蛋附灵
             if (itemType == 1 && itemSubType == 102 && self.BagInfo.FuLing == 1)

@@ -30,7 +30,7 @@ namespace ET.Client
 
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ZuoQiIcon, zuoQiConfig.Icon);
-            self.E_IconImage.sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+            self.E_IconImage.BindSprite(resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self));
             CommonViewHelper.SetImageGray(self.Root(), self.E_IconImage.gameObject, !self.IsHaveZuoQi(zuoQiConfig.Id));
             
             self.E_TextNameText.text = zuoQiConfig.Name;

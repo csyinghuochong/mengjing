@@ -75,9 +75,9 @@ namespace ET.Client
             int bossId = ConfigData.SeasonBossId;
             MonsterConfig monsterConfig = MonsterConfigCategory.Instance.Get(bossId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.MonsterIcon, monsterConfig.MonsterHeadIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_MonsterHeadImgImage.sprite = sp;
+            self.E_MonsterHeadImgImage.BindSprite(sp);
 
             int fubenid = numericComponent.GetAsInt(NumericType.SeasonBossFuben);
             if (fubenid == 0)

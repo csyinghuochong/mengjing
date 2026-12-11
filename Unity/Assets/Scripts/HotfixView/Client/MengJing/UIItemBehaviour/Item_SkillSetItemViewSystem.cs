@@ -37,7 +37,7 @@ namespace ET.Client
                 return;
             }
 
-            self.Img_SkillIconDi_Copy = UnityEngine.Object.Instantiate(self.E_Img_SkillIconDiImage.gameObject,
+            self.Img_SkillIconDi_Copy = AssetsReference.Instantiate(self.E_Img_SkillIconDiImage.gameObject,
                 self.Root().GetComponent<UIComponent>().GetDlgLogic<DlgSkill>().View.uiTransform, true);
             self.Img_SkillIconDi_Copy.transform.localScale = Vector3.one;
         }
@@ -110,9 +110,9 @@ namespace ET.Client
             self.E_Lab_SkillNameText.text = skillWeaponConfig.SkillName;
             self.E_Lab_SkillLvText.text = skillWeaponConfig.SkillLv.ToString();
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillWeaponConfig.SkillIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_Img_SkillIconImage.sprite = sp;
+            self.E_Img_SkillIconImage.BindSprite(sp);
 
             self.canDrag = skillWeaponConfig.SkillType == (int)SkillTypeEnum.ActiveSkill;
         }

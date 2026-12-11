@@ -73,8 +73,8 @@ namespace ET.Client
             self.ImageIcon.color = active ? activeIconColor : Color.white;
             
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, longYinConfig.Icon);
-            Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.ImageIcon.sprite = sprite;
+            Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.ImageIcon.BindSprite(sprite);
         }
 
         public static void SetSelected(this ES_SkillLongYinItem self, bool selected)

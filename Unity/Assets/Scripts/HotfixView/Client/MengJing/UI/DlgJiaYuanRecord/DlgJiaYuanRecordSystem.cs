@@ -33,7 +33,7 @@ namespace ET.Client
 
             for (int i = 0; i < response.JiaYuanRecordList.Count; i++)
             {
-                GameObject gameObject = UnityEngine.Object.Instantiate(self.View.EG_UIJiaYuanRecordItemRectTransform.gameObject);
+                GameObject gameObject = AssetsReference.Instantiate(self.View.EG_UIJiaYuanRecordItemRectTransform.gameObject);
                 gameObject.SetActive(true);
                 CommonViewHelper.SetParent(gameObject, self.View.EG_BuildingList2RectTransform.gameObject);
                 JiaYuanRecord jiaYuanRecord = response.JiaYuanRecordList[i];

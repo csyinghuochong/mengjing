@@ -21,8 +21,8 @@ namespace ET.Client
         {
             MonsterConfig monsterConfig = MonsterConfigCategory.Instance.Get(monsterId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.MonsterIcon, monsterConfig.MonsterHeadIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_IconImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_IconImage.BindSprite(sp);
             self.E_NameText.text = monsterConfig.MonsterName;
             self.E_LvText.text = string.Format("等级:{0}", monsterConfig.Lv);
         }

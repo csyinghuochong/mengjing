@@ -30,14 +30,12 @@ namespace ET.Client
 
             unit.GetComponent<GameObjectComponent>().RecoverGameObject();
 
-            GameObject go = null;
-            if (GameObjectPoolHelper.HaveObject(path))
+            // 从对象池获取实例（没有对象池时自动创建，对象池持有预制体引用），回收时RecoverGameObject放回对象池
+            GameObject go = GameObjectPoolHelper.GetObjectFromPool(path);
+            if (go == null)
             {
-                go = GameObjectPoolHelper.GetObjectFromPool(path);
-            }
-            else
-            {
-                go = scene.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
+                Log.Error($"PetFightSwitch load unit failed: {path}");
+                return;
             }
 
             unit.GetComponent<GameObjectComponent>().UnitAssetsPath = path;

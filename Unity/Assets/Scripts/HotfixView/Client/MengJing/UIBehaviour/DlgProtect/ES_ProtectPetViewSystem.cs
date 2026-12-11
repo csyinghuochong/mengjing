@@ -77,9 +77,9 @@ namespace ET.Client
             self.E_Text_NameText.text = rolePetInfo.PetName;
             PetSkinConfig petSkinConfig = PetSkinConfigCategory.Instance.Get(rolePetInfo.SkinId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petSkinConfig.IconID.ToString());
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_PetIconImage.sprite = sp;
+            self.E_PetIconImage.BindSprite(sp);
         }
 
         public static async ETTask RequestProtect(this ES_ProtectPet self, bool isprotectd)

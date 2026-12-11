@@ -31,9 +31,9 @@ namespace ET.Client
 
             PetConfig petConfig = PetConfigCategory.Instance.Get(rolePetInfo.ConfigId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_Img_PetHeroIonImage.sprite = sp;
+            self.E_Img_PetHeroIonImage.BindSprite(sp);
 
             self.E_Lab_PetNameText.text = rolePetInfo.PetName;
 
@@ -52,8 +52,8 @@ namespace ET.Client
             }
 
             string path2 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, string.Format("ShouHu_{0}", rolePetInfo.ShouHuPos - 1));
-            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2);
-            self.E_Img_ShouHuIconImage.sprite = sp2;
+            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2, self);
+            self.E_Img_ShouHuIconImage.BindSprite(sp2);
 
             self.E_ButtonShouHuButton.AddListener(() => { self.ButtonShouHuHandler(self.RolePetInfo.Id); });
         }

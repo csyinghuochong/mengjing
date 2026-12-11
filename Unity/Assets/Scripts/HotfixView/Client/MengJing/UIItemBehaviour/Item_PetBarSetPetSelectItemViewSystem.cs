@@ -24,9 +24,9 @@ namespace ET.Client
 
 			PetSkinConfig petSkinConfig = PetSkinConfigCategory.Instance.Get(rolePetInfo.SkinId);
 			string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petSkinConfig.IconID.ToString());
-			Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+			Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-			self.E_Img_PetHeroIonImage.sprite = sp;
+			self.E_Img_PetHeroIonImage.BindSprite(sp);
 			self.E_Lab_PetNameText.text = rolePetInfo.PetName;
 			self.E_Lab_PetLvText.text = string.Format("{0}{1}", rolePetInfo.PetLv, LanguageComponent.Instance.LoadLocalization("级"));
 

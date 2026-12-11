@@ -47,11 +47,6 @@ namespace ET.Client
         {
             self.Root().GetComponent<UIComponent>().ShowWindow(WindowID.WindowID_Main);
             
-            ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
-            for (int i = 0; i < self.AssetList.Count; i++)
-            {
-                resourcesLoaderComponent.UnLoadAsset(self.AssetList[i]);
-            }
             self.AssetList.Clear();
             self.AssetList = null;
             self.CancellationToken?.Cancel();
@@ -154,8 +149,8 @@ namespace ET.Client
                                     self.AssetList.Add(prefabPath);
                                 }
 
-                                GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(prefabPath);
-                                GameObject gameObject = UnityEngine.Object.Instantiate(prefab, self.View.E_TaskFubenItemsScrollRect.transform.Find("Content").gameObject.transform);
+                                GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(prefabPath, self);
+                                GameObject gameObject = AssetsReference.Instantiate(prefab, self.View.E_TaskFubenItemsScrollRect.transform.Find("Content").gameObject.transform);
                                 item.BindTrans(gameObject.transform);
                                 self.ScrollItemTaskFubenItems.Add(i, item);
                             }
@@ -191,7 +186,7 @@ namespace ET.Client
                     self.View.EG_EnergySkillRectTransform.gameObject.SetActive(true);
                     ItemConfig itemConfig = ItemConfigCategory.Instance.Get(costItemID);
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-                    self.View.E_EnergySkillImageImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                    self.View.E_EnergySkillImageImage.BindSprite(self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self));
                     //获取
                     self.View.E_Lab_MoNnengHintText.text =
                             string.Format("{0}  {1}/5", ItemConfigCategory.Instance.Get(costItemID).ItemName, itemNum);
@@ -202,10 +197,10 @@ namespace ET.Client
                     PlayerInfoComponent accountInfo = self.Root().GetComponent<PlayerInfoComponent>();
                     int buchangNumber = BuChangHelper.ShowNewBuChang(accountInfo.PlayerInfo, accountInfo.CurrentRoleId, accountInfo.ServerItem.ServerId);
                     GameObject go = self.Root().GetComponent<ResourcesLoaderComponent>()
-                            .LoadAssetSync<GameObject>("Assets/Bundles/UI/Item/Item_TaskFubenItem.prefab");
+                            .LoadAssetSync<GameObject>("Assets/Bundles/UI/Item/Item_TaskFubenItem.prefab", self);
                     if (buchangNumber > 0)
                     {
-                        GameObject goitem = UnityEngine.Object.Instantiate(go);
+                        GameObject goitem = AssetsReference.Instantiate(go);
                         goitem.SetActive(true);
                         CommonViewHelper.SetParent(goitem, self.View.E_TaskFubenItemsScrollRect.transform.Find("Content").gameObject);
                         Scroll_Item_TaskFubenItem uIBuChangItem = self.AddChild<Scroll_Item_TaskFubenItem>();
@@ -216,7 +211,7 @@ namespace ET.Client
                     {
                         for (int i = 0; i < accountInfo.PlayerInfo.DeleteUserList.Count; i++)
                         {
-                            GameObject goitem = UnityEngine.Object.Instantiate(go);
+                            GameObject goitem = AssetsReference.Instantiate(go);
                             goitem.SetActive(true);
                             CommonViewHelper.SetParent(goitem, self.View.E_TaskFubenItemsScrollRect.transform.Find("Content").gameObject);
                             Scroll_Item_TaskFubenItem uIBuChangItem = self.AddChild<Scroll_Item_TaskFubenItem>();
@@ -508,8 +503,8 @@ namespace ET.Client
                         self.AssetList.Add(path);
                     }
 
-                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path);
-                    GameObject go = UnityEngine.Object.Instantiate(prefab,self.View.E_TaskGetItemsScrollRect.transform.Find("Content").gameObject.transform);
+                    GameObject prefab = resourcesLoaderComponent.LoadAssetSync<GameObject>(path, self);
+                    GameObject go = AssetsReference.Instantiate(prefab,self.View.E_TaskGetItemsScrollRect.transform.Find("Content").gameObject.transform);
                     item.BindTrans(go.transform);
                     self.ScrollItemTaskGetItems.Add(i, item);
                 }

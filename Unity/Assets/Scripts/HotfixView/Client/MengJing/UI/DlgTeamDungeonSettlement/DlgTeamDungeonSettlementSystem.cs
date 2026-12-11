@@ -18,7 +18,7 @@ namespace ET.Client
             self.SettlementRward1.SetActive(false);
             for (int i = 0; i < 3; i++)
             {
-                GameObject cellitem = UnityEngine.Object.Instantiate(self.SettlementRward1);
+                GameObject cellitem = AssetsReference.Instantiate(self.SettlementRward1);
                 cellitem.SetActive(true);
                 CommonViewHelper.SetParent(cellitem, self.SettlementRward1.transform.parent.gameObject);
 
@@ -32,7 +32,7 @@ namespace ET.Client
             self.SettlementRward2.SetActive(false);
             for (int i = 3; i < 6; i++)
             {
-                GameObject cellitem = UnityEngine.Object.Instantiate(self.SettlementRward2);
+                GameObject cellitem = AssetsReference.Instantiate(self.SettlementRward2);
                 cellitem.SetActive(true);
                 CommonViewHelper.SetParent(cellitem, self.SettlementRward2.transform.parent.gameObject);
 
@@ -46,7 +46,7 @@ namespace ET.Client
             self.SettlementItem.gameObject.SetActive(false);
             for (int i = 0; i < 3; i++)
             {
-                GameObject cellitem = UnityEngine.Object.Instantiate(self.SettlementItem);
+                GameObject cellitem = AssetsReference.Instantiate(self.SettlementItem);
                 cellitem.SetActive(true);
                 CommonViewHelper.SetParent(cellitem, self.SettlementItem.transform.parent.gameObject);
                 Scroll_Item_TeamDungeonSettlementPlayer uISettlementRewardComponent = self.AddChild<Scroll_Item_TeamDungeonSettlementPlayer>();

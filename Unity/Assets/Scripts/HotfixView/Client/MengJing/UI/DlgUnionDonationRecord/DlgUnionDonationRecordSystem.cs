@@ -39,7 +39,7 @@ namespace ET.Client
                     return;
                 }
 
-                GameObject gameObject = UnityEngine.Object.Instantiate(self.View.EG_UIUnionDonationRecordItemRectTransform.gameObject);
+                GameObject gameObject = AssetsReference.Instantiate(self.View.EG_UIUnionDonationRecordItemRectTransform.gameObject);
                 gameObject.SetActive(true);
                 CommonViewHelper.SetParent(gameObject, self.View.EG_BuildingListRectTransform.gameObject);
 
@@ -64,7 +64,7 @@ namespace ET.Client
                 }
 
                 HeadIcon.GetComponent<Image>().sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                        .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, donationRecord.Occ.ToString()));
+                        .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, donationRecord.Occ.ToString()), self);
             }
         }
     }

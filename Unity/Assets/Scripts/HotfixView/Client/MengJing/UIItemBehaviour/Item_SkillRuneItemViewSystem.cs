@@ -36,7 +36,7 @@ namespace ET.Client
 			Sprite iconSprite = skillRune.LoadRuneIcon(runeConfig.Icon);
 			if (iconSprite != null)
 			{
-				self.E_IconImage.sprite = iconSprite;
+				self.E_IconImage.BindSprite(iconSprite);
 			}
 
 			self.E_LvText.text = CommonViewHelper.GetRomanLevel(runeConfig.Level);

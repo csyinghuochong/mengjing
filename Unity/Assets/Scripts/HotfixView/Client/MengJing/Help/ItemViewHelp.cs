@@ -770,7 +770,7 @@ namespace ET.Client
 
         public static GameObject ShowPropertyText(string showText, string showType, GameObject proItem, GameObject parObj)
         {
-            GameObject go = UnityEngine.Object.Instantiate(proItem, parObj.transform, true);
+            GameObject go = AssetsReference.Instantiate(proItem, parObj.transform, true);
             go.transform.localScale = new Vector3(1, 1, 1);
             Text textComponent = go.GetComponent<Text>();
             if (textComponent == null)

@@ -47,7 +47,7 @@ namespace ET.Client
                 List<int> monsterIds = self.GetChapterMonsters(chapter);
                 self.ChapterMonsters.Add(chapter.Id, monsterIds);
 
-                GameObject chapterHeader = UnityEngine.Object.Instantiate(self.ChapterTemplate, self.LeftContent.transform);
+                GameObject chapterHeader = AssetsReference.Instantiate(self.ChapterTemplate, self.LeftContent.transform);
                 chapterHeader.name = $"MonsterChapter_{chapter.Id}";
                 chapterHeader.SetActive(true);
                 self.SetChapterTitle(chapterHeader, chapter);
@@ -56,7 +56,7 @@ namespace ET.Client
                 Button chapterButton = chapterHeader.transform.Find("ImageButton").GetComponent<Button>();
                 chapterButton.AddListener(() => self.OnChapterClicked(chapterId));
 
-                GameObject monsterList = UnityEngine.Object.Instantiate(self.MonsterListTemplate, self.LeftContent.transform);
+                GameObject monsterList = AssetsReference.Instantiate(self.MonsterListTemplate, self.LeftContent.transform);
                 monsterList.name = $"MonsterChapterList_{chapter.Id}";
                 monsterList.SetActive(false);
 
@@ -176,14 +176,14 @@ namespace ET.Client
             {
                 int monsterId = monsterIdValue;
                 MonsterConfig monsterConfig = MonsterConfigCategory.Instance.Get(monsterId);
-                GameObject item = UnityEngine.Object.Instantiate(itemTemplate.gameObject, monsterList.transform);
+                GameObject item = AssetsReference.Instantiate(itemTemplate.gameObject, monsterList.transform);
                 item.name = $"Monster_{monsterId}";
 
                 Transform iconTransform = item.transform.Find("Image_ItemIcon");
                 if (iconTransform != null && !string.IsNullOrEmpty(monsterConfig.MonsterHeadIcon))
                 {
                     string iconPath = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.MonsterIcon, monsterConfig.MonsterHeadIcon);
-                    iconTransform.GetComponent<Image>().sprite = resourcesLoader.LoadAssetSync<Sprite>(iconPath);
+                    iconTransform.GetComponent<Image>().BindSprite(resourcesLoader.LoadAssetSync<Sprite>(iconPath, self));
                 }
 
                 item.transform.Find("Text_Name").GetComponent<Text>().text = monsterConfig.MonsterName;
@@ -386,11 +386,11 @@ namespace ET.Client
 
             if (self.SkillItems.Count < skillIds.Count)
             {
-                GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(SkillItemPrefabPath);
+                GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(SkillItemPrefabPath, self);
 
                 while (self.SkillItems.Count < skillIds.Count)
                 {
-                    GameObject go = UnityEngine.Object.Instantiate(prefab, self.E_CommonSkillItemsScrollRect.content);
+                    GameObject go = AssetsReference.Instantiate(prefab, self.E_CommonSkillItemsScrollRect.content);
                     go.SetActive(true);
                     Scroll_Item_CommonSkillItem item = self.AddChild<Scroll_Item_CommonSkillItem>();
                     item.BindTrans(go.transform);

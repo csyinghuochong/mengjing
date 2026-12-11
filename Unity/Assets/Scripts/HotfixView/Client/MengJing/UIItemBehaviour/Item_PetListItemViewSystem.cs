@@ -87,9 +87,9 @@ namespace ET.Client
                 PetConfig petConfig = PetConfigCategory.Instance.Get(rolePetInfo.ConfigId);
                 PetSkinConfig petSkinConfig = PetSkinConfigCategory.Instance.Get(rolePetInfo.SkinId);
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petSkinConfig.IconID.ToString());
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                self.E_Img_PetHeroIonImage.sprite = sp;
+                self.E_Img_PetHeroIonImage.BindSprite(sp);
 
                 self.E_Img_CanZhanImage.gameObject.SetActive(rolePetInfo.PetStatus == 1);
                 self.E_Lab_PetNameText.text = rolePetInfo.PetName;
@@ -120,9 +120,9 @@ namespace ET.Client
         public static void StartShowImg(this Scroll_Item_PetListItem self, GameObject startObj)
         {
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, "Start_2");
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            startObj.GetComponent<Image>().sprite = sp;
+            startObj.GetComponent<Image>().BindSprite(sp);
         }
     }
 }

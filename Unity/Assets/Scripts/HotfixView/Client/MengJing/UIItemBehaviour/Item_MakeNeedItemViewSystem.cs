@@ -41,14 +41,14 @@ namespace ET.Client
             self.ItemId = itemId;
             ItemConfig itemconfig = ItemConfigCategory.Instance.Get(itemId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemconfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_Image_ItemIconImage.sprite = sp;
+            self.E_Image_ItemIconImage.BindSprite(sp);
             string qualityiconStr = FunctionUI.ItemQualiytoPath(itemconfig.ItemQuality);
             string path2 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconStr);
-            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2);
+            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2, self);
 
-            self.E_Image_ItemQualityImage.sprite = sp2;
+            self.E_Image_ItemQualityImage.BindSprite(sp2);
 
             BagComponentC bagComponent = self.Root().GetComponent<BagComponentC>();
             long haveNumber = bagComponent.GetItemNumber(itemId);

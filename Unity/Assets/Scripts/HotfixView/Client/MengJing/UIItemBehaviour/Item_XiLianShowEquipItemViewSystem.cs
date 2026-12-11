@@ -43,13 +43,13 @@ namespace ET.Client
             ItemConfig itemconfig = ItemConfigCategory.Instance.Get(bagInfo.ItemID);
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemconfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_ItemIconImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_ItemIconImage.BindSprite(sp);
 
             string ItemQuality = FunctionUI.ItemQualiytoPath(itemconfig.ItemQuality);
             string path2 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, ItemQuality);
-            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2);
-            self.E_ItemQualityImage.sprite = sp2;
+            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2, self);
+            self.E_ItemQualityImage.BindSprite(sp2);
 
             self.E_ItemNameText.text = itemconfig.ItemName;
             self.E_ItemNameText.color = FunctionUI.QualityReturnColorDi(itemconfig.ItemQuality);

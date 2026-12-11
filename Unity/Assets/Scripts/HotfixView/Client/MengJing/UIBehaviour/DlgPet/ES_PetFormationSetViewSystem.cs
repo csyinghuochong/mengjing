@@ -27,7 +27,7 @@ namespace ET.Client
         public static void OnUpdateFormation(this ES_PetFormationSet self, int sceneType, List<long> teamPets, bool drag = false)
         {
             var bundleGameObject = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<GameObject>("Assets/Bundles/UI/Item/Item_PetFormationItem.prefab");
+                    .LoadAssetSync<GameObject>("Assets/Bundles/UI/Item/Item_PetFormationItem.prefab", self);
 
             Transform transform = self.uiTransform.Find("FormationNode");
             PetComponentC petComponent = self.Root().GetComponent<PetComponentC>();
@@ -47,7 +47,7 @@ namespace ET.Client
 
                 if (uIRolePetItemComponent == null)
                 {
-                    GameObject go = GameObject.Instantiate(bundleGameObject);
+                    GameObject go = AssetsReference.Instantiate(bundleGameObject);
                     CommonViewHelper.SetParent(go, transform.Find(string.Format("FormationSet{0}", i)).gameObject);
 
                     uIRolePetItemComponent = self.AddChild<Scroll_Item_PetFormationItem>();
@@ -70,10 +70,10 @@ namespace ET.Client
             self.E_IconItemDragImage.gameObject.SetActive(true);
             PetConfig petConfig = PetConfigCategory.Instance.Get(binfo.ConfigId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
             GameObject icon = self.E_IconItemDragImage.transform.Find("ImageIcon").gameObject;
-            icon.GetComponent<Image>().sprite = sp;
+            icon.GetComponent<Image>().BindSprite(sp);
             CommonViewHelper.SetParent(self.E_IconItemDragImage.gameObject, self.uiTransform.parent.parent.gameObject);
         }
 

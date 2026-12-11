@@ -63,7 +63,7 @@ namespace ET.Client
             ItemConfig itemConfig = ItemConfigCategory.Instance.Get(paiMaiSellConfig.ItemID);
             string qualityiconStr = FunctionUI.BigItemQualiytoPath(itemConfig.ItemQuality);
             string path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconStr);
-            self.E_Quality_Image.sprite =   self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1);
+            self.E_Quality_Image.BindSprite(self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1, self));
             
             string des = "";
             if (shopItemInfo.PricePro < 1f)

@@ -131,7 +131,7 @@ namespace ET.Client
 
             for (int i = 0; i < response.MyPopularizeList.Count; i++)
             {
-                GameObject go = UnityEngine.Object.Instantiate(self.EG_UIPopularizeItemRectTransform.gameObject);
+                GameObject go = AssetsReference.Instantiate(self.EG_UIPopularizeItemRectTransform.gameObject);
                 go.SetActive(true);
                 CommonViewHelper.SetParent(go, self.EG_BuildingListRectTransform.gameObject);
 

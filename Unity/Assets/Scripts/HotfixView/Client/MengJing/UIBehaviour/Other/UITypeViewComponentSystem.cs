@@ -20,7 +20,7 @@ namespace ET.Client
         public static async ETTask OnInitUI(this UITypeViewComponent self, int page = 0, int subPage = 0, Action<GameObject, int> initializeTypeButton = null)
         {
             long instanceid = self.InstanceId;
-            GameObject bundleObj = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(self.TypeButtonAsset);
+            GameObject bundleObj = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(self.TypeButtonAsset, self);
             if (instanceid != self.InstanceId)
             {
                 return;
@@ -29,7 +29,7 @@ namespace ET.Client
             for (int i = 0; i < self.TypeButtonInfos.Count; i++)
             {
                 TypeButtonInfo typeButtonInfo = self.TypeButtonInfos[i];
-                GameObject taskTypeItem = UnityEngine.Object.Instantiate(bundleObj);
+                GameObject taskTypeItem = AssetsReference.Instantiate(bundleObj);
                 initializeTypeButton?.Invoke(taskTypeItem, typeButtonInfo.TypeId);
                 CommonViewHelper.SetParent(taskTypeItem, self.GameObject);
 
@@ -120,7 +120,7 @@ namespace ET.Client
 
             self.ImageButton.transform.localScale = new Vector3(1f, -1f, 1f);
             long instanceid = self.InstanceId;
-            GameObject bundleObj = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(self.TypeItemAsset);
+            GameObject bundleObj = await self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetAsync<GameObject>(self.TypeItemAsset, self);
             if (instanceid != self.InstanceId)
             {
                 return;
@@ -137,7 +137,7 @@ namespace ET.Client
                 }
                 else
                 {
-                    GameObject taskTypeItem = UnityEngine.Object.Instantiate(bundleObj);
+                    GameObject taskTypeItem = AssetsReference.Instantiate(bundleObj);
                     CommonViewHelper.SetParent(taskTypeItem, self.UIPointTaskDate);
                     taskTypeItem.transform.localPosition = new Vector3(0f, i * self.Spacing * -1, 0f);
 

@@ -38,11 +38,11 @@ namespace ET.Client
             ResourcesLoaderComponent loader = self.Root().GetComponent<ResourcesLoaderComponent>();
 
             string path = needsAppraisal ? AppraisalTipsPrefabPath : EquipTipsPrefabPath;
-            GameObject selectedPrefab = LoadTipPrefab(loader, path);
+            GameObject selectedPrefab = LoadTipPrefab(loader, path, self);
             GameObject equippedPrefab = selectedPrefab;
             if (selectedPrefab != null && compare && needsAppraisal)
             {
-                equippedPrefab = LoadTipPrefab(loader, EquipTipsPrefabPath);
+                equippedPrefab = LoadTipPrefab(loader, EquipTipsPrefabPath, self);
             }
 
             if (selectedPrefab == null || equippedPrefab == null)
@@ -71,12 +71,11 @@ namespace ET.Client
             self.PositionComparisonTips(args, width, firstHeight, secondHeight);
         }
 
-        private static GameObject LoadTipPrefab(ResourcesLoaderComponent loader, string path)
+        private static GameObject LoadTipPrefab(ResourcesLoaderComponent loader, string path, Entity owner)
         {
-            GameObject prefab = loader.LoadAssetSync<GameObject>(path);
+            GameObject prefab = loader.LoadAssetSync<GameObject>(path, owner);
             if (prefab == null)
             {
-                loader.UnLoadAsset(path);
                 Log.Error($"装备提示预制体加载失败：{path}");
             }
 
@@ -91,7 +90,7 @@ namespace ET.Client
                 return self.CreateEquipTip(parent, prefab, args.BagInfo, args.ItemOperateEnum, args);
             }
 
-            GameObject go = UnityEngine.Object.Instantiate(prefab, parent, false);
+            GameObject go = AssetsReference.Instantiate(prefab, parent, false);
             ES_ItemAppraisalTips tip = self.View.AddChild<ES_ItemAppraisalTips, Transform>(go.transform);
             float height = tip.E_BackImage.rectTransform.sizeDelta.y;
             tip.RefreshInfo(args.BagInfo, args.ItemOperateEnum, args.CurrentHouse);
@@ -101,7 +100,7 @@ namespace ET.Client
         private static (Entity Tip, float Height) CreateEquipTip(this DlgEquipDuiBiTips self, RectTransform parent, GameObject prefab,
         ItemInfo item, ItemOperateEnum operation, ShowItemTips args)
         {
-            GameObject go = UnityEngine.Object.Instantiate(prefab, parent, false);
+            GameObject go = AssetsReference.Instantiate(prefab, parent, false);
             ES_EquipTips tip = self.View.AddChild<ES_EquipTips, Transform>(go.transform);
             float height = tip.E_BackImage.rectTransform.sizeDelta.y;
             tip.RefreshInfo(item, operation, args.CurrentHouse, 0, args.EquipList);

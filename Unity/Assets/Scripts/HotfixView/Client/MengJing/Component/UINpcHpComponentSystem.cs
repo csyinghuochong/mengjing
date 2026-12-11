@@ -42,13 +42,13 @@ namespace ET.Client
 
             long instanceid = self.InstanceId;
             GameObject bundleObject = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<GameObject>(ABPathHelper.GetUGUIPath("Blood/UINpcHp"));
+                    .LoadAssetSync<GameObject>(ABPathHelper.GetUGUIPath("Blood/UINpcHp"), self);
             if (instanceid != self.InstanceId)
             {
                 return;
             }
 
-            self.UINpcName = UnityEngine.Object.Instantiate(bundleObject);
+            self.UINpcName = AssetsReference.Instantiate(bundleObject);
             self.UINpcName.transform.SetParent(self.Root().GetComponent<GlobalComponent>().BloodMonster.transform);
             self.UINpcName.transform.localScale = Vector3.one;
 
@@ -266,8 +266,8 @@ namespace ET.Client
                     Transform tParent = self.GetParent<Unit>().GetComponent<HeroTransformComponent>().GetTranform(effectConfig.SkillParentPosition);
 
                     string path = StringBuilderHelper.GetEffectPathByConfig(effectConfig);
-                    GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
-                    go = UnityEngine.Object.Instantiate(prefab, tParent, true);
+                    GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
+                    go = AssetsReference.Instantiate(prefab, tParent, true);
 
                     go.transform.localPosition = new Vector3(0f, 0f, 0f);
                     self.EffectComTask[type] = go;

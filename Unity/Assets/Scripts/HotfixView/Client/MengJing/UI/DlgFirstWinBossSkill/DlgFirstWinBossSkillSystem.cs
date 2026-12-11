@@ -43,7 +43,7 @@ namespace ET.Client
                 SkillConfig skillConfig = SkillConfigCategory.Instance.Get(skillIds[i]);
                 string str = string.Format("{0}:{1}", skillConfig.SkillName, skillConfig.SkillDescribe);
 
-                GameObject obj = UnityEngine.Object.Instantiate(self.View.E_SkillDescriptionItemTextText.gameObject);
+                GameObject obj = AssetsReference.Instantiate(self.View.E_SkillDescriptionItemTextText.gameObject);
                 obj.SetActive(true);
                 CommonViewHelper.SetParent(obj, self.View.EG_SkillDescriptionListNodeRectTransform.gameObject);
 

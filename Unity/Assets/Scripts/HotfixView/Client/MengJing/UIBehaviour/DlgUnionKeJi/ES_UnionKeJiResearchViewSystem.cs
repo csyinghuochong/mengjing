@@ -76,7 +76,7 @@ namespace ET.Client
 
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             
-            self.E_HeadImgImage.sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, nowUnionKeJiConfig.Icon));
+            self.E_HeadImgImage.BindSprite(resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, nowUnionKeJiConfig.Icon), self));
             Match match = Regex.Match(nowUnionKeJiConfig.EquipSpaceName, @"\d");
             self.E_NameTextText.text = nowUnionKeJiConfig.EquipSpaceName.Substring(0, match.Index);
             self.E_LvTextText.text = string.Format("科技等级：{0}/{1}", nowUnionKeJiConfig.QiangHuaLv.ToString(), UnionKeJiConfigCategory.Instance.UnionQiangHuaList[position].Count);
@@ -93,7 +93,7 @@ namespace ET.Client
                 self.E_NextAttributeTextText.text = "";
             }
 
-            self.E_CostItemIconImage.sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, ItemConfigCategory.Instance.Get(35).Icon));
+            self.E_CostItemIconImage.BindSprite(resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, ItemConfigCategory.Instance.Get(35).Icon), self));
             self.E_CostUnionGoldTextText.text = string.Format("{0}万/{1}万", (nowUnionKeJiConfig.CostUnionGold / 10000f).ToString("0.#"), (self.UnionMyInfo.UnionGold / 10000f).ToString("0.#"));
             // self.E_NeedTimeTextText.text = zstring.Format("研究消耗时间：{0}小时", (unionKeJiConfig.NeedTime / 3600f).ToString("0.##"));
         }

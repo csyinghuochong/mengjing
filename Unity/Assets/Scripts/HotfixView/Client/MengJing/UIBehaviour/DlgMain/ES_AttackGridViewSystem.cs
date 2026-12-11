@@ -64,8 +64,8 @@ namespace ET.Client
             {
                 self.InitEffect = true;
                 GameObject prefab = await self.Root().GetComponent<ResourcesLoaderComponent>()
-                        .LoadAssetAsync<GameObject>(ABPathHelper.GetEffetPath("UIFightHintEffect"));
-                GameObject effect = UnityEngine.Object.Instantiate(prefab);
+                        .LoadAssetAsync<GameObject>(ABPathHelper.GetEffetPath("UIFightHintEffect"), self);
+                GameObject effect = AssetsReference.Instantiate(prefab);
                 effect.GetComponent<UISizeFangDa>().Obj_Img = self.E_Btn_SkillStartButton.gameObject;
                 CommonViewHelper.SetParent(effect, self.EG_FightEffectRectTransform.gameObject);
             }

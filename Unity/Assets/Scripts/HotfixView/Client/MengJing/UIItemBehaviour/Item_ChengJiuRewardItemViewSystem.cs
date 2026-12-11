@@ -40,9 +40,9 @@ namespace ET.Client
 
             self.E_ChengJiuNumText.text = chengJiuRewardConfig.NeedPoint.ToString();
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ChengJiuIcon, chengJiuRewardConfig.Icon.ToString());
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_ChengJiuIconImage.sprite = sp;
+            self.E_ChengJiuIconImage.BindSprite(sp);
 
             self.E_ReceivedButton.gameObject.SetActive(received);
 

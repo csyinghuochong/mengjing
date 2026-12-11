@@ -29,7 +29,7 @@ namespace ET.Client
             int costType = self.StoreSellConfig.SellType;
             ItemConfig itemConfig = ItemConfigCategory.Instance.Get(costType);
             self.E_Image_goldImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon));
+                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon), self);
 
             ItemInfo bagInfo = new ItemInfo();
             bagInfo.ItemNum = storeSellConfig.SellItemNum;
@@ -47,8 +47,8 @@ namespace ET.Client
             
             string qualityiconStr = FunctionUI.BigItemQualiytoPath(itemConfig.ItemQuality);
             string path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconStr);
-            Sprite sp1 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1);
-            self.E_Image_bg.sprite = sp1;
+            Sprite sp1 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path1, self);
+            self.E_Image_bg.BindSprite(sp1);
             
             self.ES_CommonItem.E_ItemQualityImage.gameObject.SetActive(false);
             self.ES_CommonItem.E_ItemNameText.GetComponent<Outline>().effectColor = FunctionUI.QualityReturnColor(itemConfig.ItemQuality);

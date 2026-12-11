@@ -154,8 +154,9 @@ namespace ET.Client
 
         public static void ShowOccIcon(Scene root, GameObject gameObject, int occ)
         {
-            gameObject.GetComponent<Image>().sprite = root.GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, occ.ToString()));
+            // sprite引用跟随Image
+            root.GetComponent<ResourcesLoaderComponent>().SetSprite(gameObject.GetComponent<Image>(),
+                ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, occ.ToString()));
         }
 
         //播放UI音效
@@ -302,12 +303,12 @@ namespace ET.Client
             // 方案一
             if (val)
              {
-                 Material mat = root.GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Material>(ABPathHelper.GetMaterialPath("UI_Hui"));
-                 obj.GetComponent<Image>().material = mat;
+                 // material引用跟随Image
+                 root.GetComponent<ResourcesLoaderComponent>().SetMaterial(obj.GetComponent<Image>(), ABPathHelper.GetMaterialPath("UI_Hui"));
              }
              else
              {
-                 obj.GetComponent<Image>().material = null;
+                 obj.GetComponent<Image>().BindMaterial(null);
              }
             
             // 方案2

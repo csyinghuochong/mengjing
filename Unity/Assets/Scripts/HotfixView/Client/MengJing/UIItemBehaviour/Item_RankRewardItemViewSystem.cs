@@ -30,7 +30,7 @@ namespace ET.Client
             self.LastRewardPlayerId = rankingInfo.UserId;
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             self.E_PlayerIcon.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, rankingInfo.Occ.ToString()));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, rankingInfo.Occ.ToString()), self);
         }
 
         public static async ETTask OnButtonWatch(this Scroll_Item_RankRewardItem self)

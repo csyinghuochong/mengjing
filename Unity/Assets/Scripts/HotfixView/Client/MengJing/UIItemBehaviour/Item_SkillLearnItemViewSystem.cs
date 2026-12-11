@@ -70,12 +70,12 @@ namespace ET.Client
             else
             {
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.SkillIcon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
                 self.E_SkillNameText.gameObject.SetActive(true);
                 self.E_SkillNameText.text = skillConfig.SkillName;
                 self.E_SkillIconImage.gameObject.SetActive(true);
-                self.E_SkillIconImage.sprite = sp;
+                self.E_SkillIconImage.BindSprite(sp);
                 self.E_SkillLvText.gameObject.SetActive(true);
                 self.E_SkillLvText.text = string.Format("{0}{1}", LanguageComponent.Instance.LoadLocalization("等级 "), skillConfig.SkillLv);
             }
@@ -113,7 +113,7 @@ namespace ET.Client
                     if (iconImage != null)
                     {
                         string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, runeConfigs[i].Icon);
-                        iconImage.sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+                        iconImage.BindSprite(resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self));
                         iconImage.gameObject.SetActive(true);
                     }
                 }

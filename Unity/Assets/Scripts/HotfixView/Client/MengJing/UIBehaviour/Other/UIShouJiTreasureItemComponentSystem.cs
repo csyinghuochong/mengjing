@@ -109,7 +109,7 @@ namespace ET.Client
             if (actived)
             {
                 self.ImageQuality.GetComponent<Image>().sprite = resourcesLoaderComponent.LoadAssetSync<Sprite>(
-                    ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, FunctionUI.BigItemQualiytoPath(itemConfig.ItemQuality)));
+                    ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, FunctionUI.BigItemQualiytoPath(itemConfig.ItemQuality)), self);
             }
             
             // 显示红点

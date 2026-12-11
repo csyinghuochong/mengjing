@@ -14,9 +14,9 @@ namespace ET.Client
             
             //放止图标丢失
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, "444");
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.View.E_ImgGengDiIconImage.sprite = sp;
+            self.View.E_ImgGengDiIconImage.BindSprite(sp);
 
             self.OnUpdateUI();
         }

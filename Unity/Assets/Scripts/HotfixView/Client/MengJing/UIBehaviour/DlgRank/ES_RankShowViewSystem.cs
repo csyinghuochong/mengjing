@@ -20,15 +20,15 @@ namespace ET.Client
 
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             self.E_HeadIcomImage1Image.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "1"));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "1"), self);
             self.E_HeadIcomImage2Image.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "2"));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "2"), self);
             self.E_HeadIcomImage3Image.sprite =
-                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "3"));
+                    resourcesLoaderComponent.LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PlayerIcon, "3"), self);
 
             GameObject prefab = self.Root().GetComponent<ResourcesLoaderComponent>()
-                    .LoadAssetSync<GameObject>("Assets/Bundles/UI/Item/Item_RankShowItem");
-            GameObject gameObject = UnityEngine.Object.Instantiate(prefab, self.EG_MyRankShowRectTransform);
+                    .LoadAssetSync<GameObject>("Assets/Bundles/UI/Item/Item_RankShowItem", self);
+            GameObject gameObject = AssetsReference.Instantiate(prefab, self.EG_MyRankShowRectTransform);
             self.MyRankShowItem = self.AddChild<Scroll_Item_RankShowItem>();
             self.MyRankShowItem.BindTrans(gameObject.transform);
             self.EG_MyRankShowRectTransform.gameObject.SetActive(false);

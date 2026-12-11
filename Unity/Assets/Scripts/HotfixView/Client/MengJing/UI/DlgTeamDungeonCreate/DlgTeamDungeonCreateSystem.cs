@@ -32,7 +32,7 @@ namespace ET.Client
                 }
 
                 self.FubenIdList.Add(sceneConfig[i].Id);
-                GameObject item = UnityEngine.Object.Instantiate(self.View.EG_TeamdungeonItemRectTransform.gameObject);
+                GameObject item = AssetsReference.Instantiate(self.View.EG_TeamdungeonItemRectTransform.gameObject);
                 CommonViewHelper.SetParent(item, self.View.EG_TeamdungeonListRectTransform.gameObject);
                 item.SetActive(true);
                 self.ButtonList.Add(item.transform);
@@ -44,9 +44,9 @@ namespace ET.Client
                 rcSon.Get<GameObject>("Lab_Name").GetComponent<Text>().text = sceneConfig[i].Name;
 
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.TiTleIcon, sceneConfig[i].Icon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-                rcSon.Get<GameObject>("Img_Show").GetComponent<Image>().sprite = sp;
+                rcSon.Get<GameObject>("Img_Show").GetComponent<Image>().BindSprite(sp);
 
                 item.GetComponent<Button>().onClick.AddListener(() => { self.OnClickButton(item.transform); });
             }

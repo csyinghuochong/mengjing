@@ -52,15 +52,15 @@ namespace ET.Client
             self.E_Label_ItemNameText.text = itemConfig.ItemName;
             self.E_Label_ItemNameText.color = FunctionUI.QualityReturnColor(itemConfig.ItemQuality);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_Image_ItemIconImage.sprite = sp;
+            self.E_Image_ItemIconImage.BindSprite(sp);
 
             string ItemQuality = FunctionUI.ItemQualiytoPath(itemConfig.ItemQuality);
             string path2 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, ItemQuality);
-            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2);
+            Sprite sp2 = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path2, self);
 
-            self.E_Image_ItemQualityImage.sprite = sp2;
+            self.E_Image_ItemQualityImage.BindSprite(sp2);
         }
     }
 }

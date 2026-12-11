@@ -29,10 +29,10 @@ namespace ET.Client
             {
                 PetSkinConfig petSkinConfig = PetSkinConfigCategory.Instance.Get(rolePetInfo.SkinId);
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petSkinConfig.IconID.ToString());
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
                 self.E_PetBarSetIconImage.gameObject.SetActive(true);
                 self.E_LockImage.gameObject.SetActive(false);
-                self.E_PetBarSetIconImage.sprite = sp;
+                self.E_PetBarSetIconImage.BindSprite(sp);
                 self.E_LvText.text = string.Format("等级:{0}", rolePetInfo.PetLv);
             }
             else
@@ -47,16 +47,16 @@ namespace ET.Client
             {
                 SkillConfig skillConfig = SkillConfigCategory.Instance.Get(appearSkill);
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.SkillIcon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
                 self.E_AppearSkillButton.transform.Find("Back").gameObject.SetActive(false);
                 self.E_AppearSkillButton.transform.Find("mask/Icon").gameObject.SetActive(true);
-                self.E_AppearSkillButton.transform.Find("mask/Icon").GetComponent<Image>().sprite = sp;
+                self.E_AppearSkillButton.transform.Find("mask/Icon").GetComponent<Image>().BindSprite(sp);
             }
             else
             {
                 self.E_AppearSkillButton.transform.Find("Back").gameObject.SetActive(true);
                 self.E_AppearSkillButton.transform.Find("mask/Icon").gameObject.SetActive(false);
-                self.E_AppearSkillButton.transform.Find("mask/Icon").GetComponent<Image>().sprite = null;
+                self.E_AppearSkillButton.transform.Find("mask/Icon").GetComponent<Image>().BindSprite(null);
             }
 
             int activeSkill = petBarInfo.ActiveSkill.Count > 0 ? petBarInfo.ActiveSkill[0] : 0;
@@ -64,16 +64,16 @@ namespace ET.Client
             {
                 SkillConfig skillConfig = SkillConfigCategory.Instance.Get(activeSkill);
                 string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, skillConfig.SkillIcon);
-                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
                 self.E_ActiveSkill_0Button.transform.Find("Back").gameObject.SetActive(false);
                 self.E_ActiveSkill_0Button.transform.Find("mask/Icon").gameObject.SetActive(true);
-                self.E_ActiveSkill_0Button.transform.Find("mask/Icon").GetComponent<Image>().sprite = sp;
+                self.E_ActiveSkill_0Button.transform.Find("mask/Icon").GetComponent<Image>().BindSprite(sp);
             }
             else
             {
                 self.E_ActiveSkill_0Button.transform.Find("Back").gameObject.SetActive(true);
                 self.E_ActiveSkill_0Button.transform.Find("mask/Icon").gameObject.SetActive(false);
-                self.E_ActiveSkill_0Button.transform.Find("mask/Icon").GetComponent<Image>().sprite = null;
+                self.E_ActiveSkill_0Button.transform.Find("mask/Icon").GetComponent<Image>().BindSprite(null);
             }
         }
     }

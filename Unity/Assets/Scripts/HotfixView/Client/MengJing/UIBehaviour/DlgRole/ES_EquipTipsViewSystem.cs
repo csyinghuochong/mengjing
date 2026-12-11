@@ -71,17 +71,17 @@ namespace ET.Client
             // 背部
             string qualityiconLine = FunctionUI.ItemQualityLine(itemConfig.ItemQuality);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconLine);
-            Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
-            self.E_QualityLineImage.sprite = sp;
+            Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
+            self.E_QualityLineImage.BindSprite(sp);
             string qualityiconBack = FunctionUI.ItemQualityBack(itemConfig.ItemQuality);
             path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconBack);
-            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
-            self.E_QualityBgImage.sprite = sp;
+            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
+            self.E_QualityBgImage.BindSprite(sp);
 
             // 道具Icon
             path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
-            self.E_EquipIconImage.sprite = sp;
+            sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
+            self.E_EquipIconImage.BindSprite(sp);
 
             // 道具名字
             self.E_EquipNameText.text = itemConfig.ItemName;
@@ -417,8 +417,8 @@ namespace ET.Client
             icon.SetActive(gemId != 0);
             text.SetActive(gemId != 0);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.OtherIcon, string.Format("Img_hole_{0}", gemHole));
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            icondi.GetComponent<Image>().sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            icondi.GetComponent<Image>().BindSprite(sp);
             
             if (gemId != 0)
             {
@@ -429,9 +429,9 @@ namespace ET.Client
                 text.GetComponent<Text>().color = FunctionUI.QualityReturnColor(itemConfig.ItemQuality);
                 
                 string gemPath = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-                Sprite gemSp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(gemPath);
+                Sprite gemSp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(gemPath, self);
 
-                icon.GetComponent<Image>().sprite = gemSp;
+                icon.GetComponent<Image>().BindSprite(gemSp);
 
                 int equipShiShiGemNum = 0;
                 List<ItemInfo> equipList = self.Root().GetComponent<BagComponentC>().GetItemsByLoc(ItemLocType.ItemLocEquip);

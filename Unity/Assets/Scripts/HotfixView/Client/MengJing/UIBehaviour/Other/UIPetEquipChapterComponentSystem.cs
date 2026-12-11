@@ -62,11 +62,11 @@ namespace ET.Client
             self.GameObject.GetComponent<RectTransform>().sizeDelta = new Vector2(800f, self.Height);
 
             var path = ABPathHelper.GetUGUIPath("Item/Item_MakeItem");
-            var bundleGameObject = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path);
+            var bundleGameObject = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<GameObject>(path, self);
 
             for (int i = 0; i < makeList.Count; i++)
             {
-                GameObject itemSpace = UnityEngine.Object.Instantiate(bundleGameObject, self.ItemNode.transform);
+                GameObject itemSpace = AssetsReference.Instantiate(bundleGameObject, self.ItemNode.transform);
                 itemSpace.SetActive(true);
                 Scroll_Item_MakeItem ui_2 = self.AddChild<Scroll_Item_MakeItem>();
                 ui_2.uiTransform = itemSpace.transform;

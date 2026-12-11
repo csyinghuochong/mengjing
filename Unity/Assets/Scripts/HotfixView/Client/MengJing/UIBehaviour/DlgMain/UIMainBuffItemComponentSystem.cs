@@ -144,9 +144,9 @@ namespace ET.Client
             self.aBAtlasTypes = aBAtlasTypes;
             self.BuffIcon = bufficon;
             string path = ABPathHelper.GetAtlasPath_2(aBAtlasTypes, bufficon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.ImgBufflIcon.GetComponent<Image>().sprite = sp;
+            self.ImgBufflIcon.GetComponent<Image>().BindSprite(sp);
         }
     }
 }

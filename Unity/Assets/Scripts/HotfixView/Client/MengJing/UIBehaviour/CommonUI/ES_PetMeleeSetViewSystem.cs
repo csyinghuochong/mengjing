@@ -61,21 +61,21 @@ namespace ET.Client
             self.MainPetItemList.Add(self.MainPetItem);
             for (int i = 1; i < 6; i++)
             {
-                GameObject go = UnityEngine.Object.Instantiate(self.MainPetItem, self.MainPetItem.transform.parent);
+                GameObject go = AssetsReference.Instantiate(self.MainPetItem, self.MainPetItem.transform.parent);
                 self.MainPetItemList.Add(go);
             }
 
             self.AssistPetItemList.Add(self.AssistPetItem);
             for (int i = 1; i < 12; i++)
             {
-                GameObject go = UnityEngine.Object.Instantiate(self.AssistPetItem, self.AssistPetItem.transform.parent);
+                GameObject go = AssetsReference.Instantiate(self.AssistPetItem, self.AssistPetItem.transform.parent);
                 self.AssistPetItemList.Add(go);
             }
 
             self.MagicItemList.Add(self.MagicItem);
             for (int i = 1; i < 6; i++)
             {
-                GameObject go = UnityEngine.Object.Instantiate(self.MagicItem, self.MagicItem.transform.parent);
+                GameObject go = AssetsReference.Instantiate(self.MagicItem, self.MagicItem.transform.parent);
                 self.MagicItemList.Add(go);
             }
         }
@@ -92,14 +92,14 @@ namespace ET.Client
                     RolePetInfo rolePetInfo = petComponent.GetPetInfoByID(petId);
                     PetSkinConfig petSkinConfig = PetSkinConfigCategory.Instance.Get(rolePetInfo.SkinId);
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petSkinConfig.IconID.ToString());
-                    sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                    sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
                 }
 
                 GameObject go = self.MainPetItemList[i];
                 if (sprite != null)
                 {
                     go.transform.Find("Mask/Icon").gameObject.SetActive(true);
-                    go.transform.Find("Mask/Icon").GetComponent<Image>().sprite = sprite;
+                    go.transform.Find("Mask/Icon").GetComponent<Image>().BindSprite(sprite);
                 }
                 else
                 {
@@ -115,9 +115,9 @@ namespace ET.Client
                     int petTuJianConfigId = self.PetMeleeInfo.AssistPetList[i];
                     PetConfig petTuJianConfig = PetConfigCategory.Instance.Get(petTuJianConfigId);
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petTuJianConfig.HeadIcon.ToString());
-                    Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                    Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
                     go.transform.Find("mask/Icon").gameObject.SetActive(true);
-                    go.transform.Find("mask/Icon").GetComponent<Image>().sprite = sprite;
+                    go.transform.Find("mask/Icon").GetComponent<Image>().BindSprite(sprite);
                 }
                 else
                 {
@@ -134,9 +134,9 @@ namespace ET.Client
                     int magicConfigId = self.PetMeleeInfo.MagicList[i];
                     PetMagicCardConfig petMagicCardConfig = PetMagicCardConfigCategory.Instance.Get(magicConfigId);
                     string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.RoleSkillIcon, petMagicCardConfig.Icon.ToString());
-                    Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+                    Sprite sprite = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
                     icon.gameObject.SetActive(true);
-                    icon.GetComponent<Image>().sprite = sprite;
+                    icon.GetComponent<Image>().BindSprite(sprite);
 
                     icon.GetComponent<EventTrigger>().triggers.Clear();
                     icon.GetComponent<EventTrigger>().RegisterEvent(EventTriggerType.PointerDown,

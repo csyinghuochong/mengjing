@@ -173,8 +173,8 @@ namespace ET.Client
             self.E_Img_ItemIconImage.gameObject.SetActive(true);
             ItemConfig itemconfig = ItemConfigCategory.Instance.Get(bagInfo.ItemID);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemconfig.Icon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
-            self.E_Img_ItemIconImage.sprite = sp;
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
+            self.E_Img_ItemIconImage.BindSprite(sp);
 
             self.E_Text_ItemNameText.text = itemconfig.ItemName;
             self.E_Text_ItemNameText.color = FunctionUI.QualityReturnColor(itemconfig.ItemQuality);

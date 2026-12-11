@@ -69,9 +69,9 @@ namespace ET.Client
             self.RolePetInfo = rolePetInfo;
             PetConfig petConfig = PetConfigCategory.Instance.Get(rolePetInfo.ConfigId);
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.PetHeadIcon, petConfig.HeadIcon);
-            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+            Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-            self.E_ImageIconImage.sprite = sp;
+            self.E_ImageIconImage.BindSprite(sp);
             self.E_ImageFightImage.gameObject.SetActive(fighting);
             self.E_TextLvText.text = string.Format("等级: {0}", rolePetInfo.PetLv);
 

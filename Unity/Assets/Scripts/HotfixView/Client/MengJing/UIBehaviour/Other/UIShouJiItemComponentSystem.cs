@@ -25,14 +25,14 @@ namespace ET.Client
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
 
             string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemconfig.Icon);
-            Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path);
+            Sprite sp = resourcesLoaderComponent.LoadAssetSync<Sprite>(path, self);
 
-            self.Image_ItemIcon.GetComponent<Image>().sprite = sp;
+            self.Image_ItemIcon.GetComponent<Image>().BindSprite(sp);
             string qualityiconStr = FunctionUI.ItemQualiytoPath(itemconfig.ItemQuality);
             string path1 = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemQualityIcon, qualityiconStr);
-            Sprite sp1 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path1);
+            Sprite sp1 = resourcesLoaderComponent.LoadAssetSync<Sprite>(path1, self);
 
-            self.Image_ItemQuality.GetComponent<Image>().sprite = sp1;
+            self.Image_ItemQuality.GetComponent<Image>().BindSprite(sp1);
 
             self.Label_ItemName.GetComponent<Text>().text = itemconfig.ItemName;
             self.Label_ItemName.GetComponent<Text>().color = FunctionUI.QualityReturnColor(itemconfig.ItemQuality);

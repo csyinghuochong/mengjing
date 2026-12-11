@@ -47,7 +47,7 @@ namespace ET.Client
             {
                 MonsterConfig monsterConfig = MonsterConfigCategory.Instance.Get(monsterIds[0]);
                 self.E_IconImage.sprite = self.Root().GetComponent<ResourcesLoaderComponent>()
-                       .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.MonsterIcon, monsterConfig.MonsterHeadIcon)); 
+                       .LoadAssetSync<Sprite>(ABPathHelper.GetAtlasPath_2(ABAtlasTypes.MonsterIcon, monsterConfig.MonsterHeadIcon), self); 
             }
 
             Unit unit = UnitHelper.GetMyUnitFromClientScene(self.Root());

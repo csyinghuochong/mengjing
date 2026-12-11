@@ -39,9 +39,9 @@ namespace ET.Client
 
 			ItemConfig itemConfig = ItemConfigCategory.Instance.Get(storeSellConfig.SellType);
 			string path = ABPathHelper.GetAtlasPath_2(ABAtlasTypes.ItemIcon, itemConfig.Icon);
-			Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path);
+			Sprite sp = self.Root().GetComponent<ResourcesLoaderComponent>().LoadAssetSync<Sprite>(path, self);
 
-			self.E_Image_goldImage.sprite = sp;
+			self.E_Image_goldImage.BindSprite(sp);
 		}
 	}
 }
