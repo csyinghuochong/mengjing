@@ -74,7 +74,7 @@ namespace ET.Client
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             
             // 回收前一个场景零引用的资源（仍被引用的UI等资源不受影响）
-            resourcesLoaderComponent.UnloadUnusedAssets();
+            resourcesLoaderComponent.UnloadUnusedAssets("SceneManager.UnLoadAsset");
             
             Resources.UnloadUnusedAssets();
             GC.Collect();
@@ -116,7 +116,7 @@ namespace ET.Client
             ResourcesLoaderComponent resourcesLoaderComponent = self.Root().GetComponent<ResourcesLoaderComponent>();
             
             // 回收前一个场景零引用的资源（仍被引用的UI等资源不受影响）
-            resourcesLoaderComponent.UnloadUnusedAssets();
+            resourcesLoaderComponent.UnloadUnusedAssets("切换场景");
             
             await Resources.UnloadUnusedAssets();
             GC.Collect();
@@ -128,7 +128,7 @@ namespace ET.Client
             self.Root().GetComponent<GameObjectLoadComponent>().DisposeAll();
 
             // 回收前一个场景零引用的资源（仍被引用的UI等资源不受影响）
-            resourcesLoaderComponent.UnloadUnusedAssets();
+            resourcesLoaderComponent.UnloadUnusedAssets("切换场景");
 
             await Resources.UnloadUnusedAssets();
             GC.Collect();

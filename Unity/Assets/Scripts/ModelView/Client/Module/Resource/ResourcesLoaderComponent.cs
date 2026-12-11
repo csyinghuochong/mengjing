@@ -26,6 +26,11 @@ namespace ET.Client
             };
             Application.lowMemory += self.LowMemoryHandler;
 
+            if (self.Root().SceneType == SceneType.Main)
+            {
+                self.RegisterDebugProviders();
+            }
+
             // 对象池创建时加载预制体（手动引用），对象池销毁时由GameObjectLoadComponent调用UnLoadAsset(path)释放
             EntityRef<ResourcesLoaderComponent> selfRef = self;
             GameObjectPoolHelper.LoadAssetEventHandle = (string location, long _) =>
@@ -38,6 +43,13 @@ namespace ET.Client
         [EntitySystem]
         private static void Destroy(this ResourcesLoaderComponent self)
         {
+            if (self.Root().SceneType == SceneType.Main)
+            {
+                ResourceDebugInfo.SnapshotProvider = null;
+                ResourceDebugInfo.SummaryProvider = null;
+                ResourceDebugInfo.UnloadUnusedAction = null;
+            }
+
             AssetsReference.Unregister(self);
             if (self.LowMemoryHandler != null)
             {
@@ -65,7 +77,7 @@ namespace ET.Client
             if (self.AutoReleaseTimer >= self.AutoReleaseInterval)
             {
                 self.AutoReleaseTimer = 0f;
-                self.ReleaseUnusedEntries(false);
+                self.ReleaseUnusedEntries(false, null);
             }
 
             // 3. Resources.UnloadUnusedAssets
@@ -807,7 +819,7 @@ namespace ET.Client
         public static void OnLowMemory(this ResourcesLoaderComponent self)
         {
             Log.Warning("Low memory reported...");
-            self.ForceUnloadUnusedAssets(true);
+            self.ForceUnloadUnusedAssets(true, "低内存");
         }
 
         /// <summary>
@@ -887,19 +899,20 @@ namespace ET.Client
         /// 回收零引用资源：立即检查所有持有者和绑定，释放所有零引用资源（不等过期），再卸载无用的资源包。
         /// 场景切换时调用。
         /// </summary>
-        public static void UnloadUnusedAssets(this ResourcesLoaderComponent self)
+        /// <param name="reason">卸载原因，显示在资源调试面板上</param>
+        public static void UnloadUnusedAssets(this ResourcesLoaderComponent self, string reason = "回收零引用")
         {
             self.Scanning = false;
             self.ScanStep(int.MaxValue);
-            self.ReleaseUnusedEntries(true);
+            self.ReleaseUnusedEntries(true, reason);
         }
 
         /// <summary>
         /// 强制回收：回收零引用资源，并在下一帧调用Resources.UnloadUnusedAssets。
         /// </summary>
-        public static void ForceUnloadUnusedAssets(this ResourcesLoaderComponent self, bool performGCCollect)
+        public static void ForceUnloadUnusedAssets(this ResourcesLoaderComponent self, bool performGCCollect, string reason = "强制回收")
         {
-            self.UnloadUnusedAssets();
+            self.UnloadUnusedAssets(reason);
             self.ForceUnloadUnusedAssets = true;
             if (performGCCollect)
             {
@@ -914,6 +927,11 @@ namespace ET.Client
         {
             foreach (AssetEntry entry in self.Assets.Values)
             {
+                if (entry.Asset != null)
+                {
+                    ResourceDebugInfo.RecordUnload(entry.Location, entry.TypeName, "全部卸载");
+                }
+
                 DestroySubSprites(entry);
                 if (entry.Handle is { IsValid: true })
                 {
@@ -948,6 +966,51 @@ namespace ET.Client
         #endregion
 
         #region 调试
+
+        /// <summary>
+        /// 给资源调试面板(ResourceDebugOverlay)提供数据。
+        /// </summary>
+        private static void RegisterDebugProviders(this ResourcesLoaderComponent self)
+        {
+            EntityRef<ResourcesLoaderComponent> selfRef = self;
+            ResourceDebugInfo.SnapshotProvider = list =>
+            {
+                ResourcesLoaderComponent loader = selfRef;
+                if (loader == null)
+                {
+                    return;
+                }
+
+                foreach (AssetEntry entry in loader.Assets.Values)
+                {
+                    list.Add(new ResourceDebugItem
+                    {
+                        Location = entry.Location,
+                        TypeName = entry.TypeName ?? string.Empty,
+                        RefCount = entry.RefCount,
+                        ManualRefCount = entry.ManualRefCount,
+                        LoadTime = entry.LoadTime,
+                        LastUseTime = entry.LastUseTime,
+                        Loading = entry.Asset == null,
+                    });
+                }
+            };
+            ResourceDebugInfo.SummaryProvider = () =>
+            {
+                ResourcesLoaderComponent loader = selfRef;
+                return loader == null ? "资源组件已销毁" : loader.GetDebugInfo();
+            };
+            ResourceDebugInfo.UnloadUnusedAction = () =>
+            {
+                ResourcesLoaderComponent loader = selfRef;
+                loader?.UnloadUnusedAssets("面板手动回收");
+            };
+
+            if (ResourceDebugInfo.Enabled || ResourceDebugInfo.ShowToggleButton)
+            {
+                ResourceDebugOverlay.Ensure();
+            }
+        }
 
         /// <summary>
         /// 当前缓存的资源数量 / 零引用资源数量 / 持有者数量 / 绑定数量
@@ -1097,10 +1160,14 @@ namespace ET.Client
             {
                 entry.Asset = asset;
                 entry.AssetInstanceId = entry.Asset.GetInstanceID();
+                entry.LoadTime = Time.realtimeSinceStartup;
+                entry.TypeName = handle is SubAssetsHandle ? "SubAssets" : asset.GetType().Name;
                 self.AssetsByInstanceId[entry.AssetInstanceId] = entry;
+                ResourceDebugInfo.RecordLoad(entry.Location, entry.TypeName, "成功");
                 return true;
             }
 
+            ResourceDebugInfo.RecordLoad(entry.Location, string.Empty, "失败");
             Log.Error($"资源加载失败: {entry.Location} {handle?.LastError}");
             self.Assets.Remove(entry.Location);
             if (handle is { IsValid: true })
@@ -1320,7 +1387,7 @@ namespace ET.Client
         /// <summary>
         /// 释放零引用资源。ignoreExpire为false时只释放过期的，并按Capacity限制缓存数量。
         /// </summary>
-        private static void ReleaseUnusedEntries(this ResourcesLoaderComponent self, bool ignoreExpire)
+        private static void ReleaseUnusedEntries(this ResourcesLoaderComponent self, bool ignoreExpire, string reason)
         {
             float now = Time.realtimeSinceStartup;
             List<AssetEntry> unused = self.CachedEntries;
@@ -1343,7 +1410,7 @@ namespace ET.Client
             {
                 foreach (AssetEntry entry in unused)
                 {
-                    self.ReleaseEntry(entry);
+                    self.ReleaseEntry(entry, reason);
                     released++;
                 }
             }
@@ -1356,7 +1423,7 @@ namespace ET.Client
                     AssetEntry entry = unused[i];
                     if (i < overCapacity || now - entry.LastUseTime >= self.ExpireTime)
                     {
-                        self.ReleaseEntry(entry);
+                        self.ReleaseEntry(entry, i < overCapacity ? "超出缓存容量" : "过期释放");
                         released++;
                     }
                 }
@@ -1371,8 +1438,9 @@ namespace ET.Client
             }
         }
 
-        private static void ReleaseEntry(this ResourcesLoaderComponent self, AssetEntry entry)
+        private static void ReleaseEntry(this ResourcesLoaderComponent self, AssetEntry entry, string reason)
         {
+            ResourceDebugInfo.RecordUnload(entry.Location, entry.TypeName, reason);
             self.Assets.Remove(entry.Location);
             if (entry.AssetInstanceId != 0
                 && self.AssetsByInstanceId.TryGetValue(entry.AssetInstanceId, out AssetEntry current)
@@ -1498,6 +1566,10 @@ namespace ET.Client
         public int RefCount;
         public int ManualRefCount;
         public float LastUseTime;
+        /// <summary>加载完成时间（调试面板用）</summary>
+        public float LoadTime;
+        /// <summary>资源类型名（调试面板用）</summary>
+        public string TypeName;
         /// <summary>图集子图缓存（SpriteAtlas.GetSprite的克隆 / 纹理子资源），随条目释放</summary>
         public Dictionary<string, Sprite> SubSprites;
     }
