@@ -1620,7 +1620,7 @@ namespace ET.Server
                 if (value >= 1200)
                 {
                     //超出算法
-                    pro = 0.8f + ((value-1200) / 600.0f);
+                    pro = 0.8f + ((value-1200) / 750.0f);
                 }
                 else {
                     //低出算法
@@ -1633,7 +1633,7 @@ namespace ET.Server
                 if (value >= 2400)
                 {
                     //超出算法
-                    pro = 0.8f + ((value - 2400) / 1200.0f);
+                    pro = 0.8f + ((value - 2400) / 1500.0f);
                 }
                 else
                 {
