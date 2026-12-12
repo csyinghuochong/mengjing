@@ -89,11 +89,87 @@ namespace ET.Client
 
         public static void ShowWindow(this DlgDungeonMap self, Entity contextData = null)
         {
+            self.PlayOpenCloud();
             self.ShowGuide().Coroutine();
+        }
+
+        /// <summary>
+        /// 打开界面时的开云效果：EG_OpenClound 下第一张云往左移、第二张云往右移，同时淡出
+        /// </summary>
+        private static void PlayOpenCloud(this DlgDungeonMap self)
+        {
+            RectTransform cloudRoot = self.View.EG_OpenCloundRectTransform;
+            if (cloudRoot == null || cloudRoot.childCount < 2)
+            {
+                return;
+            }
+
+            if (self.CloudStartPositions == null)
+            {
+                self.CloudStartPositions = new Vector2[cloudRoot.childCount];
+                for (int i = 0; i < cloudRoot.childCount; i++)
+                {
+                    RectTransform child = cloudRoot.GetChild(i) as RectTransform;
+                    self.CloudStartPositions[i] = child.anchoredPosition;
+                }
+            }
+
+            cloudRoot.gameObject.SetActive(true);
+
+            int finished = 0;
+            for (int i = 0; i < 2; i++)
+            {
+                RectTransform child = cloudRoot.GetChild(i) as RectTransform;
+                child.DOKill();
+                child.anchoredPosition = self.CloudStartPositions[i];
+
+                Image image = child.GetComponent<Image>();
+                if (image != null)
+                {
+                    image.DOKill();
+                    Color color = image.color;
+                    color.a = 1f;
+                    image.color = color;
+                    image.DOFade(0f, self.CloudDuration).SetEase(Ease.InQuad);
+                }
+
+                // 第一张往左，第二张往右
+                float dir = i == 0 ? -1f : 1f;
+                child.DOAnchorPosX(self.CloudStartPositions[i].x + dir * self.CloudMoveDistance, self.CloudDuration)
+                        .SetEase(Ease.InOutQuad)
+                        .onComplete = () =>
+                {
+                    if (++finished >= 2)
+                    {
+                        cloudRoot.gameObject.SetActive(false);
+                    }
+                };
+            }
+        }
+
+        private static void KillOpenCloud(this DlgDungeonMap self)
+        {
+            RectTransform cloudRoot = self.View.EG_OpenCloundRectTransform;
+            if (cloudRoot == null)
+            {
+                return;
+            }
+
+            for (int i = 0; i < cloudRoot.childCount; i++)
+            {
+                Transform child = cloudRoot.GetChild(i);
+                child.DOKill();
+                Image image = child.GetComponent<Image>();
+                if (image != null)
+                {
+                    image.DOKill();
+                }
+            }
         }
 
         public static void BeforeUnload(this DlgDungeonMap self)
         {
+            self.KillOpenCloud();
             self.View.EG_MapPanelRectTransform.DOKill();
             self.Root().GetComponent<TimerComponent>().Remove(ref self.Timer);
             self.Root().GetComponent<UIComponent>().ShowWindow(WindowID.WindowID_Main);

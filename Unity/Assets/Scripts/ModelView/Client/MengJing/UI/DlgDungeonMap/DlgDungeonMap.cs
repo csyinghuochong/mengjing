@@ -14,6 +14,9 @@ namespace ET.Client
         public int OriginalIndex;
         public Vector3 OriginalScale;
         public Vector2 OriginalAnchoredPosition;
+        public Vector2[] CloudStartPositions;
+        public float CloudDuration = 1.5f; // 开云动画时长
+        public float CloudMoveDistance = 1600f; // 云层左右移动距离
         public int Difficulty;
         public int ChapterId;
         public int LevelId { get; set; }
