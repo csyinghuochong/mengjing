@@ -90,8 +90,226 @@ namespace ET.Client
         public static void ShowWindow(this DlgDungeonMap self, Entity contextData = null)
         {
             self.PlayOpenCloud();
+            self.StartMoveCloud();
             self.ShowGuide().Coroutine();
         }
+
+        #region 飘云
+
+        /// <summary>
+        /// EG_CloundSetMove 下的云作为模板，随机生成云朝一个方向飘
+        /// </summary>
+        private static void StartMoveCloud(this DlgDungeonMap self)
+        {
+            RectTransform root = self.View.EG_CloundSetMoveRectTransform;
+            if (root == null)
+            {
+                return;
+            }
+
+            if (self.MoveCloudTemplates == null)
+            {
+                self.MoveCloudTemplates = new List<RectTransform>();
+                for (int i = 0; i < root.childCount; i++)
+                {
+                    RectTransform child = root.GetChild(i) as RectTransform;
+                    if (child.GetComponent<Image>() == null)
+                    {
+                        continue;
+                    }
+
+                    child.gameObject.SetActive(false);
+                    self.MoveCloudTemplates.Add(child);
+                }
+            }
+
+            if (self.MoveCloudTemplates.Count == 0)
+            {
+                return;
+            }
+
+            // 重新打开时清掉上一次的云
+            for (int i = self.MoveCloudActives.Count - 1; i >= 0; i--)
+            {
+                self.RecycleMoveCloud(self.MoveCloudActives[i]);
+            }
+
+            // 先在屏幕内随机铺几朵，避免刚打开时空荡荡
+            for (int i = 0; i < self.MoveCloudPrewarmCount; i++)
+            {
+                self.SpawnMoveCloud(true);
+            }
+
+            self.MoveCloudVersion++;
+            self.MoveCloudLoop(self.MoveCloudVersion).Coroutine();
+        }
+
+        private static async ETTask MoveCloudLoop(this DlgDungeonMap self, int version)
+        {
+            long instanceId = self.InstanceId;
+            TimerComponent timerComponent = self.Root().GetComponent<TimerComponent>();
+            while (true)
+            {
+                await timerComponent.WaitAsync(RandomHelper.RandomNumber(self.MoveCloudMinInterval, self.MoveCloudMaxInterval));
+                if (instanceId != self.InstanceId || version != self.MoveCloudVersion)
+                {
+                    return;
+                }
+
+                if (self.View.uiTransform == null || !self.View.uiTransform.gameObject.activeInHierarchy)
+                {
+                    continue;
+                }
+
+                self.SpawnMoveCloud(false);
+            }
+        }
+
+        private static void SpawnMoveCloud(this DlgDungeonMap self, bool prewarm)
+        {
+            if (self.MoveCloudActives.Count >= self.MoveCloudMaxCount)
+            {
+                return;
+            }
+
+            RectTransform root = self.View.EG_CloundSetMoveRectTransform;
+            Rect area = self.View.EG_MapPanelRectTransform.rect;
+            RectTransform template = self.MoveCloudTemplates[RandomHelper.RandomNumber(0, self.MoveCloudTemplates.Count)];
+
+            RectTransform cloud;
+            if (self.MoveCloudPool.Count > 0)
+            {
+                cloud = self.MoveCloudPool[self.MoveCloudPool.Count - 1];
+                self.MoveCloudPool.RemoveAt(self.MoveCloudPool.Count - 1);
+            }
+            else
+            {
+                cloud = UnityEngine.Object.Instantiate(template.gameObject, root).transform as RectTransform;
+            }
+
+            Image templateImage = template.GetComponent<Image>();
+            Image image = cloud.GetComponent<Image>();
+            image.sprite = templateImage.sprite;
+            image.raycastTarget = false;
+            cloud.sizeDelta = template.sizeDelta;
+            cloud.anchorMin = template.anchorMin;
+            cloud.anchorMax = template.anchorMax;
+            cloud.pivot = template.pivot;
+
+            // depth 0~1：越大表示越近，云越大、越不透明、飘得越快，形成层次感
+            float depth = RandomHelper.RandFloat01();
+            float scale = template.localScale.y * Mathf.Lerp(0.6f, 1.25f, depth);
+            float flip = RandomHelper.RandomBool() ? 1f : -1f;
+            cloud.localScale = new Vector3(scale * flip, scale, 1f);
+
+            float alpha = Mathf.Lerp(0.45f, 0.95f, depth);
+            float speed = Mathf.Lerp(self.MoveCloudMinSpeed, self.MoveCloudMaxSpeed, depth) * RandomHelper.RandomNumberFloat(0.85f, 1.15f);
+
+            float halfWidth = area.width * 0.5f;
+            float halfHeight = area.height * 0.5f;
+            float cloudHalfWidth = cloud.sizeDelta.x * scale * 0.5f;
+            float dir = self.MoveCloudDirection >= 0 ? 1f : -1f;
+
+            float endX = dir * (halfWidth + cloudHalfWidth);
+            float startX = prewarm ? RandomHelper.RandomNumberFloat(-halfWidth, halfWidth) : -endX;
+            float y = self.GetMoveCloudY(halfHeight * 0.85f);
+            float duration = Mathf.Abs(endX - startX) / speed;
+
+            cloud.anchoredPosition = new Vector2(startX, y);
+            cloud.gameObject.SetActive(true);
+
+            // 远（小）的在后面，近（大）的在前面
+            self.MoveCloudActives.Add(cloud);
+            self.MoveCloudActives.Sort((a, b) => a.localScale.y.CompareTo(b.localScale.y));
+            for (int i = 0; i < self.MoveCloudActives.Count; i++)
+            {
+                self.MoveCloudActives[i].SetAsLastSibling();
+            }
+
+            // 水平匀速飘动
+            cloud.DOAnchorPosX(endX, duration).SetEase(Ease.Linear).onComplete = () => { self.RecycleMoveCloud(cloud); };
+            // 上下缓慢起伏
+            float floatHeight = RandomHelper.RandomNumberFloat(8f, 20f);
+            cloud.DOAnchorPosY(y + floatHeight, RandomHelper.RandomNumberFloat(3f, 5f)).SetEase(Ease.InOutSine).SetLoops(-1, LoopType.Yoyo);
+
+            // 淡入 / 淡出
+            Color color = image.color;
+            color.a = prewarm ? alpha : 0f;
+            image.color = color;
+            if (!prewarm)
+            {
+                image.DOFade(alpha, Mathf.Min(3f, duration * 0.3f)).SetEase(Ease.OutSine);
+            }
+
+            float fadeOutTime = Mathf.Min(3f, duration * 0.3f);
+            image.DOFade(0f, fadeOutTime).SetDelay(duration - fadeOutTime).SetEase(Ease.InSine);
+        }
+
+        /// <summary>
+        /// 把高度分成若干条航道，优先选当前云最少的航道，避免云都挤在上半或下半
+        /// </summary>
+        private static float GetMoveCloudY(this DlgDungeonMap self, float halfRange)
+        {
+            int laneCount = Mathf.Max(1, self.MoveCloudLaneCount);
+            float laneHeight = halfRange * 2f / laneCount;
+
+            int[] counts = new int[laneCount];
+            foreach (RectTransform active in self.MoveCloudActives)
+            {
+                int lane = Mathf.FloorToInt((active.anchoredPosition.y + halfRange) / laneHeight);
+                if (lane >= 0 && lane < laneCount)
+                {
+                    counts[lane]++;
+                }
+            }
+
+            int min = int.MaxValue;
+            for (int i = 0; i < laneCount; i++)
+            {
+                min = Mathf.Min(min, counts[i]);
+            }
+
+            List<int> candidates = new();
+            for (int i = 0; i < laneCount; i++)
+            {
+                if (counts[i] == min)
+                {
+                    candidates.Add(i);
+                }
+            }
+
+            int selectLane = candidates[RandomHelper.RandomNumber(0, candidates.Count)];
+            float laneBottom = -halfRange + selectLane * laneHeight;
+            return RandomHelper.RandomNumberFloat(laneBottom, laneBottom + laneHeight);
+        }
+
+        private static void RecycleMoveCloud(this DlgDungeonMap self, RectTransform cloud)
+        {
+            if (cloud == null)
+            {
+                return;
+            }
+
+            cloud.DOKill();
+            cloud.GetComponent<Image>().DOKill();
+            cloud.gameObject.SetActive(false);
+            self.MoveCloudActives.Remove(cloud);
+            if (!self.MoveCloudPool.Contains(cloud))
+            {
+                self.MoveCloudPool.Add(cloud);
+            }
+        }
+
+        private static void StopMoveCloud(this DlgDungeonMap self)
+        {
+            self.MoveCloudVersion++;
+            for (int i = self.MoveCloudActives.Count - 1; i >= 0; i--)
+            {
+                self.RecycleMoveCloud(self.MoveCloudActives[i]);
+            }
+        }
+
+        #endregion
 
         /// <summary>
         /// 打开界面时的开云效果：EG_OpenClound 下第一张云往左移、第二张云往右移，同时淡出
@@ -170,6 +388,7 @@ namespace ET.Client
         public static void BeforeUnload(this DlgDungeonMap self)
         {
             self.KillOpenCloud();
+            self.StopMoveCloud();
             self.View.EG_MapPanelRectTransform.DOKill();
             self.Root().GetComponent<TimerComponent>().Remove(ref self.Timer);
             self.Root().GetComponent<UIComponent>().ShowWindow(WindowID.WindowID_Main);
