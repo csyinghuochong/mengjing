@@ -58,6 +58,23 @@ namespace ET.Client
      		}
      	}
 
+		public UnityEngine.RectTransform EG_OpenCloundRectTransform
+     	{
+     		get
+     		{
+     			if (this.uiTransform == null)
+     			{
+     				Log.Error("uiTransform is null.");
+     				return null;
+     			}
+     			if( this.m_EG_OpenCloundRectTransform == null )
+     			{
+		    		this.m_EG_OpenCloundRectTransform = UIFindHelper.FindDeepChild<UnityEngine.RectTransform>(this.uiTransform.gameObject,"EG_MapPanel/EG_OpenClound");
+     			}
+     			return this.m_EG_OpenCloundRectTransform;
+     		}
+     	}
+
 		public UnityEngine.UI.Button E_CloseButton
      	{
      		get
@@ -692,6 +709,7 @@ namespace ET.Client
 			this.m_EG_MapPanelRectTransform = null;
 			this.m_E_MapPanelDiButtonButton = null;
 			this.m_E_MapPanelDiButtonImage = null;
+			this.m_EG_OpenCloundRectTransform = null;
 			this.m_E_CloseButton = null;
 			this.m_E_CloseImage = null;
 			this.m_EG_LevelPanelRectTransform = null;
@@ -735,6 +753,7 @@ namespace ET.Client
 		private UnityEngine.RectTransform m_EG_MapPanelRectTransform = null;
 		private UnityEngine.UI.Button m_E_MapPanelDiButtonButton = null;
 		private UnityEngine.UI.Image m_E_MapPanelDiButtonImage = null;
+		private UnityEngine.RectTransform m_EG_OpenCloundRectTransform = null;
 		private UnityEngine.UI.Button m_E_CloseButton = null;
 		private UnityEngine.UI.Image m_E_CloseImage = null;
 		private UnityEngine.RectTransform m_EG_LevelPanelRectTransform = null;

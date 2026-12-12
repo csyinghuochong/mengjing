@@ -12,6 +12,8 @@ namespace ET.Client
         public GameObject[] MapGameObjects;
         public GameObject CurrentMap;
         public int OriginalIndex;
+        public Vector3 OriginalScale;
+        public Vector2 OriginalAnchoredPosition;
         public int Difficulty;
         public int ChapterId;
         public int LevelId { get; set; }

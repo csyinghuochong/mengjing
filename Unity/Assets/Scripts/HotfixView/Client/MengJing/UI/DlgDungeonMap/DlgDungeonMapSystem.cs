@@ -270,6 +270,11 @@ namespace ET.Client
             self.OriginalIndex = self.CurrentMap.transform.GetSiblingIndex();
             RectTransform rectTransform = self.View.EG_MapPanelRectTransform;
             RectTransform buttonRectTransform = self.CurrentMap.GetComponent<RectTransform>();
+            // 记录地图原始缩放和位置，返回时还原（各地图在预制体里的缩放不一定相同，不能写死）
+            self.OriginalScale = buttonRectTransform.localScale;
+            // 地图上的浮动动画每帧会写 anchoredPosition，换父节点后会把地图拉到错误位置，放大期间先停掉
+            self.SetMapFloatAnim(self.CurrentMap, false);
+            self.OriginalAnchoredPosition = buttonRectTransform.anchoredPosition;
 
             DungeonSectionConfig dungeonSectionConfig = DungeonSectionConfigCategory.Instance.Get(chapterId);
             
@@ -474,6 +479,15 @@ namespace ET.Client
             //self.View.E_SelectImage.GetComponent<RectTransform>().localPosition = position;
         }
 
+        private static void SetMapFloatAnim(this DlgDungeonMap self, GameObject map, bool enable)
+        {
+            DoTweeningMove move = map.GetComponent<DoTweeningMove>();
+            if (move != null)
+            {
+                move.enabled = enable;
+            }
+        }
+
         public static void ReEnlarge(this DlgDungeonMap self)
         {
             RectTransform rectTransform = self.View.EG_MapPanelRectTransform;
@@ -484,8 +498,11 @@ namespace ET.Client
             self.View.EG_LevelPanelRectTransform.gameObject.SetActive(false);
             self.View.E_CloseButton.gameObject.SetActive(true);
             self.View.EG_MapPanelRectTransform.gameObject.SetActive(true);
-            self.CurrentMap.transform.SetParent(self.View.EG_MapPanelRectTransform);
-            self.CurrentMap.transform.localScale = Vector3.one * 0.32f;
+            self.CurrentMap.transform.SetParent(self.View.EG_MapPanelRectTransform, false);
+            RectTransform mapRectTransform = self.CurrentMap.GetComponent<RectTransform>();
+            mapRectTransform.localScale = self.OriginalScale;
+            mapRectTransform.anchoredPosition = self.OriginalAnchoredPosition;
+            self.SetMapFloatAnim(self.CurrentMap, true);
             self.CurrentMap.transform.SetSiblingIndex(self.OriginalIndex);
             self.SetTitle(true);
             self.CurrentMap.transform.Find("Levels").gameObject.SetActive(false);
