@@ -95,6 +95,7 @@ namespace ET
             ShakeCameraType = (ShakeCameraType)_buf.ReadInt();
             ShakeStart = _buf.ReadDouble();
             ShakeDuration = _buf.ReadDouble();
+            GrassCutTime = _buf.ReadDouble();
 
             PostInit();
         }
@@ -474,12 +475,18 @@ namespace ET
         /// </summary>
         public double ShakeDuration;
 
+        /// <summary>
+        /// 割草特效触发时间(秒,相对技能开始;空或0不触发)
+        /// </summary>
+        public double GrassCutTime;
+
 
         public const int __ID__ = -844226349;
         public override int GetTypeId() => __ID__;
 
         public  void ResolveRef()
         {
+            
             
             
             
@@ -633,6 +640,7 @@ namespace ET
             + "ShakeCameraType:" + ShakeCameraType + ","
             + "ShakeStart:" + ShakeStart + ","
             + "ShakeDuration:" + ShakeDuration + ","
+            + "GrassCutTime:" + GrassCutTime + ","
             + "}";
         }
 

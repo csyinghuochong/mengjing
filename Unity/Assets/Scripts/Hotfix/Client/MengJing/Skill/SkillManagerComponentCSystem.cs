@@ -153,7 +153,13 @@ namespace ET.Client
                     self.Skills.RemoveAt(i);
                     continue;
                 }
-                
+
+                if (skill.GrassCutTime > 0 && nowTime >= skill.GrassCutTime)
+                {
+                    skill.GrassCutTime = 0;
+                    PublishGrassCut(skill);
+                }
+
                 aaiHandler.OnUpdate(skill);
             }
 
@@ -484,9 +490,60 @@ namespace ET.Client
                 //skillHandler.OnInit(skillcmd.SkillInfos[i], unit);
                 SkillHandlerC aaiHandler = SkillDispatcherComponentC.Instance.Get(skillHandler.SkillConf.GameObjectName);
                 aaiHandler.OnInit(skillHandler, unit);
+
+                skillHandler.GrassCutTime = GetGrassCutTime(unit, skillConfig1, skillcmd.SkillInfos[i]);
             }
 
             self.AddSkillTimer();
+        }
+
+        /// <summary>
+        /// 割草特效触发时间：只给主角，时间 = 技能开始 + SkillConfig.GrassCutTime（秒）。
+        /// GrassCutTime 为空或 0 表示该技能不割草；返回 0 表示不触发。
+        /// </summary>
+        private static long GetGrassCutTime(Unit unit, SkillConfig skillConfig, SkillInfo skillInfo)
+        {
+            if (unit == null || !unit.MainHero || skillConfig.GrassCutTime <= 0)
+            {
+                return 0;
+            }
+
+            // 割草范围沿用技能伤害范围
+            if (skillConfig.DamgeRange == null || skillConfig.DamgeRange.Length == 0 || skillConfig.DamgeRange[0] <= 0)
+            {
+                return 0;
+            }
+
+            long cutTime = skillInfo.SkillBeginTime + (long)(1000 * skillConfig.GrassCutTime);
+
+            // 进场景时同步过来的旧技能不再补播
+            if (TimeHelper.ServerNow() - cutTime > 1000)
+            {
+                return 0;
+            }
+
+            return cutTime > 0 ? cutTime : 1;
+        }
+
+        private static void PublishGrassCut(SkillC skill)
+        {
+            Unit unit = skill.TheUnitFrom;
+            SkillInfo skillInfo = skill.SkillInfo;
+            if (unit == null || skillInfo == null)
+            {
+                return;
+            }
+
+            double[] range = skill.SkillConf.DamgeRange;
+            EventSystem.Instance.Publish(skill.Root(), new SkillGrassCut()
+            {
+                Unit = unit,
+                RangeType = skill.SkillConf.DamgeRangeType,
+                Range0 = (float)range[0],
+                Range1 = range.Length > 1 ? (float)range[1] : 0f,
+                Position = new float3(skillInfo.PosX, skillInfo.PosY, skillInfo.PosZ),
+                Angle = skillInfo.TargetAngle,
+            });
         }
 
         public static void InterruptSkill(this SkillManagerComponentC self, int skillId)

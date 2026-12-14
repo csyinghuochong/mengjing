@@ -335,6 +335,17 @@ namespace ET.Client
         public Unit Unit;
     }
 
+    //割草飞溅（主角技能命中时刻，按伤害范围在草上喷草叶）
+    public struct SkillGrassCut
+    {
+        public Unit Unit;
+        public int RangeType;   //SkillConfig.DamgeRangeType
+        public float Range0;    //DamgeRange[0]
+        public float Range1;    //DamgeRange[1]
+        public float3 Position; //技能目标点
+        public float Angle;     //技能朝向(度)
+    }
+
     //技能预警
     public struct SkillYuJing
     {

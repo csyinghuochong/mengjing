@@ -17,6 +17,11 @@ namespace ET.Client
         public bool IsExcuteHurt { get; set; }
         public long SkillExcuteHurtTime { get; set; }
         
+        /// <summary>
+        /// 割草特效触发时间（伤害判定时刻），0 表示不触发或已触发
+        /// </summary>
+        public long GrassCutTime { get; set; }
+
         public long SkillShakeCameraTime { get; set; }
         public bool IsCanShakeCamera { get; set; }
 
