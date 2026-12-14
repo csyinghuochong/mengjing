@@ -185049,102 +185049,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010001,
+    "Id": 1005,
     "SkillName": "卫士防御",
     "SkillLv": 0,
-    "NextSkillID": 1010002,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 24,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 0,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      90109072,
-      90109140
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 1,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 1010002,
-    "SkillName": "卫士防御",
-    "SkillLv": 1,
-    "NextSkillID": 1010003,
+    "NextSkillID": 1006,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -185233,10 +185141,102 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010003,
+    "Id": 1006,
+    "SkillName": "卫士防御",
+    "SkillLv": 1,
+    "NextSkillID": 1007,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 24,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 0,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      90109073,
+      90109140
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      0
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 1,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1007,
     "SkillName": "卫士防御",
     "SkillLv": 2,
-    "NextSkillID": 1010004,
+    "NextSkillID": 1008,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -185325,10 +185325,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010004,
+    "Id": 1008,
     "SkillName": "卫士防御",
     "SkillLv": 3,
-    "NextSkillID": 1010005,
+    "NextSkillID": 1009,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -185417,10 +185417,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010005,
+    "Id": 1009,
     "SkillName": "卫士防御",
     "SkillLv": 4,
-    "NextSkillID": 1010006,
+    "NextSkillID": 1010,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -185509,7 +185509,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010006,
+    "Id": 1010,
     "SkillName": "卫士防御",
     "SkillLv": 5,
     "NextSkillID": 0,
@@ -185601,10 +185601,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010011,
+    "Id": 1011,
     "SkillName": "守护之盾",
     "SkillLv": 0,
-    "NextSkillID": 1010012,
+    "NextSkillID": 1012,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -185693,10 +185693,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010012,
+    "Id": 1012,
     "SkillName": "守护之盾",
     "SkillLv": 1,
-    "NextSkillID": 1010013,
+    "NextSkillID": 1013,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -185785,10 +185785,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010013,
+    "Id": 1013,
     "SkillName": "守护之盾",
     "SkillLv": 2,
-    "NextSkillID": 1010014,
+    "NextSkillID": 1014,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -185877,10 +185877,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010014,
+    "Id": 1014,
     "SkillName": "守护之盾",
     "SkillLv": 3,
-    "NextSkillID": 1010015,
+    "NextSkillID": 1015,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -185969,10 +185969,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010015,
+    "Id": 1015,
     "SkillName": "守护之盾",
     "SkillLv": 4,
-    "NextSkillID": 1010016,
+    "NextSkillID": 1016,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -186061,7 +186061,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010016,
+    "Id": 1016,
     "SkillName": "守护之盾",
     "SkillLv": 5,
     "NextSkillID": 0,
@@ -186153,10 +186153,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010021,
+    "Id": 1017,
     "SkillName": "炎龙咆哮",
     "SkillLv": 0,
-    "NextSkillID": 1010022,
+    "NextSkillID": 1018,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -186244,10 +186244,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010022,
+    "Id": 1018,
     "SkillName": "炎龙咆哮",
     "SkillLv": 1,
-    "NextSkillID": 1010023,
+    "NextSkillID": 1019,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -186335,10 +186335,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010023,
+    "Id": 1019,
     "SkillName": "炎龙咆哮",
     "SkillLv": 2,
-    "NextSkillID": 1010024,
+    "NextSkillID": 1020,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -186426,10 +186426,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010024,
+    "Id": 1020,
     "SkillName": "炎龙咆哮",
     "SkillLv": 3,
-    "NextSkillID": 1010025,
+    "NextSkillID": 1021,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -186517,10 +186517,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010025,
+    "Id": 1021,
     "SkillName": "炎龙咆哮",
     "SkillLv": 4,
-    "NextSkillID": 1010026,
+    "NextSkillID": 1022,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -186608,7 +186608,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010026,
+    "Id": 1022,
     "SkillName": "炎龙咆哮",
     "SkillLv": 5,
     "NextSkillID": 0,
@@ -186699,2200 +186699,2210 @@
     "GrassCutTime": 0
   },
   {
+    "Id": 1023,
+    "SkillName": "盾牌冲击",
+    "SkillLv": 0,
+    "NextSkillID": 1024,
+    "WeaponType": 0,
+    "LearnRoseLv": 30,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 2.25,
+    "MonsterActDamge": 0,
+    "DamgeValue": 750,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 12,
+    "DamgeRangeType": 1,
+    "DamgeRange": [
+      3
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 2,
+    "SkillZhishiTargetType": 2,
+    "SkillRangeSize": 3,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.25,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 8,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109006
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_3",
+    "SkillMusic": "",
+    "SkillHitEffectID": 1000101,
+    "SkillEffectID": [
+      80200221
+    ],
+    "GameObjectName": "Skill_ComTargetMove_RangDamge_1",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1024,
+    "SkillName": "盾牌冲击",
+    "SkillLv": 1,
+    "NextSkillID": 1025,
+    "WeaponType": 0,
+    "LearnRoseLv": 30,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 2.25,
+    "MonsterActDamge": 0,
+    "DamgeValue": 750,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 12,
+    "DamgeRangeType": 1,
+    "DamgeRange": [
+      3
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 2,
+    "SkillZhishiTargetType": 2,
+    "SkillRangeSize": 3,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.25,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 8,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109006
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_3",
+    "SkillMusic": "",
+    "SkillHitEffectID": 1000101,
+    "SkillEffectID": [
+      80200221
+    ],
+    "GameObjectName": "Skill_ComTargetMove_RangDamge_1",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1025,
+    "SkillName": "盾牌冲击",
+    "SkillLv": 2,
+    "NextSkillID": 1026,
+    "WeaponType": 0,
+    "LearnRoseLv": 30,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 2.5,
+    "MonsterActDamge": 0,
+    "DamgeValue": 1500,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 12,
+    "DamgeRangeType": 1,
+    "DamgeRange": [
+      3
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 2,
+    "SkillZhishiTargetType": 2,
+    "SkillRangeSize": 3,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.25,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 8,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109006
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_3",
+    "SkillMusic": "",
+    "SkillHitEffectID": 1000101,
+    "SkillEffectID": [
+      80200221
+    ],
+    "GameObjectName": "Skill_ComTargetMove_RangDamge_1",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1026,
+    "SkillName": "盾牌冲击",
+    "SkillLv": 3,
+    "NextSkillID": 1027,
+    "WeaponType": 0,
+    "LearnRoseLv": 30,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 2.75,
+    "MonsterActDamge": 0,
+    "DamgeValue": 2500,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 12,
+    "DamgeRangeType": 1,
+    "DamgeRange": [
+      3
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 2,
+    "SkillZhishiTargetType": 2,
+    "SkillRangeSize": 3,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.25,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 8,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109006
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_3",
+    "SkillMusic": "",
+    "SkillHitEffectID": 1000101,
+    "SkillEffectID": [
+      80200221
+    ],
+    "GameObjectName": "Skill_ComTargetMove_RangDamge_1",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1027,
+    "SkillName": "盾牌冲击",
+    "SkillLv": 4,
+    "NextSkillID": 1028,
+    "WeaponType": 0,
+    "LearnRoseLv": 30,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 3,
+    "MonsterActDamge": 0,
+    "DamgeValue": 3500,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 12,
+    "DamgeRangeType": 1,
+    "DamgeRange": [
+      3
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 2,
+    "SkillZhishiTargetType": 2,
+    "SkillRangeSize": 3,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.25,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 8,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109006
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_3",
+    "SkillMusic": "",
+    "SkillHitEffectID": 1000101,
+    "SkillEffectID": [
+      80200221
+    ],
+    "GameObjectName": "Skill_ComTargetMove_RangDamge_1",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1028,
+    "SkillName": "盾牌冲击",
+    "SkillLv": 5,
+    "NextSkillID": 0,
+    "WeaponType": 0,
+    "LearnRoseLv": 30,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 3.25,
+    "MonsterActDamge": 0,
+    "DamgeValue": 4500,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 12,
+    "DamgeRangeType": 1,
+    "DamgeRange": [
+      3
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 2,
+    "SkillZhishiTargetType": 2,
+    "SkillRangeSize": 3,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.25,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 8,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109006
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_3",
+    "SkillMusic": "",
+    "SkillHitEffectID": 1000101,
+    "SkillEffectID": [
+      80200221
+    ],
+    "GameObjectName": "Skill_ComTargetMove_RangDamge_1",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010001,
+    "SkillName": "幻影降临",
+    "SkillLv": 0,
+    "NextSkillID": 1010002,
+    "WeaponType": 0,
+    "LearnRoseLv": 35,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 36,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 1.5,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0.5,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.25,
+    "SkillLiveTime": 3000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      80200225
+    ],
+    "GameObjectName": "Skill_Com_Summon_2",
+    "GameObjectParameter": "90000901;0;1;1;0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8;0,0,0,0,0;90000901",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010002,
+    "SkillName": "幻影降临",
+    "SkillLv": 1,
+    "NextSkillID": 1010003,
+    "WeaponType": 0,
+    "LearnRoseLv": 35,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 36,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 1.5,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0.5,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.25,
+    "SkillLiveTime": 3000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      80200225
+    ],
+    "GameObjectName": "Skill_Com_Summon_2",
+    "GameObjectParameter": "90000901;0;1;1;0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8;0,0,0,0,0;90000901",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010003,
+    "SkillName": "幻影降临",
+    "SkillLv": 2,
+    "NextSkillID": 1010004,
+    "WeaponType": 0,
+    "LearnRoseLv": 35,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 36,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 1.5,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0.5,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.25,
+    "SkillLiveTime": 3000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      80200225
+    ],
+    "GameObjectName": "Skill_Com_Summon_2",
+    "GameObjectParameter": "90000901;0;1;1;0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9;0,0,0,0,0;90000901",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010004,
+    "SkillName": "幻影降临",
+    "SkillLv": 3,
+    "NextSkillID": 1010005,
+    "WeaponType": 0,
+    "LearnRoseLv": 35,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 36,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 1.5,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0.5,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.25,
+    "SkillLiveTime": 3000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      80200225
+    ],
+    "GameObjectName": "Skill_Com_Summon_2",
+    "GameObjectParameter": "90000901;0;1;1;1,1,1,1,1,1,1,1,1;0,0,0,0,0;90000901",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010005,
+    "SkillName": "幻影降临",
+    "SkillLv": 4,
+    "NextSkillID": 1010006,
+    "WeaponType": 0,
+    "LearnRoseLv": 35,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 36,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 1.5,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0.5,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.25,
+    "SkillLiveTime": 3000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      80200225
+    ],
+    "GameObjectName": "Skill_Com_Summon_2",
+    "GameObjectParameter": "90000901;0;1;1;1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1;0,0,0,0,0;90000901",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010006,
+    "SkillName": "幻影降临",
+    "SkillLv": 5,
+    "NextSkillID": 0,
+    "WeaponType": 0,
+    "LearnRoseLv": 35,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 36,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 1.5,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0.5,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.25,
+    "SkillLiveTime": 3000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      80200225
+    ],
+    "GameObjectName": "Skill_Com_Summon_2",
+    "GameObjectParameter": "90000901;0;1;1;1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2;0,0,0,0,0;90000901",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010011,
+    "SkillName": "冰霜之击",
+    "SkillLv": 0,
+    "NextSkillID": 1010012,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 3,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 2.25,
+    "MonsterActDamge": 0,
+    "DamgeValue": 750,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 12,
+    "DamgeRangeType": 3,
+    "DamgeRange": [
+      4.5,
+      30
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 3,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 1.5,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.3,
+    "SkillLiveTime": 1900,
+    "SkillDelayTime": 0.4,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109001
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_2",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      80200226
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010012,
+    "SkillName": "冰霜之击",
+    "SkillLv": 1,
+    "NextSkillID": 1010013,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 3,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 2.25,
+    "MonsterActDamge": 0,
+    "DamgeValue": 750,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 12,
+    "DamgeRangeType": 3,
+    "DamgeRange": [
+      4.5,
+      30
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 3,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 1.5,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.3,
+    "SkillLiveTime": 1900,
+    "SkillDelayTime": 0.4,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109001
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_2",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      80200226
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010013,
+    "SkillName": "冰霜之击",
+    "SkillLv": 2,
+    "NextSkillID": 1010014,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 3,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 2.5,
+    "MonsterActDamge": 0,
+    "DamgeValue": 1500,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 12,
+    "DamgeRangeType": 3,
+    "DamgeRange": [
+      4.5,
+      30
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 3,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 1.5,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.3,
+    "SkillLiveTime": 1900,
+    "SkillDelayTime": 0.4,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109001
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_2",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      80200226
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010014,
+    "SkillName": "冰霜之击",
+    "SkillLv": 3,
+    "NextSkillID": 1010015,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 3,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 2.75,
+    "MonsterActDamge": 0,
+    "DamgeValue": 2500,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 12,
+    "DamgeRangeType": 3,
+    "DamgeRange": [
+      4.5,
+      30
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 3,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 1.5,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.3,
+    "SkillLiveTime": 1900,
+    "SkillDelayTime": 0.4,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109001
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_2",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      80200226
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010015,
+    "SkillName": "冰霜之击",
+    "SkillLv": 4,
+    "NextSkillID": 1010016,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 3,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 3,
+    "MonsterActDamge": 0,
+    "DamgeValue": 3500,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 12,
+    "DamgeRangeType": 3,
+    "DamgeRange": [
+      4.5,
+      30
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 3,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 1.5,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.3,
+    "SkillLiveTime": 1900,
+    "SkillDelayTime": 0.4,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109001
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_2",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      80200226
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010016,
+    "SkillName": "冰霜之击",
+    "SkillLv": 5,
+    "NextSkillID": 0,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 3,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 3.25,
+    "MonsterActDamge": 0,
+    "DamgeValue": 4500,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 12,
+    "DamgeRangeType": 3,
+    "DamgeRange": [
+      4.5,
+      30
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 3,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 1.5,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0.3,
+    "SkillLiveTime": 1900,
+    "SkillDelayTime": 0.4,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109001
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_2",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      80200226
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010021,
+    "SkillName": "冰霜护盾",
+    "SkillLv": 0,
+    "NextSkillID": 1010022,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 24,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 0,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      90109086,
+      90109147,
+      90109154
+    ],
+    "BuffID": [],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      0
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 1,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010022,
+    "SkillName": "冰霜护盾",
+    "SkillLv": 1,
+    "NextSkillID": 1010023,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 24,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 0,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      90109086,
+      90109147,
+      90109154
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      0
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 1,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010023,
+    "SkillName": "冰霜护盾",
+    "SkillLv": 2,
+    "NextSkillID": 1010024,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 24,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 0,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      90109086,
+      90109148,
+      90109154
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      0
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 1,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010024,
+    "SkillName": "冰霜护盾",
+    "SkillLv": 3,
+    "NextSkillID": 1010025,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 24,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 0,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      90109086,
+      90109149,
+      90109154
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      0
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 1,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010025,
+    "SkillName": "冰霜护盾",
+    "SkillLv": 4,
+    "NextSkillID": 1010026,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 24,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 0,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      90109086,
+      90109150,
+      90109154
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      0
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 1,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1010026,
+    "SkillName": "冰霜护盾",
+    "SkillLv": 5,
+    "NextSkillID": 0,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 24,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 0,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      90109086,
+      90109151,
+      90109154
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      0
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 1,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
     "Id": 1010031,
-    "SkillName": "盾牌冲击",
-    "SkillLv": 0,
-    "NextSkillID": 1010032,
-    "WeaponType": 0,
-    "LearnRoseLv": 30,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 2.25,
-    "MonsterActDamge": 0,
-    "DamgeValue": 750,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 12,
-    "DamgeRangeType": 1,
-    "DamgeRange": [
-      3
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 2,
-    "SkillZhishiTargetType": 2,
-    "SkillRangeSize": 3,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.25,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 8,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      90109006
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_3",
-    "SkillMusic": "",
-    "SkillHitEffectID": 1000101,
-    "SkillEffectID": [
-      80200221
-    ],
-    "GameObjectName": "Skill_ComTargetMove_RangDamge_1",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 1010032,
-    "SkillName": "盾牌冲击",
-    "SkillLv": 1,
-    "NextSkillID": 1010033,
-    "WeaponType": 0,
-    "LearnRoseLv": 30,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 2.25,
-    "MonsterActDamge": 0,
-    "DamgeValue": 750,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 12,
-    "DamgeRangeType": 1,
-    "DamgeRange": [
-      3
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 2,
-    "SkillZhishiTargetType": 2,
-    "SkillRangeSize": 3,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.25,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 8,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      90109006
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_3",
-    "SkillMusic": "",
-    "SkillHitEffectID": 1000101,
-    "SkillEffectID": [
-      80200221
-    ],
-    "GameObjectName": "Skill_ComTargetMove_RangDamge_1",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 1010033,
-    "SkillName": "盾牌冲击",
-    "SkillLv": 2,
-    "NextSkillID": 1010034,
-    "WeaponType": 0,
-    "LearnRoseLv": 30,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 2.5,
-    "MonsterActDamge": 0,
-    "DamgeValue": 1500,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 12,
-    "DamgeRangeType": 1,
-    "DamgeRange": [
-      3
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 2,
-    "SkillZhishiTargetType": 2,
-    "SkillRangeSize": 3,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.25,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 8,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      90109006
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_3",
-    "SkillMusic": "",
-    "SkillHitEffectID": 1000101,
-    "SkillEffectID": [
-      80200221
-    ],
-    "GameObjectName": "Skill_ComTargetMove_RangDamge_1",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 1010034,
-    "SkillName": "盾牌冲击",
-    "SkillLv": 3,
-    "NextSkillID": 1010035,
-    "WeaponType": 0,
-    "LearnRoseLv": 30,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 2.75,
-    "MonsterActDamge": 0,
-    "DamgeValue": 2500,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 12,
-    "DamgeRangeType": 1,
-    "DamgeRange": [
-      3
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 2,
-    "SkillZhishiTargetType": 2,
-    "SkillRangeSize": 3,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.25,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 8,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      90109006
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_3",
-    "SkillMusic": "",
-    "SkillHitEffectID": 1000101,
-    "SkillEffectID": [
-      80200221
-    ],
-    "GameObjectName": "Skill_ComTargetMove_RangDamge_1",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 1010035,
-    "SkillName": "盾牌冲击",
-    "SkillLv": 4,
-    "NextSkillID": 1010036,
-    "WeaponType": 0,
-    "LearnRoseLv": 30,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 3,
-    "MonsterActDamge": 0,
-    "DamgeValue": 3500,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 12,
-    "DamgeRangeType": 1,
-    "DamgeRange": [
-      3
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 2,
-    "SkillZhishiTargetType": 2,
-    "SkillRangeSize": 3,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.25,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 8,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      90109006
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_3",
-    "SkillMusic": "",
-    "SkillHitEffectID": 1000101,
-    "SkillEffectID": [
-      80200221
-    ],
-    "GameObjectName": "Skill_ComTargetMove_RangDamge_1",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 1010036,
-    "SkillName": "盾牌冲击",
-    "SkillLv": 5,
-    "NextSkillID": 0,
-    "WeaponType": 0,
-    "LearnRoseLv": 30,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 3.25,
-    "MonsterActDamge": 0,
-    "DamgeValue": 4500,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 12,
-    "DamgeRangeType": 1,
-    "DamgeRange": [
-      3
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 2,
-    "SkillZhishiTargetType": 2,
-    "SkillRangeSize": 3,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.25,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 8,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      90109006
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_3",
-    "SkillMusic": "",
-    "SkillHitEffectID": 1000101,
-    "SkillEffectID": [
-      80200221
-    ],
-    "GameObjectName": "Skill_ComTargetMove_RangDamge_1",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 61192501,
-    "SkillName": "幻影降临",
-    "SkillLv": 0,
-    "NextSkillID": 61192502,
-    "WeaponType": 0,
-    "LearnRoseLv": 35,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 36,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0.5,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.25,
-    "SkillLiveTime": 3000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Com_Summon_2",
-    "GameObjectParameter": "90000901;1;1;1;0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8;0,0,0,0,0;90000901",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 61192502,
-    "SkillName": "幻影降临",
-    "SkillLv": 1,
-    "NextSkillID": 61192503,
-    "WeaponType": 0,
-    "LearnRoseLv": 35,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 36,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0.5,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.25,
-    "SkillLiveTime": 3000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Com_Summon_2",
-    "GameObjectParameter": "90000901;1;1;1;0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8;0,0,0,0,0;90000901",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 61192503,
-    "SkillName": "幻影降临",
-    "SkillLv": 2,
-    "NextSkillID": 61192504,
-    "WeaponType": 0,
-    "LearnRoseLv": 35,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 36,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0.5,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.25,
-    "SkillLiveTime": 3000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Com_Summon_2",
-    "GameObjectParameter": "90000901;1;1;1;0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9;0,0,0,0,0;90000901",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 61192504,
-    "SkillName": "幻影降临",
-    "SkillLv": 3,
-    "NextSkillID": 61192505,
-    "WeaponType": 0,
-    "LearnRoseLv": 35,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 36,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0.5,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.25,
-    "SkillLiveTime": 3000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Com_Summon_2",
-    "GameObjectParameter": "90000901;1;1;1;1,1,1,1,1,1,1,1,1;0,0,0,0,0;90000901",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 61192505,
-    "SkillName": "幻影降临",
-    "SkillLv": 4,
-    "NextSkillID": 61192506,
-    "WeaponType": 0,
-    "LearnRoseLv": 35,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 36,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0.5,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.25,
-    "SkillLiveTime": 3000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Com_Summon_2",
-    "GameObjectParameter": "90000901;1;1;1;1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1;0,0,0,0,0;90000901",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 61192506,
-    "SkillName": "幻影降临",
-    "SkillLv": 5,
-    "NextSkillID": 0,
-    "WeaponType": 0,
-    "LearnRoseLv": 35,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 36,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0.5,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.25,
-    "SkillLiveTime": 3000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Com_Summon_2",
-    "GameObjectParameter": "90000901;1;1;1;1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2;0,0,0,0,0;90000901",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192101,
-    "SkillName": "冰霜之击",
-    "SkillLv": 0,
-    "NextSkillID": 62192102,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 3,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 2.25,
-    "MonsterActDamge": 0,
-    "DamgeValue": 750,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 12,
-    "DamgeRangeType": 2,
-    "DamgeRange": [
-      3,
-      6
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 2,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      90109001
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_2",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192102,
-    "SkillName": "冰霜之击",
-    "SkillLv": 1,
-    "NextSkillID": 62192103,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 3,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 2.25,
-    "MonsterActDamge": 0,
-    "DamgeValue": 750,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 12,
-    "DamgeRangeType": 2,
-    "DamgeRange": [
-      3,
-      6
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 2,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      90109001
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_2",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192103,
-    "SkillName": "冰霜之击",
-    "SkillLv": 2,
-    "NextSkillID": 62192104,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 3,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 2.5,
-    "MonsterActDamge": 0,
-    "DamgeValue": 1500,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 12,
-    "DamgeRangeType": 2,
-    "DamgeRange": [
-      3,
-      6
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 2,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      90109001
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_2",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192104,
-    "SkillName": "冰霜之击",
-    "SkillLv": 3,
-    "NextSkillID": 62192105,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 3,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 2.75,
-    "MonsterActDamge": 0,
-    "DamgeValue": 2500,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 12,
-    "DamgeRangeType": 2,
-    "DamgeRange": [
-      3,
-      6
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 2,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      90109001
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_2",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192105,
-    "SkillName": "冰霜之击",
-    "SkillLv": 4,
-    "NextSkillID": 62192106,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 3,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 3,
-    "MonsterActDamge": 0,
-    "DamgeValue": 3500,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 12,
-    "DamgeRangeType": 2,
-    "DamgeRange": [
-      3,
-      6
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 2,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      90109001
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_2",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192106,
-    "SkillName": "冰霜之击",
-    "SkillLv": 5,
-    "NextSkillID": 0,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 3,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 3.25,
-    "MonsterActDamge": 0,
-    "DamgeValue": 4500,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 12,
-    "DamgeRangeType": 2,
-    "DamgeRange": [
-      3,
-      6
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 2,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      90109001
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_2",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192201,
-    "SkillName": "冰霜护盾",
-    "SkillLv": 0,
-    "NextSkillID": 62192202,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 24,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 0,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      90109086
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 1,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192202,
-    "SkillName": "冰霜护盾",
-    "SkillLv": 1,
-    "NextSkillID": 62192203,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 24,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 0,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      90109086
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 1,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192203,
-    "SkillName": "冰霜护盾",
-    "SkillLv": 2,
-    "NextSkillID": 62192204,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 24,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 0,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      90109087
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 1,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192204,
-    "SkillName": "冰霜护盾",
-    "SkillLv": 3,
-    "NextSkillID": 62192205,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 24,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 0,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      90109088
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 1,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192205,
-    "SkillName": "冰霜护盾",
-    "SkillLv": 4,
-    "NextSkillID": 62192206,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 24,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 0,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      90109089
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 1,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192206,
-    "SkillName": "冰霜护盾",
-    "SkillLv": 5,
-    "NextSkillID": 0,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 24,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 0,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      90109090
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 1,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 62192301,
     "SkillName": "冰封之地",
     "SkillLv": 0,
-    "NextSkillID": 62192302,
+    "NextSkillID": 1010032,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -188950,7 +188960,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200228
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -188981,10 +188991,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192302,
+    "Id": 1010032,
     "SkillName": "冰封之地",
     "SkillLv": 1,
-    "NextSkillID": 62192303,
+    "NextSkillID": 1010033,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -189042,7 +189052,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200228
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -189073,10 +189083,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192303,
+    "Id": 1010033,
     "SkillName": "冰封之地",
     "SkillLv": 2,
-    "NextSkillID": 62192304,
+    "NextSkillID": 1010034,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -189134,7 +189144,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200228
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -189165,10 +189175,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192304,
+    "Id": 1010034,
     "SkillName": "冰封之地",
     "SkillLv": 3,
-    "NextSkillID": 62192305,
+    "NextSkillID": 1010035,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -189226,7 +189236,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200228
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -189257,10 +189267,10 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192305,
+    "Id": 1010035,
     "SkillName": "冰封之地",
     "SkillLv": 4,
-    "NextSkillID": 62192306,
+    "NextSkillID": 1010036,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -189318,7 +189328,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200228
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -189349,7 +189359,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192306,
+    "Id": 1010036,
     "SkillName": "冰封之地",
     "SkillLv": 5,
     "NextSkillID": 0,
@@ -189410,7 +189420,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200228
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -189501,7 +189511,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200229
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -189592,7 +189602,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200229
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -189683,7 +189693,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200229
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -189774,7 +189784,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200229
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -189865,7 +189875,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200229
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -189956,7 +189966,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200229
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -190047,7 +190057,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200230
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "90000902;1;1;2;0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8;0,0,0,0,0;90000902",
@@ -190138,7 +190148,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200230
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "90000902;1;1;2;0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8;0,0,0,0,0;90000902",
@@ -190229,7 +190239,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200230
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "90000902;1;1;2;0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9;0,0,0,0,0;90000902",
@@ -190320,7 +190330,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200230
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "90000902;1;1;2;1,1,1,1,1,1,1,1,1;0,0,0,0,0;90000902",
@@ -190411,7 +190421,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200230
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "90000902;1;1;2;1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1;0,0,0,0,0;90000902",
@@ -190502,7 +190512,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200230
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "90000902;1;1;2;1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2;0,0,0,0,0;90000902",
@@ -192323,97 +192333,6 @@
     "SkillHitEffectID": 0,
     "SkillEffectID": [
       80200224
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 61194101,
-    "SkillName": "卫士防御·护盾爆裂",
-    "SkillLv": 1,
-    "NextSkillID": 0,
-    "WeaponType": 0,
-    "LearnRoseLv": 1,
-    "CostSPValue": 0,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 2.25,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 1,
-    "IfSkillCD": 0,
-    "SkillCD": 0,
-    "DamgeRangeType": 1,
-    "DamgeRange": [
-      3
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0.4,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      90109145
-    ],
-    "BuffID": [
-      90109001
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      80200223
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -195086,6 +195005,189 @@
     "EndSkillId": 0,
     "BuffToSkill": "0",
     "SkillDamgeAddValue": "0",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 61194502,
+    "SkillName": "冰霜护盾·破盾清理",
+    "SkillLv": 1,
+    "NextSkillID": 0,
+    "WeaponType": 0,
+    "LearnRoseLv": 1,
+    "CostSPValue": 0,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 1,
+    "IfSkillCD": 0,
+    "SkillCD": 0,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 0,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0,
+    "SkillLiveTime": 200,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      90109152
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      0
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 61194507,
+    "SkillName": "冰霜护盾·寒霜反击",
+    "SkillLv": 1,
+    "NextSkillID": 0,
+    "WeaponType": 0,
+    "LearnRoseLv": 1,
+    "CostSPValue": 0,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 2,
+    "PassiveSkillType": [
+      3
+    ],
+    "PassiveSkillPro": [
+      1
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 1,
+    "IfSkillCD": 0,
+    "SkillCD": 0,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 7,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 0,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0,
+    "SkillLiveTime": 200,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109081,
+      90109153
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      0
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
     "MaxAttackNumber": 0,
     "ShakeCameraType": 0,
     "ShakeStart": 0,

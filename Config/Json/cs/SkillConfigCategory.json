@@ -189189,105 +189189,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010001,
+    "Id": 1005,
     "SkillName": "卫士防御",
     "SkillLv": 0,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010002,
-    "WeaponType": 0,
-    "LearnRoseLv": 20,
-    "CostSPValue": 5,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 0,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 24,
-    "DamgeRangeType": 0,
-    "DamgeRange": [
-      0
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 0,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0,
-    "SkillLiveTime": 1000,
-    "SkillDelayTime": 0,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      90109072,
-      90109140
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      0
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "SkillDescribe": "立即给自己施加一个护盾持续30秒,护盾可以抵消自身受到的攻击伤害,护盾值为20%自身最大生命,护盾存在时受到所有伤害降低18%,当护盾值为0时护盾消失,如果护盾被攻击破坏,将对附近单位造成225%伤害,并使其眩晕1秒",
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 1,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 1010002,
-    "SkillName": "卫士防御",
-    "SkillLv": 1,
-    "SkillIcon": "1110001",
-    "NextSkillID": 1010003,
+    "NextSkillID": 1006,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -189377,11 +189283,105 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010003,
+    "Id": 1006,
+    "SkillName": "卫士防御",
+    "SkillLv": 1,
+    "SkillIcon": "1110001",
+    "NextSkillID": 1007,
+    "WeaponType": 0,
+    "LearnRoseLv": 20,
+    "CostSPValue": 5,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 0,
+    "IfSkillCD": 0,
+    "SkillCD": 24,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 0,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0,
+    "SkillLiveTime": 1000,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      90109073,
+      90109140
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "Skill_1",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      0
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "SkillDescribe": "立即给自己施加一个护盾持续30秒,护盾可以抵消自身受到的攻击伤害,护盾值为20%自身最大生命,护盾存在时受到所有伤害降低18%,当护盾值为0时护盾消失,如果护盾被攻击破坏,将对附近单位造成225%伤害,并使其眩晕1秒",
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 1,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 1007,
     "SkillName": "卫士防御",
     "SkillLv": 2,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010004,
+    "NextSkillID": 1008,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -189471,11 +189471,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010004,
+    "Id": 1008,
     "SkillName": "卫士防御",
     "SkillLv": 3,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010005,
+    "NextSkillID": 1009,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -189565,11 +189565,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010005,
+    "Id": 1009,
     "SkillName": "卫士防御",
     "SkillLv": 4,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010006,
+    "NextSkillID": 1010,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -189659,7 +189659,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010006,
+    "Id": 1010,
     "SkillName": "卫士防御",
     "SkillLv": 5,
     "SkillIcon": "1110001",
@@ -189753,11 +189753,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010011,
+    "Id": 1011,
     "SkillName": "守护之盾",
     "SkillLv": 0,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010012,
+    "NextSkillID": 1012,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -189847,11 +189847,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010012,
+    "Id": 1012,
     "SkillName": "守护之盾",
     "SkillLv": 1,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010013,
+    "NextSkillID": 1013,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -189941,11 +189941,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010013,
+    "Id": 1013,
     "SkillName": "守护之盾",
     "SkillLv": 2,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010014,
+    "NextSkillID": 1014,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -190035,11 +190035,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010014,
+    "Id": 1014,
     "SkillName": "守护之盾",
     "SkillLv": 3,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010015,
+    "NextSkillID": 1015,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -190129,11 +190129,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010015,
+    "Id": 1015,
     "SkillName": "守护之盾",
     "SkillLv": 4,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010016,
+    "NextSkillID": 1016,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -190223,7 +190223,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010016,
+    "Id": 1016,
     "SkillName": "守护之盾",
     "SkillLv": 5,
     "SkillIcon": "1110001",
@@ -190317,11 +190317,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010021,
+    "Id": 1017,
     "SkillName": "炎龙咆哮",
     "SkillLv": 0,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010022,
+    "NextSkillID": 1018,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -190410,11 +190410,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010022,
+    "Id": 1018,
     "SkillName": "炎龙咆哮",
     "SkillLv": 1,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010023,
+    "NextSkillID": 1019,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -190503,11 +190503,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010023,
+    "Id": 1019,
     "SkillName": "炎龙咆哮",
     "SkillLv": 2,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010024,
+    "NextSkillID": 1020,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -190596,11 +190596,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010024,
+    "Id": 1020,
     "SkillName": "炎龙咆哮",
     "SkillLv": 3,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010025,
+    "NextSkillID": 1021,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -190689,11 +190689,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010025,
+    "Id": 1021,
     "SkillName": "炎龙咆哮",
     "SkillLv": 4,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010026,
+    "NextSkillID": 1022,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -190782,7 +190782,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010026,
+    "Id": 1022,
     "SkillName": "炎龙咆哮",
     "SkillLv": 5,
     "SkillIcon": "1110001",
@@ -190875,11 +190875,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010031,
+    "Id": 1023,
     "SkillName": "盾牌冲击",
     "SkillLv": 0,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010032,
+    "NextSkillID": 1024,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -190968,11 +190968,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010032,
+    "Id": 1024,
     "SkillName": "盾牌冲击",
     "SkillLv": 1,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010033,
+    "NextSkillID": 1025,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -191061,11 +191061,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010033,
+    "Id": 1025,
     "SkillName": "盾牌冲击",
     "SkillLv": 2,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010034,
+    "NextSkillID": 1026,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -191154,11 +191154,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010034,
+    "Id": 1026,
     "SkillName": "盾牌冲击",
     "SkillLv": 3,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010035,
+    "NextSkillID": 1027,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -191247,11 +191247,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010035,
+    "Id": 1027,
     "SkillName": "盾牌冲击",
     "SkillLv": 4,
     "SkillIcon": "1110001",
-    "NextSkillID": 1010036,
+    "NextSkillID": 1028,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -191340,7 +191340,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 1010036,
+    "Id": 1028,
     "SkillName": "盾牌冲击",
     "SkillLv": 5,
     "SkillIcon": "1110001",
@@ -191433,11 +191433,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 61192501,
+    "Id": 1010001,
     "SkillName": "幻影降临",
     "SkillLv": 0,
     "SkillIcon": "1110001",
-    "NextSkillID": 61192502,
+    "NextSkillID": 1010002,
     "WeaponType": 0,
     "LearnRoseLv": 35,
     "CostSPValue": 5,
@@ -191494,10 +191494,10 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200225
     ],
     "GameObjectName": "Skill_Com_Summon_2",
-    "GameObjectParameter": "90000901;1;1;1;0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8;0,0,0,0,0;90000901",
+    "GameObjectParameter": "90000901;0;1;1;0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8;0,0,0,0,0;90000901",
     "ComObjParameter": "0",
     "IsShow": 0,
     "SkillDescribe": "召唤一个自己的分身协助自己进行战斗,分身继承基础技能和80%属性，持续12秒。",
@@ -191526,11 +191526,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 61192502,
+    "Id": 1010002,
     "SkillName": "幻影降临",
     "SkillLv": 1,
     "SkillIcon": "1110001",
-    "NextSkillID": 61192503,
+    "NextSkillID": 1010003,
     "WeaponType": 0,
     "LearnRoseLv": 35,
     "CostSPValue": 5,
@@ -191587,10 +191587,10 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200225
     ],
     "GameObjectName": "Skill_Com_Summon_2",
-    "GameObjectParameter": "90000901;1;1;1;0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8;0,0,0,0,0;90000901",
+    "GameObjectParameter": "90000901;0;1;1;0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8;0,0,0,0,0;90000901",
     "ComObjParameter": "0",
     "IsShow": 0,
     "SkillDescribe": "召唤一个自己的分身协助自己进行战斗,分身继承基础技能和80%属性，持续12秒。",
@@ -191619,11 +191619,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 61192503,
+    "Id": 1010003,
     "SkillName": "幻影降临",
     "SkillLv": 2,
     "SkillIcon": "1110001",
-    "NextSkillID": 61192504,
+    "NextSkillID": 1010004,
     "WeaponType": 0,
     "LearnRoseLv": 35,
     "CostSPValue": 5,
@@ -191680,10 +191680,10 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200225
     ],
     "GameObjectName": "Skill_Com_Summon_2",
-    "GameObjectParameter": "90000901;1;1;1;0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9;0,0,0,0,0;90000901",
+    "GameObjectParameter": "90000901;0;1;1;0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9;0,0,0,0,0;90000901",
     "ComObjParameter": "0",
     "IsShow": 0,
     "SkillDescribe": "召唤一个自己的分身协助自己进行战斗,分身继承基础技能和90%属性，持续12秒。",
@@ -191712,11 +191712,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 61192504,
+    "Id": 1010004,
     "SkillName": "幻影降临",
     "SkillLv": 3,
     "SkillIcon": "1110001",
-    "NextSkillID": 61192505,
+    "NextSkillID": 1010005,
     "WeaponType": 0,
     "LearnRoseLv": 35,
     "CostSPValue": 5,
@@ -191773,10 +191773,10 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200225
     ],
     "GameObjectName": "Skill_Com_Summon_2",
-    "GameObjectParameter": "90000901;1;1;1;1,1,1,1,1,1,1,1,1;0,0,0,0,0;90000901",
+    "GameObjectParameter": "90000901;0;1;1;1,1,1,1,1,1,1,1,1;0,0,0,0,0;90000901",
     "ComObjParameter": "0",
     "IsShow": 0,
     "SkillDescribe": "召唤一个自己的分身协助自己进行战斗,分身继承基础技能和100%属性，持续12秒。",
@@ -191805,11 +191805,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 61192505,
+    "Id": 1010005,
     "SkillName": "幻影降临",
     "SkillLv": 4,
     "SkillIcon": "1110001",
-    "NextSkillID": 61192506,
+    "NextSkillID": 1010006,
     "WeaponType": 0,
     "LearnRoseLv": 35,
     "CostSPValue": 5,
@@ -191866,10 +191866,10 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200225
     ],
     "GameObjectName": "Skill_Com_Summon_2",
-    "GameObjectParameter": "90000901;1;1;1;1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1;0,0,0,0,0;90000901",
+    "GameObjectParameter": "90000901;0;1;1;1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1;0,0,0,0,0;90000901",
     "ComObjParameter": "0",
     "IsShow": 0,
     "SkillDescribe": "召唤一个自己的分身协助自己进行战斗,分身继承基础技能和110%属性，持续12秒。",
@@ -191898,7 +191898,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 61192506,
+    "Id": 1010006,
     "SkillName": "幻影降临",
     "SkillLv": 5,
     "SkillIcon": "1110001",
@@ -191959,10 +191959,10 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200225
     ],
     "GameObjectName": "Skill_Com_Summon_2",
-    "GameObjectParameter": "90000901;1;1;1;1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2;0,0,0,0,0;90000901",
+    "GameObjectParameter": "90000901;0;1;1;1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2;0,0,0,0,0;90000901",
     "ComObjParameter": "0",
     "IsShow": 0,
     "SkillDescribe": "召唤一个自己的分身协助自己进行战斗,分身继承基础技能和120%属性，持续12秒。",
@@ -191991,11 +191991,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192101,
+    "Id": 1010011,
     "SkillName": "冰霜之击",
     "SkillLv": 0,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192102,
+    "NextSkillID": 1010012,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 3,
@@ -192024,21 +192024,21 @@
     "IfPublicSkillCD": 0,
     "IfSkillCD": 0,
     "SkillCD": 12,
-    "DamgeRangeType": 2,
+    "DamgeRangeType": 3,
     "DamgeRange": [
-      3,
-      6
+      4.5,
+      30
     ],
     "SkillTargetType": 0,
-    "SkillZhishiType": 2,
+    "SkillZhishiType": 3,
     "SkillZhishiTargetType": 0,
     "SkillRangeSize": 1.5,
     "SkillRangeZhiShiSize": 0,
     "SkillFrontSingTime": 0,
     "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0,
+    "SkillRigidity": 0.3,
+    "SkillLiveTime": 1900,
+    "SkillDelayTime": 0.4,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
       0
@@ -192053,7 +192053,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200226
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -192085,11 +192085,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192102,
+    "Id": 1010012,
     "SkillName": "冰霜之击",
     "SkillLv": 1,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192103,
+    "NextSkillID": 1010013,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 3,
@@ -192118,21 +192118,21 @@
     "IfPublicSkillCD": 0,
     "IfSkillCD": 0,
     "SkillCD": 12,
-    "DamgeRangeType": 2,
+    "DamgeRangeType": 3,
     "DamgeRange": [
-      3,
-      6
+      4.5,
+      30
     ],
     "SkillTargetType": 0,
-    "SkillZhishiType": 2,
+    "SkillZhishiType": 3,
     "SkillZhishiTargetType": 0,
     "SkillRangeSize": 1.5,
     "SkillRangeZhiShiSize": 0,
     "SkillFrontSingTime": 0,
     "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0,
+    "SkillRigidity": 0.3,
+    "SkillLiveTime": 1900,
+    "SkillDelayTime": 0.4,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
       0
@@ -192147,7 +192147,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200226
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -192179,11 +192179,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192103,
+    "Id": 1010013,
     "SkillName": "冰霜之击",
     "SkillLv": 2,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192104,
+    "NextSkillID": 1010014,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 3,
@@ -192212,21 +192212,21 @@
     "IfPublicSkillCD": 0,
     "IfSkillCD": 0,
     "SkillCD": 12,
-    "DamgeRangeType": 2,
+    "DamgeRangeType": 3,
     "DamgeRange": [
-      3,
-      6
+      4.5,
+      30
     ],
     "SkillTargetType": 0,
-    "SkillZhishiType": 2,
+    "SkillZhishiType": 3,
     "SkillZhishiTargetType": 0,
     "SkillRangeSize": 1.5,
     "SkillRangeZhiShiSize": 0,
     "SkillFrontSingTime": 0,
     "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0,
+    "SkillRigidity": 0.3,
+    "SkillLiveTime": 1900,
+    "SkillDelayTime": 0.4,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
       0
@@ -192241,7 +192241,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200226
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -192273,11 +192273,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192104,
+    "Id": 1010014,
     "SkillName": "冰霜之击",
     "SkillLv": 3,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192105,
+    "NextSkillID": 1010015,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 3,
@@ -192306,21 +192306,21 @@
     "IfPublicSkillCD": 0,
     "IfSkillCD": 0,
     "SkillCD": 12,
-    "DamgeRangeType": 2,
+    "DamgeRangeType": 3,
     "DamgeRange": [
-      3,
-      6
+      4.5,
+      30
     ],
     "SkillTargetType": 0,
-    "SkillZhishiType": 2,
+    "SkillZhishiType": 3,
     "SkillZhishiTargetType": 0,
     "SkillRangeSize": 1.5,
     "SkillRangeZhiShiSize": 0,
     "SkillFrontSingTime": 0,
     "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0,
+    "SkillRigidity": 0.3,
+    "SkillLiveTime": 1900,
+    "SkillDelayTime": 0.4,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
       0
@@ -192335,7 +192335,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200226
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -192367,11 +192367,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192105,
+    "Id": 1010015,
     "SkillName": "冰霜之击",
     "SkillLv": 4,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192106,
+    "NextSkillID": 1010016,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 3,
@@ -192400,21 +192400,21 @@
     "IfPublicSkillCD": 0,
     "IfSkillCD": 0,
     "SkillCD": 12,
-    "DamgeRangeType": 2,
+    "DamgeRangeType": 3,
     "DamgeRange": [
-      3,
-      6
+      4.5,
+      30
     ],
     "SkillTargetType": 0,
-    "SkillZhishiType": 2,
+    "SkillZhishiType": 3,
     "SkillZhishiTargetType": 0,
     "SkillRangeSize": 1.5,
     "SkillRangeZhiShiSize": 0,
     "SkillFrontSingTime": 0,
     "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0,
+    "SkillRigidity": 0.3,
+    "SkillLiveTime": 1900,
+    "SkillDelayTime": 0.4,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
       0
@@ -192429,7 +192429,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200226
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -192461,7 +192461,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192106,
+    "Id": 1010016,
     "SkillName": "冰霜之击",
     "SkillLv": 5,
     "SkillIcon": "1110001",
@@ -192494,21 +192494,21 @@
     "IfPublicSkillCD": 0,
     "IfSkillCD": 0,
     "SkillCD": 12,
-    "DamgeRangeType": 2,
+    "DamgeRangeType": 3,
     "DamgeRange": [
-      3,
-      6
+      4.5,
+      30
     ],
     "SkillTargetType": 0,
-    "SkillZhishiType": 2,
+    "SkillZhishiType": 3,
     "SkillZhishiTargetType": 0,
     "SkillRangeSize": 1.5,
     "SkillRangeZhiShiSize": 0,
     "SkillFrontSingTime": 0,
     "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0,
+    "SkillRigidity": 0.3,
+    "SkillLiveTime": 1900,
+    "SkillDelayTime": 0.4,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
       0
@@ -192523,7 +192523,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200226
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -192555,11 +192555,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192201,
+    "Id": 1010021,
     "SkillName": "冰霜护盾",
     "SkillLv": 0,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192202,
+    "NextSkillID": 1010022,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -192604,11 +192604,11 @@
     "SkillDelayTime": 0,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
-      90109086
+      90109086,
+      90109147,
+      90109154
     ],
-    "BuffID": [
-      0
-    ],
+    "BuffID": [],
     "OnlyOnceBuffID": [
       0
     ],
@@ -192648,11 +192648,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192202,
+    "Id": 1010022,
     "SkillName": "冰霜护盾",
     "SkillLv": 1,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192203,
+    "NextSkillID": 1010023,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -192697,7 +192697,9 @@
     "SkillDelayTime": 0,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
-      90109086
+      90109086,
+      90109147,
+      90109154
     ],
     "BuffID": [
       0
@@ -192741,11 +192743,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192203,
+    "Id": 1010023,
     "SkillName": "冰霜护盾",
     "SkillLv": 2,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192204,
+    "NextSkillID": 1010024,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -192790,7 +192792,9 @@
     "SkillDelayTime": 0,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
-      90109087
+      90109086,
+      90109148,
+      90109154
     ],
     "BuffID": [
       0
@@ -192834,11 +192838,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192204,
+    "Id": 1010024,
     "SkillName": "冰霜护盾",
     "SkillLv": 3,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192205,
+    "NextSkillID": 1010025,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -192883,7 +192887,9 @@
     "SkillDelayTime": 0,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
-      90109088
+      90109086,
+      90109149,
+      90109154
     ],
     "BuffID": [
       0
@@ -192927,11 +192933,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192205,
+    "Id": 1010025,
     "SkillName": "冰霜护盾",
     "SkillLv": 4,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192206,
+    "NextSkillID": 1010026,
     "WeaponType": 0,
     "LearnRoseLv": 20,
     "CostSPValue": 5,
@@ -192976,7 +192982,9 @@
     "SkillDelayTime": 0,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
-      90109089
+      90109086,
+      90109150,
+      90109154
     ],
     "BuffID": [
       0
@@ -193020,7 +193028,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192206,
+    "Id": 1010026,
     "SkillName": "冰霜护盾",
     "SkillLv": 5,
     "SkillIcon": "1110001",
@@ -193069,7 +193077,9 @@
     "SkillDelayTime": 0,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
-      90109090
+      90109086,
+      90109151,
+      90109154
     ],
     "BuffID": [
       0
@@ -193113,11 +193123,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192301,
+    "Id": 1010031,
     "SkillName": "冰封之地",
     "SkillLv": 0,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192302,
+    "NextSkillID": 1010032,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -193175,7 +193185,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200228
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -193207,11 +193217,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192302,
+    "Id": 1010032,
     "SkillName": "冰封之地",
     "SkillLv": 1,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192303,
+    "NextSkillID": 1010033,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -193269,7 +193279,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200228
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -193301,11 +193311,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192303,
+    "Id": 1010033,
     "SkillName": "冰封之地",
     "SkillLv": 2,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192304,
+    "NextSkillID": 1010034,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -193363,7 +193373,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200228
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -193395,11 +193405,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192304,
+    "Id": 1010034,
     "SkillName": "冰封之地",
     "SkillLv": 3,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192305,
+    "NextSkillID": 1010035,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -193457,7 +193467,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200228
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -193489,11 +193499,11 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192305,
+    "Id": 1010035,
     "SkillName": "冰封之地",
     "SkillLv": 4,
     "SkillIcon": "1110001",
-    "NextSkillID": 62192306,
+    "NextSkillID": 1010036,
     "WeaponType": 0,
     "LearnRoseLv": 30,
     "CostSPValue": 5,
@@ -193551,7 +193561,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200228
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -193583,7 +193593,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 62192306,
+    "Id": 1010036,
     "SkillName": "冰封之地",
     "SkillLv": 5,
     "SkillIcon": "1110001",
@@ -193645,7 +193655,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200228
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -193738,7 +193748,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200229
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -193831,7 +193841,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200229
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -193924,7 +193934,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200229
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -194017,7 +194027,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200229
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -194110,7 +194120,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200229
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -194203,7 +194213,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200229
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -194296,7 +194306,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200230
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "90000902;1;1;2;0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8;0,0,0,0,0;90000902",
@@ -194389,7 +194399,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200230
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "90000902;1;1;2;0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8;0,0,0,0,0;90000902",
@@ -194482,7 +194492,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200230
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "90000902;1;1;2;0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9;0,0,0,0,0;90000902",
@@ -194575,7 +194585,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200230
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "90000902;1;1;2;1,1,1,1,1,1,1,1,1;0,0,0,0,0;90000902",
@@ -194668,7 +194678,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200230
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "90000902;1;1;2;1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1;0,0,0,0,0;90000902",
@@ -194761,7 +194771,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      80200230
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "90000902;1;1;2;1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2,1.2;0,0,0,0,0;90000902",
@@ -196628,99 +196638,6 @@
     "ComObjParameter": "0",
     "IsShow": 0,
     "SkillDescribe": "火焰之力·范围爆炸",
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 61194101,
-    "SkillName": "卫士防御·护盾爆裂",
-    "SkillLv": 1,
-    "SkillIcon": "1110001",
-    "NextSkillID": 0,
-    "WeaponType": 0,
-    "LearnRoseLv": 1,
-    "CostSPValue": 0,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 1,
-    "PassiveSkillType": [
-      0
-    ],
-    "PassiveSkillPro": [
-      0
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 2.25,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 0,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 1,
-    "IfSkillCD": 0,
-    "SkillCD": 0,
-    "DamgeRangeType": 1,
-    "DamgeRange": [
-      3
-    ],
-    "SkillTargetType": 0,
-    "SkillZhishiType": 0,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0,
-    "SkillLiveTime": 2000,
-    "SkillDelayTime": 0.4,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      90109145
-    ],
-    "BuffID": [
-      90109001
-    ],
-    "OnlyOnceBuffID": [
-      0
-    ],
-    "SkillAnimation": "",
-    "SkillMusic": "",
-    "SkillHitEffectID": 0,
-    "SkillEffectID": [
-      80200223
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "SkillDescribe": "卫士防御·护盾爆裂",
     "IfLookAtTatgetTime": 0,
     "AddSkillID": 0,
     "PassiveSkillTriggerTime": 0,
@@ -199446,6 +199363,193 @@
     "EndSkillId": 0,
     "BuffToSkill": "0",
     "SkillDamgeAddValue": "0",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 61194502,
+    "SkillName": "冰霜护盾·破盾清理",
+    "SkillLv": 1,
+    "SkillIcon": "1110001",
+    "NextSkillID": 0,
+    "WeaponType": 0,
+    "LearnRoseLv": 1,
+    "CostSPValue": 0,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 1,
+    "PassiveSkillType": [
+      0
+    ],
+    "PassiveSkillPro": [
+      0
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 1,
+    "IfSkillCD": 0,
+    "SkillCD": 0,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 0,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 0,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0,
+    "SkillLiveTime": 200,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      90109152
+    ],
+    "BuffID": [
+      0
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      0
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "SkillDescribe": "护盾破碎时移除自身减伤和寒霜反击。",
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
+    "MaxAttackNumber": 0,
+    "ShakeCameraType": 0,
+    "ShakeStart": 0,
+    "ShakeDuration": 0,
+    "GrassCutTime": 0
+  },
+  {
+    "Id": 61194507,
+    "SkillName": "冰霜护盾·寒霜反击",
+    "SkillLv": 1,
+    "SkillIcon": "1110001",
+    "NextSkillID": 0,
+    "WeaponType": 0,
+    "LearnRoseLv": 1,
+    "CostSPValue": 0,
+    "CostGoldValue": 0,
+    "OpenType": 0,
+    "EquipSkill": "0",
+    "SkillType": 2,
+    "PassiveSkillType": [
+      3
+    ],
+    "PassiveSkillPro": [
+      1
+    ],
+    "PassiveSkillTriggerOnce": 0,
+    "SkillTargetTypeNum": 0,
+    "ComboSkillID": 0,
+    "SkillActType": 1,
+    "DamgeType": 2,
+    "DamgeElementType": 0,
+    "ActDamge": 0,
+    "MonsterActDamge": 0,
+    "DamgeValue": 0,
+    "IfMustAct": 0,
+    "SkillUseMP": 0,
+    "SkillAddMP": 0,
+    "IfPublicSkillCD": 1,
+    "IfSkillCD": 0,
+    "SkillCD": 0,
+    "DamgeRangeType": 0,
+    "DamgeRange": [
+      0
+    ],
+    "SkillTargetType": 7,
+    "SkillZhishiType": 0,
+    "SkillZhishiTargetType": 0,
+    "SkillRangeSize": 0,
+    "SkillRangeZhiShiSize": 0,
+    "SkillFrontSingTime": 0,
+    "SkillSingTime": 0,
+    "SkillRigidity": 0,
+    "SkillLiveTime": 200,
+    "SkillDelayTime": 0,
+    "SkillMoveSpeed": 0,
+    "InitBuffID": [
+      0
+    ],
+    "BuffID": [
+      90109081,
+      90109153
+    ],
+    "OnlyOnceBuffID": [
+      0
+    ],
+    "SkillAnimation": "",
+    "SkillMusic": "",
+    "SkillHitEffectID": 0,
+    "SkillEffectID": [
+      0
+    ],
+    "GameObjectName": "Skill_Action_Common",
+    "GameObjectParameter": "0",
+    "ComObjParameter": "0",
+    "IsShow": 0,
+    "SkillDescribe": "受击时使攻击者的移动速度和攻击速度降低30%，持续3秒，重复触发刷新持续时间。",
+    "IfLookAtTatgetTime": 0,
+    "AddSkillID": 0,
+    "PassiveSkillTriggerTime": 0,
+    "IfLookAtTarget": 0,
+    "MonsterDelayTime": 0,
+    "HuChiID": 0,
+    "TriggerSelfSkillID": [
+      0
+    ],
+    "IfStopMove": 0,
+    "DamgeChiXuTrigerBuff": 0,
+    "DamgeChiXuInterval": 0,
+    "DamgeChiXuPro": 0,
+    "DamgeChiXuValue": 0,
+    "IfShowSkillZhiShi": 0,
+    "EndSkillId": 0,
+    "BuffToSkill": "",
+    "SkillDamgeAddValue": "",
     "MaxAttackNumber": 0,
     "ShakeCameraType": 0,
     "ShakeStart": 0,
