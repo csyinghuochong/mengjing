@@ -4,6 +4,7 @@ using System.Collections.Generic;
 
 namespace ET.Client
 {
+    [FriendOf(typeof(DlgMJLoginViewComponent))]
     [FriendOf(typeof(DlgMJLogin))]
     public static class DlgMJLoginSystem
     {
@@ -30,8 +31,8 @@ namespace ET.Client
             //SettingData.AnimController = GlobalHelp.GetVersionMode() == 0 ? 0 : 1;
 
             GlobalComponent.Instance.MainCamera.GetComponent<Camera>().farClipPlane = 1000;
-            GameObject.Find("Global").GetComponent<Init>().TogglePatchWindow(false);
-            
+            self.HidePatchWindowAfterVideo().Coroutine();
+
             self.View.E_AccountInputField.text = PlayerPrefsHelp.GetString("MJ_Account");
             self.View.E_PasswordInputField.text = PlayerPrefsHelp.GetString("MJ_Password");
 
@@ -55,6 +56,36 @@ namespace ET.Client
             //     PlayerPrefsHelp.SetString("UIYinSi0627", "1");
             // }
             //self.Root().GetComponent<UIComponent>().ShowWindowAsync(WindowID.WindowID_YinSi).Coroutine();
+        }
+
+        /// <summary>
+        /// 背景视频首帧显示出来后再关掉补丁界面，避免露出视频加载的过程。
+        /// 视频报错（比如解码失败）时立即关，防止一直卡在补丁界面。
+        /// </summary>
+        private static async ETTask HidePatchWindowAfterVideo(this DlgMJLogin self)
+        {
+            UnityEngine.Video.VideoPlayer videoPlayer = self.View.uiTransform.GetComponentInChildren<UnityEngine.Video.VideoPlayer>(true);
+            TimerComponent timerComponent = self.Root().GetComponent<TimerComponent>();
+
+            bool failed = false;
+            UnityEngine.Video.VideoPlayer.ErrorEventHandler onError = (source, message) => { failed = true; };
+            if (videoPlayer != null)
+            {
+                videoPlayer.errorReceived += onError;
+            }
+
+            // frame >= 1 时第 0 帧已经写进 RenderTexture
+            while (videoPlayer != null && !failed && !(videoPlayer.isPlaying && videoPlayer.frame >= 1))
+            {
+                await timerComponent.WaitFrameAsync();
+            }
+
+            if (videoPlayer != null)
+            {
+                videoPlayer.errorReceived -= onError;
+            }
+
+            GameObject.Find("Global").GetComponent<Init>().TogglePatchWindow(false);
         }
 
         private static async ETTask ShowTextList(this DlgMJLogin self)
