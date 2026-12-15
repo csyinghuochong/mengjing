@@ -40243,7 +40243,7 @@
   },
   {
     "Id": 90109073,
-    "BuffName": "卫士防御",
+    "BuffName": "卫士防御20%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -40285,7 +40285,7 @@
   },
   {
     "Id": 90109074,
-    "BuffName": "卫士防御",
+    "BuffName": "卫士防御20%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -40327,7 +40327,7 @@
   },
   {
     "Id": 90109075,
-    "BuffName": "卫士防御",
+    "BuffName": "卫士防御20%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -40369,7 +40369,7 @@
   },
   {
     "Id": 90109076,
-    "BuffName": "卫士防御",
+    "BuffName": "卫士防御20%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -40411,7 +40411,7 @@
   },
   {
     "Id": 90109077,
-    "BuffName": "卫士防御",
+    "BuffName": "卫士防御20%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -40747,7 +40747,7 @@
   },
   {
     "Id": 90109086,
-    "BuffName": "冰霜护盾",
+    "BuffName": "冰霜护盾20%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -40789,7 +40789,7 @@
   },
   {
     "Id": 90109091,
-    "BuffName": "冰封之地·冰裂",
+    "BuffName": "冰裂·受到伤害提升20%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -40817,7 +40817,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "冰裂·受到伤害提升20%",
     "BuffTargetType": [
       0
     ],
@@ -40837,7 +40837,7 @@
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 1800,
+    "BuffTime": 1000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 4,
@@ -40850,7 +40850,7 @@
     "buffParameterValueType": 0,
     "buffParameterValueDef": 1,
     "BuffAddClass": 1,
-    "BuffAddClassMax": 6,
+    "BuffAddClassMax": 5,
     "BuffAddSync": 1,
     "WeiYiBuffID": "0",
     "DamgeType": 1,
@@ -40859,14 +40859,14 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "冰封之地·冰封层数",
     "BuffTargetType": [
       0
     ],
     "Remove": 0,
     "MoveAction": 0,
     "AddSkill": [
-      6,
+      5,
       62194301
     ],
     "DeadNoRemove": 0,
@@ -40874,13 +40874,13 @@
   },
   {
     "Id": 90109093,
-    "BuffName": "冰封之地·减速",
+    "BuffName": "减速40%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 1100,
+    "BuffTime": 6000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 4,
@@ -40902,7 +40902,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "减速40%",
     "BuffTargetType": [
       0
     ],
@@ -40922,7 +40922,7 @@
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 1800,
+    "BuffTime": 1000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 4,
@@ -40935,7 +40935,7 @@
     "buffParameterValueType": 0,
     "buffParameterValueDef": 1,
     "BuffAddClass": 1,
-    "BuffAddClassMax": 6,
+    "BuffAddClassMax": 5,
     "BuffAddSync": 1,
     "WeiYiBuffID": "0",
     "DamgeType": 1,
@@ -40944,14 +40944,14 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "冰封之地·冰封层数",
     "BuffTargetType": [
       0
     ],
     "Remove": 0,
     "MoveAction": 0,
     "AddSkill": [
-      6,
+      5,
       62194302
     ],
     "DeadNoRemove": 0,
@@ -40959,7 +40959,7 @@
   },
   {
     "Id": 90109095,
-    "BuffName": "冰封之地·冰裂",
+    "BuffName": "冰裂·受到伤害提升25%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -40987,7 +40987,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "冰裂·受到伤害提升25%",
     "BuffTargetType": [
       0
     ],
@@ -41007,7 +41007,7 @@
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 1800,
+    "BuffTime": 1000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 4,
@@ -41020,7 +41020,7 @@
     "buffParameterValueType": 0,
     "buffParameterValueDef": 1,
     "BuffAddClass": 1,
-    "BuffAddClassMax": 6,
+    "BuffAddClassMax": 5,
     "BuffAddSync": 1,
     "WeiYiBuffID": "0",
     "DamgeType": 1,
@@ -41029,14 +41029,14 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "冰封之地·冰封层数",
     "BuffTargetType": [
       0
     ],
     "Remove": 0,
     "MoveAction": 0,
     "AddSkill": [
-      6,
+      5,
       62194303
     ],
     "DeadNoRemove": 0,
@@ -41044,7 +41044,7 @@
   },
   {
     "Id": 90109097,
-    "BuffName": "冰封之地·冰裂",
+    "BuffName": "冰裂·受到伤害提升30%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -41072,7 +41072,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "冰裂·受到伤害提升30%",
     "BuffTargetType": [
       0
     ],
@@ -41092,7 +41092,7 @@
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 1800,
+    "BuffTime": 1000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 4,
@@ -41105,7 +41105,7 @@
     "buffParameterValueType": 0,
     "buffParameterValueDef": 1,
     "BuffAddClass": 1,
-    "BuffAddClassMax": 6,
+    "BuffAddClassMax": 5,
     "BuffAddSync": 1,
     "WeiYiBuffID": "0",
     "DamgeType": 1,
@@ -41114,14 +41114,14 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "冰封之地·冰封层数",
     "BuffTargetType": [
       0
     ],
     "Remove": 0,
     "MoveAction": 0,
     "AddSkill": [
-      6,
+      5,
       62194304
     ],
     "DeadNoRemove": 0,
@@ -41129,7 +41129,7 @@
   },
   {
     "Id": 90109099,
-    "BuffName": "冰封之地·冰裂",
+    "BuffName": "冰裂·受到伤害提升35%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -41157,7 +41157,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "冰裂·受到伤害提升35%",
     "BuffTargetType": [
       0
     ],
@@ -41177,7 +41177,7 @@
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 1800,
+    "BuffTime": 1000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 4,
@@ -41190,7 +41190,7 @@
     "buffParameterValueType": 0,
     "buffParameterValueDef": 1,
     "BuffAddClass": 1,
-    "BuffAddClassMax": 6,
+    "BuffAddClassMax": 5,
     "BuffAddSync": 1,
     "WeiYiBuffID": "0",
     "DamgeType": 1,
@@ -41199,14 +41199,14 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "冰封之地·冰封层数",
     "BuffTargetType": [
       0
     ],
     "Remove": 0,
     "MoveAction": 0,
     "AddSkill": [
-      6,
+      5,
       62194305
     ],
     "DeadNoRemove": 0,
@@ -41214,7 +41214,7 @@
   },
   {
     "Id": 90109101,
-    "BuffName": "冰封之地·冰裂",
+    "BuffName": "冰裂·受到伤害提升40%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -41242,7 +41242,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "冰裂·受到伤害提升40%",
     "BuffTargetType": [
       0
     ],
@@ -41262,7 +41262,7 @@
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 1800,
+    "BuffTime": 1000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 4,
@@ -41275,7 +41275,7 @@
     "buffParameterValueType": 0,
     "buffParameterValueDef": 1,
     "BuffAddClass": 1,
-    "BuffAddClassMax": 6,
+    "BuffAddClassMax": 5,
     "BuffAddSync": 1,
     "WeiYiBuffID": "0",
     "DamgeType": 1,
@@ -41284,14 +41284,14 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "移动速度降低20%",
+    "BuffDescribe": "冰封之地·冰封层数",
     "BuffTargetType": [
       0
     ],
     "Remove": 0,
     "MoveAction": 0,
     "AddSkill": [
-      6,
+      5,
       62194306
     ],
     "DeadNoRemove": 0,
