@@ -1,7 +1,7 @@
 [
   {
     "Id": 11001,
-    "Name": "焚心",
+    "Name": "魔焰伤害",
     "Occ": 1,
     "Lv": 1,
     "Type": 1,
@@ -12,45 +12,40 @@
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100402,
-          "Value": 0.01
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100020,
+            10100021,
+            10100022,
+            10100023,
+            10100024,
+            69100001,
+            69100002,
+            69100003,
+            69100004,
+            69100005,
+            69100006,
+            69100007,
+            69100008,
+            69100009,
+            69100010,
+            69100011,
+            69100012,
+            69100013,
+            69100014,
+            69100015
+          ],
+          "Attribute": 4,
+          "Value": 1
         }
       ]
     ]
   },
   {
     "Id": 11002,
-    "Name": "焚心",
+    "Name": "魔神本能",
     "Occ": 1,
-    "Lv": 1,
-    "Type": 1,
-    "PreId": [
-      11001
-    ],
-    "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110002,
-            1110003,
-            1110004,
-            1110005,
-            1110006
-          ],
-          "Attribute": 6,
-          "Value": 11100010
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 11003,
-    "Name": "焚心",
-    "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 1,
     "PreId": [
       11001
@@ -59,8 +54,102 @@
     "AddPropreList": []
   },
   {
+    "Id": 11003,
+    "Name": "技能伤害",
+    "Occ": 1,
+    "Lv": 3,
+    "Type": 1,
+    "PreId": [
+      11001
+    ],
+    "NeedKillBoss": [],
+    "AddPropreList": [
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100020,
+          "NewSkillId": 69100001
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100021,
+          "NewSkillId": 69100002
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100022,
+          "NewSkillId": 69100003
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100023,
+          "NewSkillId": 69100004
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100024,
+          "NewSkillId": 69100005
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100020,
+          "NewSkillId": 69100006
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100021,
+          "NewSkillId": 69100007
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100022,
+          "NewSkillId": 69100008
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100023,
+          "NewSkillId": 69100009
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100024,
+          "NewSkillId": 69100010
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100020,
+          "NewSkillId": 69100011
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100021,
+          "NewSkillId": 69100012
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100022,
+          "NewSkillId": 69100013
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100023,
+          "NewSkillId": 69100014
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100024,
+          "NewSkillId": 69100015
+        }
+      ]
+    ]
+  },
+  {
     "Id": 11004,
-    "Name": "焚心",
+    "Name": "攻击触发",
     "Occ": 1,
     "Lv": 1,
     "Type": 1,
@@ -69,28 +158,13 @@
       11003
     ],
     "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110002,
-            1110003,
-            1110004,
-            1110005,
-            1110006
-          ],
-          "Attribute": 6,
-          "Value": 11100011
-        }
-      ]
-    ]
+    "AddPropreList": []
   },
   {
     "Id": 11005,
-    "Name": "焚心",
+    "Name": "魔魂爆发",
     "Occ": 1,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 1,
     "PreId": [
       11004
@@ -99,107 +173,29 @@
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110012,
-            1110013,
-            1110014,
-            1110015,
-            1110016
-          ],
-          "Attribute": 2,
-          "Value": 0.3
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110012,
-            1110013,
-            1110014,
-            1110015,
-            1110016
-          ],
-          "Attribute": 2,
-          "Value": 0.6
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110012,
-            1110013,
-            1110014,
-            1110015,
-            1110016
-          ],
-          "Attribute": 2,
-          "Value": 1
+          "$type": "SkillIdAdd",
+          "SkillId": 2010101
         }
       ]
     ]
   },
   {
     "Id": 11006,
-    "Name": "焚心",
+    "Name": "灼烧印记",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 1,
     "PreId": [
       11005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110002,
-            1110003,
-            1110004,
-            1110005,
-            1110006
-          ],
-          "Attribute": 6,
-          "Value": 11100012
-        }
-      ]
-    ]
+    "AddPropreList": []
   },
   {
     "Id": 11007,
-    "Name": "焚心",
+    "Name": "移动速度",
     "Occ": 1,
-    "Lv": 1,
-    "Type": 1,
-    "PreId": [
-      11005
-    ],
-    "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110022,
-            1110023,
-            1110024,
-            1110025,
-            1110026
-          ],
-          "Attribute": 6,
-          "Value": 11100010
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 11008,
-    "Name": "焚心",
-    "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 1,
     "PreId": [
       11005
@@ -209,15 +205,81 @@
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 223103,
-          "Value": 0.02
+          "NumericKey": 100902,
+          "Value": 0.03
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100902,
+          "Value": 0.06
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100902,
+          "Value": 0.1
+        }
+      ]
+    ]
+  },
+  {
+    "Id": 11008,
+    "Name": "炎龙印记",
+    "Occ": 1,
+    "Lv": 3,
+    "Type": 1,
+    "PreId": [
+      11005
+    ],
+    "NeedKillBoss": [],
+    "AddPropreList": [
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100056,
+            10100057,
+            10100058,
+            10100059,
+            10100060
+          ],
+          "BuffId": 90110008
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100056,
+            10100057,
+            10100058,
+            10100059,
+            10100060
+          ],
+          "BuffId": 90110009
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100056,
+            10100057,
+            10100058,
+            10100059,
+            10100060
+          ],
+          "BuffId": 90110010
         }
       ]
     ]
   },
   {
     "Id": 12001,
-    "Name": "焚心",
+    "Name": "旋舞重击",
     "Occ": 1,
     "Lv": 1,
     "Type": 2,
@@ -225,20 +287,13 @@
     "NeedKillBoss": [
       310161
     ],
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1301002
-        }
-      ]
-    ]
+    "AddPropreList": []
   },
   {
     "Id": 12002,
-    "Name": "焚心",
+    "Name": "伤害上升",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       12001
@@ -248,45 +303,31 @@
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 200303,
+          "NumericKey": 200903,
           "Value": 0.01
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 200303,
+          "NumericKey": 200903,
           "Value": 0.02
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 200303,
+          "NumericKey": 200903,
           "Value": 0.03
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200303,
-          "Value": 0.04
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200303,
-          "Value": 0.05
         }
       ]
     ]
   },
   {
     "Id": 12003,
-    "Name": "焚心",
+    "Name": "旋舞伤害",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       12001
@@ -295,15 +336,90 @@
     "AddPropreList": [
       [
         {
-          "$type": "SkillIdAdd",
-          "SkillId": 1301003
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100026,
+          "NewSkillId": 69100016
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100027,
+          "NewSkillId": 69100017
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100028,
+          "NewSkillId": 69100018
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100029,
+          "NewSkillId": 69100019
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100030,
+          "NewSkillId": 69100020
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100026,
+          "NewSkillId": 69100021
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100027,
+          "NewSkillId": 69100022
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100028,
+          "NewSkillId": 69100023
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100029,
+          "NewSkillId": 69100024
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100030,
+          "NewSkillId": 69100025
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100026,
+          "NewSkillId": 69100026
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100027,
+          "NewSkillId": 69100027
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100028,
+          "NewSkillId": 69100028
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100029,
+          "NewSkillId": 69100029
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100030,
+          "NewSkillId": 69100030
         }
       ]
     ]
   },
   {
     "Id": 12004,
-    "Name": "焚心",
+    "Name": "旋舞之影",
     "Occ": 1,
     "Lv": 1,
     "Type": 2,
@@ -315,81 +431,39 @@
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
+          "$type": "BuffInitIdAdd",
           "SkillIds": [
-            1110022,
-            1110023,
-            1110024,
-            1110025,
-            1110026
+            10100026,
+            10100027,
+            10100028,
+            10100029,
+            10100030,
+            69100016,
+            69100017,
+            69100018,
+            69100019,
+            69100020,
+            69100021,
+            69100022,
+            69100023,
+            69100024,
+            69100025,
+            69100026,
+            69100027,
+            69100028,
+            69100029,
+            69100030
           ],
-          "Attribute": 2,
-          "Value": 0.08
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110022,
-            1110023,
-            1110024,
-            1110025,
-            1110026
-          ],
-          "Attribute": 2,
-          "Value": 0.16
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110022,
-            1110023,
-            1110024,
-            1110025,
-            1110026
-          ],
-          "Attribute": 2,
-          "Value": 0.24
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110022,
-            1110023,
-            1110024,
-            1110025,
-            1110026
-          ],
-          "Attribute": 2,
-          "Value": 0.32
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110022,
-            1110023,
-            1110024,
-            1110025,
-            1110026
-          ],
-          "Attribute": 2,
-          "Value": 0.4
+          "BuffId": 90110001
         }
       ]
     ]
   },
   {
     "Id": 12005,
-    "Name": "焚心",
+    "Name": "魔魂状态",
     "Occ": 1,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 2,
     "PreId": [
       12004
@@ -399,67 +473,28 @@
       [
         {
           "$type": "SkillIdAdd",
-          "SkillId": 1301006
-        }
-      ],
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1301007
-        }
-      ],
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1301008
-        }
-      ],
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1301009
-        }
-      ],
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1301010
+          "SkillId": 2010111
         }
       ]
     ]
   },
   {
     "Id": 12006,
-    "Name": "焚心",
+    "Name": "技能附加",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       12005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110032,
-            1110033,
-            1110034,
-            1110035,
-            1110036
-          ],
-          "Attribute": 4,
-          "Value": 2
-        }
-      ]
-    ]
+    "AddPropreList": []
   },
   {
     "Id": 12007,
-    "Name": "焚心",
+    "Name": "普攻伤害",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       12005
@@ -469,45 +504,31 @@
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.01
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
+          "NumericKey": 202703,
           "Value": 0.02
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.03
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
+          "NumericKey": 202703,
           "Value": 0.04
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.05
+          "NumericKey": 202703,
+          "Value": 0.06
         }
       ]
     ]
   },
   {
     "Id": 12008,
-    "Name": "焚心",
+    "Name": "力量上升",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       12005
@@ -516,16 +537,81 @@
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 205603,
-          "Value": 0.1
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100062,
+            10100063,
+            10100064,
+            10100065,
+            10100066
+          ],
+          "BuffId": 90110011
+        },
+        {
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100062,
+            10100063,
+            10100064,
+            10100065,
+            10100066
+          ],
+          "BuffId": 90110012
+        }
+      ],
+      [
+        {
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100062,
+            10100063,
+            10100064,
+            10100065,
+            10100066
+          ],
+          "BuffId": 90110013
+        },
+        {
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100062,
+            10100063,
+            10100064,
+            10100065,
+            10100066
+          ],
+          "BuffId": 90110014
+        }
+      ],
+      [
+        {
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100062,
+            10100063,
+            10100064,
+            10100065,
+            10100066
+          ],
+          "BuffId": 90110015
+        },
+        {
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100062,
+            10100063,
+            10100064,
+            10100065,
+            10100066
+          ],
+          "BuffId": 90110016
         }
       ]
     ]
   },
   {
     "Id": 13001,
-    "Name": "焚心",
+    "Name": "幻影冲击",
     "Occ": 1,
     "Lv": 1,
     "Type": 3,
@@ -536,46 +622,39 @@
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 203603,
-          "Value": 0.01
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 203603,
-          "Value": 0.02
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 203603,
-          "Value": 0.03
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 203603,
-          "Value": 0.04
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 203603,
-          "Value": 0.05
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100032,
+            10100033,
+            10100034,
+            10100035,
+            10100036,
+            69100031,
+            69100032,
+            69100033,
+            69100034,
+            69100035,
+            69100036,
+            69100037,
+            69100038,
+            69100039,
+            69100040,
+            69100041,
+            69100042,
+            69100043,
+            69100044,
+            69100045
+          ],
+          "BuffId": 90110017
         }
       ]
     ]
   },
   {
     "Id": 13002,
-    "Name": "焚心",
+    "Name": "生命汲取",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       13001
@@ -584,25 +663,32 @@
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110012,
-            1110013,
-            1110014,
-            1110015,
-            1110016
-          ],
-          "Attribute": 4,
-          "Value": 2
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206603,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206603,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206603,
+          "Value": 0.03
         }
       ]
     ]
   },
   {
     "Id": 13003,
-    "Name": "焚心",
+    "Name": "幻影冲击伤害",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       13001
@@ -611,79 +697,90 @@
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110032,
-            1110033,
-            1110034,
-            1110035,
-            1110036
-          ],
-          "Attribute": 2,
-          "Value": 0.2
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100032,
+          "NewSkillId": 69100031
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100033,
+          "NewSkillId": 69100032
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100034,
+          "NewSkillId": 69100033
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100035,
+          "NewSkillId": 69100034
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100036,
+          "NewSkillId": 69100035
         }
       ],
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110032,
-            1110033,
-            1110034,
-            1110035,
-            1110036
-          ],
-          "Attribute": 2,
-          "Value": 0.4
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100032,
+          "NewSkillId": 69100036
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100033,
+          "NewSkillId": 69100037
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100034,
+          "NewSkillId": 69100038
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100035,
+          "NewSkillId": 69100039
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100036,
+          "NewSkillId": 69100040
         }
       ],
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110032,
-            1110033,
-            1110034,
-            1110035,
-            1110036
-          ],
-          "Attribute": 2,
-          "Value": 0.6
-        }
-      ],
-      [
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100032,
+          "NewSkillId": 69100041
+        },
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110032,
-            1110033,
-            1110034,
-            1110035,
-            1110036
-          ],
-          "Attribute": 2,
-          "Value": 0.8
-        }
-      ],
-      [
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100033,
+          "NewSkillId": 69100042
+        },
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110032,
-            1110033,
-            1110034,
-            1110035,
-            1110036
-          ],
-          "Attribute": 2,
-          "Value": 1
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100034,
+          "NewSkillId": 69100043
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100035,
+          "NewSkillId": 69100044
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100036,
+          "NewSkillId": 69100045
         }
       ]
     ]
   },
   {
     "Id": 13004,
-    "Name": "焚心",
+    "Name": "重击之击",
     "Occ": 1,
     "Lv": 1,
     "Type": 3,
@@ -695,18 +792,17 @@
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 204003,
-          "Value": 0.1
+          "$type": "SkillIdAdd",
+          "SkillId": 69100046
         }
       ]
     ]
   },
   {
     "Id": 13005,
-    "Name": "焚心",
+    "Name": "雷霆一击",
     "Occ": 1,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 3,
     "PreId": [
       13004
@@ -715,105 +811,111 @@
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200001,
-            1200002,
-            1200003
-          ],
-          "Attribute": 2,
-          "Value": 0.08
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200001,
-            1200002,
-            1200003
-          ],
-          "Attribute": 2,
-          "Value": 0.16
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200001,
-            1200002,
-            1200003
-          ],
-          "Attribute": 2,
-          "Value": 0.24
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200001,
-            1200002,
-            1200003
-          ],
-          "Attribute": 2,
-          "Value": 0.32
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200001,
-            1200002,
-            1200003
-          ],
-          "Attribute": 2,
-          "Value": 0.4
+          "$type": "SkillIdAdd",
+          "SkillId": 2010121
         }
       ]
     ]
   },
   {
     "Id": 13006,
-    "Name": "焚心",
+    "Name": "雷霆爆发",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       13005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100051
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100052
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100053
+        }
+      ]
+    ]
   },
   {
     "Id": 13007,
-    "Name": "焚心",
+    "Name": "冷却缩减",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       13005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 203603,
+          "Value": 0.015
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 203603,
+          "Value": 0.03
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 203603,
+          "Value": 0.045
+        }
+      ]
+    ]
   },
   {
     "Id": 13008,
-    "Name": "焚心",
+    "Name": "雷霆普攻",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       13005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100054
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100055
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100056
+        }
+      ]
+    ]
   },
   {
     "Id": 14001,
-    "Name": "焚心",
+    "Name": "暴击恢复",
     "Occ": 1,
     "Lv": 1,
     "Type": 4,
@@ -821,35 +923,83 @@
     "NeedKillBoss": [
       310163
     ],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100060
+        }
+      ]
+    ]
   },
   {
     "Id": 14002,
-    "Name": "焚心",
+    "Name": "前冲",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       14001
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 600000111,
+          "NewSkillId": 69100057
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 600000111,
+          "NewSkillId": 69100058
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 600000111,
+          "NewSkillId": 69100059
+        }
+      ]
+    ]
   },
   {
     "Id": 14003,
-    "Name": "焚心",
+    "Name": "英勇恢复",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       14001
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100061
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100062
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100063
+        }
+      ]
+    ]
   },
   {
     "Id": 14004,
-    "Name": "焚心",
+    "Name": "生命护卫",
     "Occ": 1,
     "Lv": 1,
     "Type": 4,
@@ -858,49 +1008,224 @@
       14003
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100064
+        }
+      ]
+    ]
   },
   {
     "Id": 14005,
-    "Name": "焚心",
+    "Name": "崩裂之击",
     "Occ": 1,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 4,
     "PreId": [
       14004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 2010131
+        }
+      ]
+    ]
   },
   {
     "Id": 14006,
-    "Name": "焚心",
+    "Name": "崩裂削防",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       14005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110022
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110023
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110024
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110025
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110026
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110027
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110028
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110029
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110002
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110003
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110004
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110005
+        }
+      ]
+    ]
   },
   {
     "Id": 14007,
-    "Name": "焚心",
+    "Name": "攻击速度",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       14005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 205003,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 205003,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 205003,
+          "Value": 0.06
+        }
+      ]
+    ]
   },
   {
     "Id": 14008,
-    "Name": "焚心",
+    "Name": "崩裂之击",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       14005
@@ -910,7 +1235,7 @@
   },
   {
     "Id": 15001,
-    "Name": "焚心",
+    "Name": "暴击本能",
     "Occ": 1,
     "Lv": 1,
     "Type": 5,
@@ -922,9 +1247,9 @@
   },
   {
     "Id": 15002,
-    "Name": "焚心",
+    "Name": "闪避恢复",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       15001
@@ -934,19 +1259,41 @@
   },
   {
     "Id": 15003,
-    "Name": "焚心",
+    "Name": "重击提升",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       15001
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202103,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202103,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202103,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 15004,
-    "Name": "焚心",
+    "Name": "绝地希望",
     "Occ": 1,
     "Lv": 1,
     "Type": 5,
@@ -955,120 +1302,376 @@
       15003
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100047
+        }
+      ]
+    ]
   },
   {
     "Id": 15005,
-    "Name": "焚心",
+    "Name": "深渊炸弹",
     "Occ": 1,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 5,
     "PreId": [
       15004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 2010141
+        }
+      ]
+    ]
   },
   {
     "Id": 15006,
-    "Name": "焚心",
+    "Name": "技能触发",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       15005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100080,
+            10100081,
+            10100082,
+            10100083,
+            10100084
+          ],
+          "BuffId": 90110030
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100080,
+            10100081,
+            10100082,
+            10100083,
+            10100084
+          ],
+          "BuffId": 90110031
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100080,
+            10100081,
+            10100082,
+            10100083,
+            10100084
+          ],
+          "BuffId": 90110032
+        }
+      ]
+    ]
   },
   {
     "Id": 15007,
-    "Name": "焚心",
+    "Name": "暴击提升",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       15005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200103,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200103,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200103,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 15008,
-    "Name": "焚心",
+    "Name": "冷却时间",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       15005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100080,
+            10100081,
+            10100082,
+            10100083,
+            10100084
+          ],
+          "Attribute": 4,
+          "Value": 1.5
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100080,
+            10100081,
+            10100082,
+            10100083,
+            10100084
+          ],
+          "Attribute": 4,
+          "Value": 3
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100080,
+            10100081,
+            10100082,
+            10100083,
+            10100084
+          ],
+          "Attribute": 4,
+          "Value": 4.5
+        }
+      ]
+    ]
   },
   {
     "Id": 16001,
-    "Name": "焚心",
+    "Name": "怪物抵抗",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       11004,
       12004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223203,
+          "Value": 0.1
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223303,
+          "Value": 0.1
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223203,
+          "Value": 0.15
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223303,
+          "Value": 0.15
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223203,
+          "Value": 0.2
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223303,
+          "Value": 0.2
+        }
+      ]
+    ]
   },
   {
     "Id": 16002,
-    "Name": "焚心",
+    "Name": "物理穿透",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       12004,
       13004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202203,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202203,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202203,
+          "Value": 0.06
+        }
+      ]
+    ]
   },
   {
     "Id": 16003,
-    "Name": "焚心",
+    "Name": "闪避提升",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       13004,
       14004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200303,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200303,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200303,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 16004,
-    "Name": "焚心",
+    "Name": "攻击上升",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       14004,
       15004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100302,
+          "Value": 0.01
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100402,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100302,
+          "Value": 0.02
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100402,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100302,
+          "Value": 0.03
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100402,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 16005,
-    "Name": "焚心",
+    "Name": "重力之击",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       15004,
       11004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100048
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100049
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100050
+        }
+      ]
+    ]
   },
   {
     "Id": 17001,
@@ -1102,7 +1705,7 @@
   },
   {
     "Id": 21001,
-    "Name": "焚心",
+    "Name": "冰封冷却",
     "Occ": 2,
     "Lv": 1,
     "Type": 1,
@@ -1113,112 +1716,166 @@
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100402,
-          "Value": 0.01
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100402,
-          "Value": 0.02
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100402,
-          "Value": 0.03
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 21002,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
-    "Type": 1,
-    "PreId": [
-      21001
-    ],
-    "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1120002,
-            1120003,
-            1120004,
-            1120005,
-            1120006
+            10100038,
+            10100039,
+            10100040,
+            10100041,
+            10100042,
+            69100080,
+            69100081,
+            69100082,
+            69100083,
+            69100084,
+            69100085,
+            69100086,
+            69100087,
+            69100088,
+            69100089,
+            69100090,
+            69100091,
+            69100092,
+            69100093,
+            69100094
           ],
           "Attribute": 4,
-          "Value": 2
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 21003,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
-    "Type": 1,
-    "PreId": [
-      21001
-    ],
-    "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120002,
-            1120003,
-            1120004,
-            1120005,
-            1120006
-          ],
-          "Attribute": 2,
-          "Value": 0.3
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120002,
-            1120003,
-            1120004,
-            1120005,
-            1120006
-          ],
-          "Attribute": 2,
-          "Value": 0.6
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120002,
-            1120003,
-            1120004,
-            1120005,
-            1120006
-          ],
-          "Attribute": 2,
           "Value": 1
         }
       ]
     ]
   },
   {
+    "Id": 21002,
+    "Name": "技能提升",
+    "Occ": 2,
+    "Lv": 3,
+    "Type": 1,
+    "PreId": [
+      21001
+    ],
+    "NeedKillBoss": [],
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200603,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200603,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200603,
+          "Value": 0.03
+        }
+      ]
+    ]
+  },
+  {
+    "Id": 21003,
+    "Name": "技能伤害",
+    "Occ": 2,
+    "Lv": 3,
+    "Type": 1,
+    "PreId": [
+      21001
+    ],
+    "NeedKillBoss": [],
+    "AddPropreList": [
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100038,
+          "NewSkillId": 69100080
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100039,
+          "NewSkillId": 69100081
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100040,
+          "NewSkillId": 69100082
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100041,
+          "NewSkillId": 69100083
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100042,
+          "NewSkillId": 69100084
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100038,
+          "NewSkillId": 69100085
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100039,
+          "NewSkillId": 69100086
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100040,
+          "NewSkillId": 69100087
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100041,
+          "NewSkillId": 69100088
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100042,
+          "NewSkillId": 69100089
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100038,
+          "NewSkillId": 69100090
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100039,
+          "NewSkillId": 69100091
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100040,
+          "NewSkillId": 69100092
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100041,
+          "NewSkillId": 69100093
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100042,
+          "NewSkillId": 69100094
+        }
+      ]
+    ]
+  },
+  {
     "Id": 21004,
-    "Name": "焚心",
+    "Name": "攻击触发",
     "Occ": 2,
     "Lv": 1,
     "Type": 1,
@@ -1230,22 +1887,17 @@
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 6,
-          "Value": 1000001
+          "$type": "SkillIdAdd",
+          "SkillId": 69100111
         }
       ]
     ]
   },
   {
     "Id": 21005,
-    "Name": "焚心",
+    "Name": "燃烧之地",
     "Occ": 2,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 1,
     "PreId": [
       21004
@@ -1254,53 +1906,17 @@
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120012,
-            1120013,
-            1120014,
-            1120015,
-            1120016
-          ],
-          "Attribute": 2,
-          "Value": 0.3
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120012,
-            1120013,
-            1120014,
-            1120015,
-            1120016
-          ],
-          "Attribute": 2,
-          "Value": 0.6
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120012,
-            1120013,
-            1120014,
-            1120015,
-            1120016
-          ],
-          "Attribute": 2,
-          "Value": 1
+          "$type": "SkillIdAdd",
+          "SkillId": 2020101
         }
       ]
     ]
   },
   {
     "Id": 21006,
-    "Name": "焚心",
+    "Name": "炎龙印记",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 1,
     "PreId": [
       21005
@@ -1309,72 +1925,95 @@
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
+          "$type": "BuffIdAdd",
           "SkillIds": [
-            1120012,
-            1120013,
-            1120014,
-            1120015,
-            1120016
+            10100086,
+            10100087,
+            10100088,
+            10100089,
+            10100090,
+            69100095,
+            69100096,
+            69100097,
+            69100098,
+            69100099,
+            69100100,
+            69100101,
+            69100102,
+            69100103,
+            69100104,
+            69100105,
+            69100106,
+            69100107,
+            69100108,
+            69100109
           ],
-          "Attribute": 6,
-          "Value": 11200110
+          "BuffId": 90110008
         }
       ],
       [
         {
-          "$type": "SkillPropertyAdd",
+          "$type": "BuffIdAdd",
           "SkillIds": [
-            1120012,
-            1120013,
-            1120014,
-            1120015,
-            1120016
+            10100086,
+            10100087,
+            10100088,
+            10100089,
+            10100090,
+            69100095,
+            69100096,
+            69100097,
+            69100098,
+            69100099,
+            69100100,
+            69100101,
+            69100102,
+            69100103,
+            69100104,
+            69100105,
+            69100106,
+            69100107,
+            69100108,
+            69100109
           ],
-          "Attribute": 6,
-          "Value": 11200111
+          "BuffId": 90110009
         }
       ],
       [
         {
-          "$type": "SkillPropertyAdd",
+          "$type": "BuffIdAdd",
           "SkillIds": [
-            1120012,
-            1120013,
-            1120014,
-            1120015,
-            1120016
+            10100086,
+            10100087,
+            10100088,
+            10100089,
+            10100090,
+            69100095,
+            69100096,
+            69100097,
+            69100098,
+            69100099,
+            69100100,
+            69100101,
+            69100102,
+            69100103,
+            69100104,
+            69100105,
+            69100106,
+            69100107,
+            69100108,
+            69100109
           ],
-          "Attribute": 6,
-          "Value": 11200112
+          "BuffId": 90110010
         }
       ]
     ]
   },
   {
     "Id": 21007,
-    "Name": "焚心",
+    "Name": "普攻提升",
     "Occ": 2,
-    "Lv": 1,
-    "Type": 1,
-    "PreId": [
-      21005
-    ],
-    "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1302001
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 21008,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 1,
     "PreId": [
       21005
@@ -1384,43 +2023,123 @@
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 202103,
-          "Value": 0.01
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 202103,
+          "NumericKey": 202703,
           "Value": 0.02
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 202103,
-          "Value": 0.03
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 202103,
+          "NumericKey": 202703,
           "Value": 0.04
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 202103,
-          "Value": 0.05
+          "NumericKey": 202703,
+          "Value": 0.06
+        }
+      ]
+    ]
+  },
+  {
+    "Id": 21008,
+    "Name": "燃烧伤害",
+    "Occ": 2,
+    "Lv": 3,
+    "Type": 1,
+    "PreId": [
+      21005
+    ],
+    "NeedKillBoss": [],
+    "AddPropreList": [
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100086,
+          "NewSkillId": 69100095
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100087,
+          "NewSkillId": 69100096
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100088,
+          "NewSkillId": 69100097
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100089,
+          "NewSkillId": 69100098
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100090,
+          "NewSkillId": 69100099
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100086,
+          "NewSkillId": 69100100
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100087,
+          "NewSkillId": 69100101
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100088,
+          "NewSkillId": 69100102
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100089,
+          "NewSkillId": 69100103
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100090,
+          "NewSkillId": 69100104
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100086,
+          "NewSkillId": 69100105
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100087,
+          "NewSkillId": 69100106
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100088,
+          "NewSkillId": 69100107
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100089,
+          "NewSkillId": 69100108
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100090,
+          "NewSkillId": 69100109
         }
       ]
     ]
   },
   {
     "Id": 22001,
-    "Name": "焚心",
+    "Name": "破冰冷却",
     "Occ": 2,
     "Lv": 1,
     "Type": 2,
@@ -1429,256 +2148,28 @@
     "AddPropreList": [
       [
         {
-          "$type": "SkillIdAdd",
-          "SkillId": 1302003
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 22002,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
-    "Type": 2,
-    "PreId": [
-      22001
-    ],
-    "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 2,
-          "Value": 0.03
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 2,
-          "Value": 0.06
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 2,
-          "Value": 0.09
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 2,
-          "Value": 0.12
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 2,
-          "Value": 0.15
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 22003,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
-    "Type": 2,
-    "PreId": [
-      22001
-    ],
-    "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 6,
-          "Value": 12001010
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 22004,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
-    "Type": 2,
-    "PreId": [
-      22002,
-      22003
-    ],
-    "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120022,
-            1120023,
-            1120024,
-            1120025,
-            1120026
-          ],
-          "Attribute": 2,
-          "Value": 0.2
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120022,
-            1120023,
-            1120024,
-            1120025,
-            1120026
-          ],
-          "Attribute": 2,
-          "Value": 0.4
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120022,
-            1120023,
-            1120024,
-            1120025,
-            1120026
-          ],
-          "Attribute": 2,
-          "Value": 0.6
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120022,
-            1120023,
-            1120024,
-            1120025,
-            1120026
-          ],
-          "Attribute": 2,
-          "Value": 0.8
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120022,
-            1120023,
-            1120024,
-            1120025,
-            1120026
-          ],
-          "Attribute": 2,
-          "Value": 1
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 22005,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 3,
-    "Type": 2,
-    "PreId": [
-      22004
-    ],
-    "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.01
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.02
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.03
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.04
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.05
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 22006,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
-    "Type": 2,
-    "PreId": [
-      22005
-    ],
-    "NeedKillBoss": [],
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120022,
-            1120023,
-            1120024,
-            1120025,
-            1120026
+            10100044,
+            10100045,
+            10100046,
+            10100047,
+            10100048,
+            69100065,
+            69100066,
+            69100067,
+            69100068,
+            69100069,
+            69100070,
+            69100071,
+            69100072,
+            69100073,
+            69100074,
+            69100075,
+            69100076,
+            69100077,
+            69100078,
+            69100079
           ],
           "Attribute": 4,
           "Value": 1
@@ -1687,58 +2178,185 @@
     ]
   },
   {
-    "Id": 22007,
-    "Name": "焚心",
+    "Id": 22002,
+    "Name": "攻击上升",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
-      22005
+      22001
     ],
     "NeedKillBoss": [],
     "AddPropreList": [
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 204103,
+          "NumericKey": 100302,
+          "Value": 0.01
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100402,
           "Value": 0.01
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 204103,
+          "NumericKey": 100302,
+          "Value": 0.02
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100402,
           "Value": 0.02
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 204103,
+          "NumericKey": 100302,
           "Value": 0.03
-        }
-      ],
-      [
+        },
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 204103,
-          "Value": 0.04
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 204103,
-          "Value": 0.05
+          "NumericKey": 100402,
+          "Value": 0.03
         }
       ]
     ]
   },
   {
-    "Id": 22008,
-    "Name": "焚心",
+    "Id": 22003,
+    "Name": "破冰易伤",
+    "Occ": 2,
+    "Lv": 3,
+    "Type": 2,
+    "PreId": [
+      22001
+    ],
+    "NeedKillBoss": [],
+    "AddPropreList": [
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100044,
+          "NewSkillId": 69100065
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100045,
+          "NewSkillId": 69100066
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100046,
+          "NewSkillId": 69100067
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100047,
+          "NewSkillId": 69100068
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100048,
+          "NewSkillId": 69100069
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100044,
+          "NewSkillId": 69100070
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100045,
+          "NewSkillId": 69100071
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100046,
+          "NewSkillId": 69100072
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100047,
+          "NewSkillId": 69100073
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100048,
+          "NewSkillId": 69100074
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100044,
+          "NewSkillId": 69100075
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100045,
+          "NewSkillId": 69100076
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100046,
+          "NewSkillId": 69100077
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100047,
+          "NewSkillId": 69100078
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100048,
+          "NewSkillId": 69100079
+        }
+      ]
+    ]
+  },
+  {
+    "Id": 22004,
+    "Name": "攻击触发",
     "Occ": 2,
     "Lv": 1,
+    "Type": 2,
+    "PreId": [
+      22002,
+      22003
+    ],
+    "NeedKillBoss": [],
+    "AddPropreList": []
+  },
+  {
+    "Id": 22005,
+    "Name": "爆炸烈焰",
+    "Occ": 2,
+    "Lv": 1,
+    "Type": 2,
+    "PreId": [
+      22004
+    ],
+    "NeedKillBoss": [],
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 2020111
+        }
+      ]
+    ]
+  },
+  {
+    "Id": 22006,
+    "Name": "爆炸冷却",
+    "Occ": 2,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       22005
@@ -1747,15 +2365,140 @@
     "AddPropreList": [
       [
         {
-          "$type": "SkillIdAdd",
-          "SkillId": 1302004
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100092,
+            10100093,
+            10100094,
+            10100095,
+            10100096
+          ],
+          "Attribute": 4,
+          "Value": 1
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100092,
+            10100093,
+            10100094,
+            10100095,
+            10100096
+          ],
+          "Attribute": 4,
+          "Value": 2
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100092,
+            10100093,
+            10100094,
+            10100095,
+            10100096
+          ],
+          "Attribute": 4,
+          "Value": 3
+        }
+      ]
+    ]
+  },
+  {
+    "Id": 22007,
+    "Name": "攻击速度",
+    "Occ": 2,
+    "Lv": 3,
+    "Type": 2,
+    "PreId": [
+      22005
+    ],
+    "NeedKillBoss": [],
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 205003,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 205003,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 205003,
+          "Value": 0.06
+        }
+      ]
+    ]
+  },
+  {
+    "Id": 22008,
+    "Name": "技能伤害",
+    "Occ": 2,
+    "Lv": 3,
+    "Type": 2,
+    "PreId": [
+      22005
+    ],
+    "NeedKillBoss": [],
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100092,
+            10100093,
+            10100094,
+            10100095,
+            10100096
+          ],
+          "Attribute": 7,
+          "Value": 0.2
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100092,
+            10100093,
+            10100094,
+            10100095,
+            10100096
+          ],
+          "Attribute": 7,
+          "Value": 0.4
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100092,
+            10100093,
+            10100094,
+            10100095,
+            10100096
+          ],
+          "Attribute": 7,
+          "Value": 0.6
         }
       ]
     ]
   },
   {
     "Id": 23001,
-    "Name": "焚心",
+    "Name": "圣御眩晕",
     "Occ": 2,
     "Lv": 1,
     "Type": 3,
@@ -1766,46 +2509,24 @@
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 223103,
-          "Value": 0.02
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 223103,
-          "Value": 0.04
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 223103,
-          "Value": 0.06
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 223103,
-          "Value": 0.08
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 223103,
-          "Value": 0.1
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100050,
+            10100051,
+            10100052,
+            10100053,
+            10100054
+          ],
+          "BuffId": 90109001
         }
       ]
     ]
   },
   {
     "Id": 23002,
-    "Name": "焚心",
+    "Name": "生命汲取",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       23001
@@ -1815,17 +2536,31 @@
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 204003,
-          "Value": 0.05
+          "NumericKey": 206603,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206603,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206603,
+          "Value": 0.03
         }
       ]
     ]
   },
   {
     "Id": 23003,
-    "Name": "焚心",
+    "Name": "圣御伤害",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       23001
@@ -1836,13 +2571,13 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1120032,
-            1120033,
-            1120034,
-            1120035,
-            1120036
+            10100050,
+            10100051,
+            10100052,
+            10100053,
+            10100054
           ],
-          "Attribute": 2,
+          "Attribute": 7,
           "Value": 0.2
         }
       ],
@@ -1850,13 +2585,13 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1120032,
-            1120033,
-            1120034,
-            1120035,
-            1120036
+            10100050,
+            10100051,
+            10100052,
+            10100053,
+            10100054
           ],
-          "Attribute": 2,
+          "Attribute": 7,
           "Value": 0.4
         }
       ],
@@ -1864,49 +2599,21 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1120032,
-            1120033,
-            1120034,
-            1120035,
-            1120036
+            10100050,
+            10100051,
+            10100052,
+            10100053,
+            10100054
           ],
-          "Attribute": 2,
+          "Attribute": 7,
           "Value": 0.6
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120032,
-            1120033,
-            1120034,
-            1120035,
-            1120036
-          ],
-          "Attribute": 2,
-          "Value": 0.8
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120032,
-            1120033,
-            1120034,
-            1120035,
-            1120036
-          ],
-          "Attribute": 2,
-          "Value": 1
         }
       ]
     ]
   },
   {
     "Id": 23004,
-    "Name": "焚心",
+    "Name": "技能命中",
     "Occ": 2,
     "Lv": 1,
     "Type": 3,
@@ -1919,16 +2626,16 @@
       [
         {
           "$type": "SkillIdAdd",
-          "SkillId": 1302005
+          "SkillId": 69100112
         }
       ]
     ]
   },
   {
     "Id": 23005,
-    "Name": "焚心",
+    "Name": "炎魔之力",
     "Occ": 2,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 3,
     "PreId": [
       23004
@@ -1937,80 +2644,150 @@
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100902,
-          "Value": 0.02
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100902,
-          "Value": 0.04
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100902,
-          "Value": 0.06
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100902,
-          "Value": 0.08
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100902,
-          "Value": 0.1
+          "$type": "SkillIdAdd",
+          "SkillId": 2020121
         }
       ]
     ]
   },
   {
     "Id": 23006,
-    "Name": "焚心",
+    "Name": "魔法释放",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       23005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100113
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100114
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100115
+        }
+      ]
+    ]
   },
   {
     "Id": 23007,
-    "Name": "焚心",
+    "Name": "怪物之伤",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       23005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223003,
+          "Value": 0.02
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223103,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223003,
+          "Value": 0.04
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223103,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223003,
+          "Value": 0.06
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223103,
+          "Value": 0.06
+        }
+      ]
+    ]
   },
   {
     "Id": 23008,
-    "Name": "焚心",
+    "Name": "时间冷却",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       23005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100098,
+            10100099,
+            10100100,
+            10100101,
+            10100102
+          ],
+          "Attribute": 4,
+          "Value": 1
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100098,
+            10100099,
+            10100100,
+            10100101,
+            10100102
+          ],
+          "Attribute": 4,
+          "Value": 2
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100098,
+            10100099,
+            10100100,
+            10100101,
+            10100102
+          ],
+          "Attribute": 4,
+          "Value": 3
+        }
+      ]
+    ]
   },
   {
     "Id": 24001,
-    "Name": "焚心",
+    "Name": "暴击攻击",
     "Occ": 2,
     "Lv": 1,
     "Type": 4,
@@ -2018,35 +2795,83 @@
     "NeedKillBoss": [
       310162
     ],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100116
+        }
+      ]
+    ]
   },
   {
     "Id": 24002,
-    "Name": "焚心",
+    "Name": "伤害减免",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       24001
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 201003,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 201003,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 201003,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 24003,
-    "Name": "焚心",
+    "Name": "暴击叠加",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       24001
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100117
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100118
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100119
+        }
+      ]
+    ]
   },
   {
     "Id": 24004,
-    "Name": "焚心",
+    "Name": "施法技能",
     "Occ": 2,
     "Lv": 1,
     "Type": 4,
@@ -2055,59 +2880,278 @@
       24003
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 204003,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 24005,
-    "Name": "焚心",
+    "Name": "火焰之力",
     "Occ": 2,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 4,
     "PreId": [
       24004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 2020131
+        }
+      ]
+    ]
   },
   {
     "Id": 24006,
-    "Name": "焚心",
+    "Name": "火焰削弱",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       24005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110044
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110045
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110046
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110047
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110048
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110049
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110050
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110051
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110052
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110053
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110054
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110055
+        }
+      ]
+    ]
   },
   {
     "Id": 24007,
-    "Name": "焚心",
+    "Name": "暴击提升",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       24005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200103,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200103,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200103,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 24008,
-    "Name": "焚心",
+    "Name": "技能冷却",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       24005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "Attribute": 4,
+          "Value": 1
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "Attribute": 4,
+          "Value": 2
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "Attribute": 4,
+          "Value": 3
+        }
+      ]
+    ]
   },
   {
     "Id": 25001,
-    "Name": "焚心",
+    "Name": "暴击本能",
     "Occ": 2,
     "Lv": 1,
     "Type": 5,
@@ -2119,31 +3163,75 @@
   },
   {
     "Id": 25002,
-    "Name": "焚心",
+    "Name": "魔法穿透",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       25001
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202303,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202303,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202303,
+          "Value": 0.06
+        }
+      ]
+    ]
   },
   {
     "Id": 25003,
-    "Name": "焚心",
+    "Name": "暴击伤害提升",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       25001
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206203,
+          "Value": 0.05
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206203,
+          "Value": 0.1
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206203,
+          "Value": 0.15
+        }
+      ]
+    ]
   },
   {
     "Id": 25004,
-    "Name": "焚心",
+    "Name": "普攻重击",
     "Occ": 2,
     "Lv": 1,
     "Type": 5,
@@ -2152,113 +3240,323 @@
       25003
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100120
+        }
+      ]
+    ]
   },
   {
     "Id": 25005,
-    "Name": "焚心",
+    "Name": "熔岩大地",
     "Occ": 2,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 5,
     "PreId": [
       25004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 2020141
+        }
+      ]
+    ]
   },
   {
     "Id": 25006,
-    "Name": "焚心",
+    "Name": "法师冷却",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       25005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004
+          ],
+          "Attribute": 4,
+          "Value": 1
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004
+          ],
+          "Attribute": 4,
+          "Value": 2
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004
+          ],
+          "Attribute": 4,
+          "Value": 3
+        }
+      ]
+    ]
   },
   {
     "Id": 25007,
-    "Name": "焚心",
+    "Name": "冷却降低",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       25005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 203603,
+          "Value": 0.015
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 203603,
+          "Value": 0.03
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 203603,
+          "Value": 0.045
+        }
+      ]
+    ]
   },
   {
     "Id": 25008,
-    "Name": "焚心",
+    "Name": "熔岩伤害",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       25005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004
+          ],
+          "Attribute": 7,
+          "Value": 0.2
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004
+          ],
+          "Attribute": 7,
+          "Value": 0.4
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004
+          ],
+          "Attribute": 7,
+          "Value": 0.6
+        }
+      ]
+    ]
   },
   {
     "Id": 26001,
-    "Name": "焚心",
+    "Name": "火焰穿透",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       21004,
       22004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202303,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202303,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202303,
+          "Value": 0.06
+        }
+      ]
+    ]
   },
   {
     "Id": 26002,
-    "Name": "焚心",
+    "Name": "技能伤害",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       22004,
       23004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200603,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200603,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200603,
+          "Value": 0.06
+        }
+      ]
+    ]
   },
   {
     "Id": 26003,
-    "Name": "焚心",
+    "Name": "重击提升",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       23004,
       24004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202103,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202103,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202103,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 26004,
-    "Name": "焚心",
+    "Name": "前冲",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       24004,
       25004
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 600000111,
+          "NewSkillId": 69100057
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 600000111,
+          "NewSkillId": 69100058
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 600000111,
+          "NewSkillId": 69100059
+        }
+      ]
+    ]
   },
   {
     "Id": 26005,
-    "Name": "焚心",
+    "Name": "护甲削弱",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       25004,

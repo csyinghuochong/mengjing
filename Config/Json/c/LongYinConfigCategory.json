@@ -1,7 +1,7 @@
 [
   {
     "Id": 11001,
-    "Name": "焚心",
+    "Name": "魔焰伤害",
     "Occ": 1,
     "Lv": 1,
     "Type": 1,
@@ -10,63 +10,152 @@
       310160
     ],
     "Icon": "10001",
-    "Des": "攻击永久提升1%。",
+    "Des": "技能:魔焰地裂的技能冷却时间降低1秒",
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100402,
-          "Value": 0.01
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100020,
+            10100021,
+            10100022,
+            10100023,
+            10100024,
+            69100001,
+            69100002,
+            69100003,
+            69100004,
+            69100005,
+            69100006,
+            69100007,
+            69100008,
+            69100009,
+            69100010,
+            69100011,
+            69100012,
+            69100013,
+            69100014,
+            69100015
+          ],
+          "Attribute": 4,
+          "Value": 1
         }
       ]
     ]
   },
   {
     "Id": 11002,
-    "Name": "焚心",
+    "Name": "魔神本能",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 1,
     "PreId": [
       11001
     ],
     "NeedKillBoss": [],
     "Icon": "10002",
-    "Des": "魔焰地裂会对目标释放爆裂状态,3秒后对范围内造成200%爆炸伤害。",
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110002,
-            1110003,
-            1110004,
-            1110005,
-            1110006
-          ],
-          "Attribute": 6,
-          "Value": 11100010
-        }
-      ]
-    ]
+    "Des": "【效果未启用】普攻吸血率提升1%/2%/3%。",
+    "AddPropreList": []
   },
   {
     "Id": 11003,
-    "Name": "焚心",
+    "Name": "技能伤害",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 1,
     "PreId": [
       11001
     ],
     "NeedKillBoss": [],
     "Icon": "10003",
-    "Des": "前冲距离延长2码/。",
-    "AddPropreList": []
+    "Des": "技能:魔焰地裂的技能伤害系数提升20%/40%/60%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100020,
+          "NewSkillId": 69100001
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100021,
+          "NewSkillId": 69100002
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100022,
+          "NewSkillId": 69100003
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100023,
+          "NewSkillId": 69100004
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100024,
+          "NewSkillId": 69100005
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100020,
+          "NewSkillId": 69100006
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100021,
+          "NewSkillId": 69100007
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100022,
+          "NewSkillId": 69100008
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100023,
+          "NewSkillId": 69100009
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100024,
+          "NewSkillId": 69100010
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100020,
+          "NewSkillId": 69100011
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100021,
+          "NewSkillId": 69100012
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100022,
+          "NewSkillId": 69100013
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100023,
+          "NewSkillId": 69100014
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100024,
+          "NewSkillId": 69100015
+        }
+      ]
+    ]
   },
   {
     "Id": 11004,
-    "Name": "焚心",
+    "Name": "攻击触发",
     "Occ": 1,
     "Lv": 1,
     "Type": 1,
@@ -76,164 +165,137 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10004",
-    "Des": "魔焰地裂会使目标受到伤害提升10%,持续5秒。",
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110002,
-            1110003,
-            1110004,
-            1110005,
-            1110006
-          ],
-          "Attribute": 6,
-          "Value": 11100011
-        }
-      ]
-    ]
+    "Des": "【效果未启用】每次普通攻击有概率触发魔焰地裂技能,且不与本体技能共享",
+    "AddPropreList": []
   },
   {
     "Id": 11005,
-    "Name": "焚心",
+    "Name": "魔魂爆发",
     "Occ": 1,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 1,
     "PreId": [
       11004
     ],
     "NeedKillBoss": [],
     "Icon": "10005",
-    "Des": "幻影跃击伤害提升30%/60%/100%。",
+    "Des": "立即对自身范围内的怪物造成225%攻击伤害+750点固定伤害,并将附近区域的怪物快速拉进到范围内。",
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110012,
-            1110013,
-            1110014,
-            1110015,
-            1110016
-          ],
-          "Attribute": 2,
-          "Value": 0.3
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110012,
-            1110013,
-            1110014,
-            1110015,
-            1110016
-          ],
-          "Attribute": 2,
-          "Value": 0.6
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110012,
-            1110013,
-            1110014,
-            1110015,
-            1110016
-          ],
-          "Attribute": 2,
-          "Value": 1
+          "$type": "SkillIdAdd",
+          "SkillId": 2010101
         }
       ]
     ]
   },
   {
     "Id": 11006,
-    "Name": "焚心",
+    "Name": "灼烧印记",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 1,
     "PreId": [
       11005
     ],
     "NeedKillBoss": [],
     "Icon": "10006",
-    "Des": "魔焰地裂使目标移动速度降低30%，持续3秒。",
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110002,
-            1110003,
-            1110004,
-            1110005,
-            1110006
-          ],
-          "Attribute": 6,
-          "Value": 11100012
-        }
-      ]
-    ]
+    "Des": "【效果未启用】使用魔魂爆发技能有10%/15%/20%概率对目标释放灼烧状态,每秒损失50%攻击伤害,持续6秒",
+    "AddPropreList": []
   },
   {
     "Id": 11007,
-    "Name": "焚心",
+    "Name": "移动速度",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 1,
     "PreId": [
       11005
     ],
     "NeedKillBoss": [],
     "Icon": "10007",
-    "Des": "释放旋舞之影使自身的移动速度提升50%,持续3秒。",
+    "Des": "移动速度永久提升3%/6%/10%",
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110022,
-            1110023,
-            1110024,
-            1110025,
-            1110026
-          ],
-          "Attribute": 6,
-          "Value": 11100010
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100902,
+          "Value": 0.03
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100902,
+          "Value": 0.06
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100902,
+          "Value": 0.1
         }
       ]
     ]
   },
   {
     "Id": 11008,
-    "Name": "焚心",
+    "Name": "炎龙印记",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 1,
     "PreId": [
       11005
     ],
     "NeedKillBoss": [],
     "Icon": "10008",
-    "Des": "技能攻击怪物伤害提升2%。",
+    "Des": "使用魔魂爆发时对目标附加炎龙印记,使其受到攻击暴击概率提升10%/20%/30%,持续3秒",
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 223103,
-          "Value": 0.02
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100056,
+            10100057,
+            10100058,
+            10100059,
+            10100060
+          ],
+          "BuffId": 90110008
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100056,
+            10100057,
+            10100058,
+            10100059,
+            10100060
+          ],
+          "BuffId": 90110009
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100056,
+            10100057,
+            10100058,
+            10100059,
+            10100060
+          ],
+          "BuffId": 90110010
         }
       ]
     ]
   },
   {
     "Id": 12001,
-    "Name": "焚心",
+    "Name": "旋舞重击",
     "Occ": 1,
     "Lv": 1,
     "Type": 2,
@@ -242,90 +304,144 @@
       310161
     ],
     "Icon": "10009",
-    "Des": "描述。。。。",
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1301002
-        }
-      ]
-    ]
+    "Des": "【效果未启用】使用旋舞之影对目标造成伤害有20%概率将目标的防御降至0，持续3秒",
+    "AddPropreList": []
   },
   {
     "Id": 12002,
-    "Name": "焚心",
+    "Name": "伤害上升",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       12001
     ],
     "NeedKillBoss": [],
     "Icon": "10010",
-    "Des": "描述。。。。",
+    "Des": "造成的伤害加成提升1%/2%/3%",
     "AddPropreList": [
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 200303,
+          "NumericKey": 200903,
           "Value": 0.01
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 200303,
+          "NumericKey": 200903,
           "Value": 0.02
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 200303,
+          "NumericKey": 200903,
           "Value": 0.03
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200303,
-          "Value": 0.04
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200303,
-          "Value": 0.05
         }
       ]
     ]
   },
   {
     "Id": 12003,
-    "Name": "焚心",
+    "Name": "旋舞伤害",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       12001
     ],
     "NeedKillBoss": [],
     "Icon": "10011",
-    "Des": "描述。。。。",
+    "Des": "旋舞之影技能伤害系数提升10%/20%/30%",
     "AddPropreList": [
       [
         {
-          "$type": "SkillIdAdd",
-          "SkillId": 1301003
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100026,
+          "NewSkillId": 69100016
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100027,
+          "NewSkillId": 69100017
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100028,
+          "NewSkillId": 69100018
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100029,
+          "NewSkillId": 69100019
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100030,
+          "NewSkillId": 69100020
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100026,
+          "NewSkillId": 69100021
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100027,
+          "NewSkillId": 69100022
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100028,
+          "NewSkillId": 69100023
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100029,
+          "NewSkillId": 69100024
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100030,
+          "NewSkillId": 69100025
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100026,
+          "NewSkillId": 69100026
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100027,
+          "NewSkillId": 69100027
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100028,
+          "NewSkillId": 69100028
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100029,
+          "NewSkillId": 69100029
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100030,
+          "NewSkillId": 69100030
         }
       ]
     ]
   },
   {
     "Id": 12004,
-    "Name": "焚心",
+    "Name": "旋舞之影",
     "Occ": 1,
     "Lv": 1,
     "Type": 2,
@@ -335,229 +451,199 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10012",
-    "Des": "描述。。。。",
+    "Des": "释放旋舞之影时，移动速度提升50%，持续4秒。",
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
+          "$type": "BuffInitIdAdd",
           "SkillIds": [
-            1110022,
-            1110023,
-            1110024,
-            1110025,
-            1110026
+            10100026,
+            10100027,
+            10100028,
+            10100029,
+            10100030,
+            69100016,
+            69100017,
+            69100018,
+            69100019,
+            69100020,
+            69100021,
+            69100022,
+            69100023,
+            69100024,
+            69100025,
+            69100026,
+            69100027,
+            69100028,
+            69100029,
+            69100030
           ],
-          "Attribute": 2,
-          "Value": 0.08
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110022,
-            1110023,
-            1110024,
-            1110025,
-            1110026
-          ],
-          "Attribute": 2,
-          "Value": 0.16
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110022,
-            1110023,
-            1110024,
-            1110025,
-            1110026
-          ],
-          "Attribute": 2,
-          "Value": 0.24
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110022,
-            1110023,
-            1110024,
-            1110025,
-            1110026
-          ],
-          "Attribute": 2,
-          "Value": 0.32
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110022,
-            1110023,
-            1110024,
-            1110025,
-            1110026
-          ],
-          "Attribute": 2,
-          "Value": 0.4
+          "BuffId": 90110001
         }
       ]
     ]
   },
   {
     "Id": 12005,
-    "Name": "焚心",
+    "Name": "魔魂状态",
     "Occ": 1,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 2,
     "PreId": [
       12004
     ],
     "NeedKillBoss": [],
     "Icon": "10013",
-    "Des": "描述。。。。",
+    "Des": "开启后强制驱散眩晕状态并附加3秒霸体,损失当前15%的生命且每秒损失当前1%生命,触发魔魂状态：攻击提升600点并增强额外增强50%的普通攻击伤害并,每次普通攻击可以吸取20%的伤害转换成自身的生命值,且自身攻击速度和移动速度提升20%。",
     "AddPropreList": [
       [
         {
           "$type": "SkillIdAdd",
-          "SkillId": 1301006
-        }
-      ],
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1301007
-        }
-      ],
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1301008
-        }
-      ],
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1301009
-        }
-      ],
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1301010
+          "SkillId": 2010111
         }
       ]
     ]
   },
   {
     "Id": 12006,
-    "Name": "焚心",
+    "Name": "技能附加",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       12005
     ],
     "NeedKillBoss": [],
     "Icon": "10014",
-    "Des": "描述。。。。",
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110032,
-            1110033,
-            1110034,
-            1110035,
-            1110036
-          ],
-          "Attribute": 4,
-          "Value": 2
-        }
-      ]
-    ]
+    "Des": "【效果未启用】释放魔魂状态时,有30%/60%/100%的概率触发一次魔魂爆发技能。",
+    "AddPropreList": []
   },
   {
     "Id": 12007,
-    "Name": "焚心",
+    "Name": "普攻伤害",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       12005
     ],
     "NeedKillBoss": [],
     "Icon": "10015",
-    "Des": "描述。。。。",
+    "Des": "普攻伤害属性提升2%/4%/6%",
     "AddPropreList": [
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.01
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
+          "NumericKey": 202703,
           "Value": 0.02
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.03
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
+          "NumericKey": 202703,
           "Value": 0.04
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.05
+          "NumericKey": 202703,
+          "Value": 0.06
         }
       ]
     ]
   },
   {
     "Id": 12008,
-    "Name": "焚心",
+    "Name": "力量上升",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       12005
     ],
     "NeedKillBoss": [],
     "Icon": "10016",
-    "Des": "描述。。。。",
+    "Des": "释放魔魂状态时，攻击额外提升10%/20%/30%，持续5秒。",
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 205603,
-          "Value": 0.1
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100062,
+            10100063,
+            10100064,
+            10100065,
+            10100066
+          ],
+          "BuffId": 90110011
+        },
+        {
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100062,
+            10100063,
+            10100064,
+            10100065,
+            10100066
+          ],
+          "BuffId": 90110012
+        }
+      ],
+      [
+        {
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100062,
+            10100063,
+            10100064,
+            10100065,
+            10100066
+          ],
+          "BuffId": 90110013
+        },
+        {
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100062,
+            10100063,
+            10100064,
+            10100065,
+            10100066
+          ],
+          "BuffId": 90110014
+        }
+      ],
+      [
+        {
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100062,
+            10100063,
+            10100064,
+            10100065,
+            10100066
+          ],
+          "BuffId": 90110015
+        },
+        {
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100062,
+            10100063,
+            10100064,
+            10100065,
+            10100066
+          ],
+          "BuffId": 90110016
         }
       ]
     ]
   },
   {
     "Id": 13001,
-    "Name": "焚心",
+    "Name": "幻影冲击",
     "Occ": 1,
     "Lv": 1,
     "Type": 3,
@@ -566,162 +652,173 @@
       310162
     ],
     "Icon": "10017",
-    "Des": "描述。。。。",
+    "Des": "使用幻影冲击后,攻速提升50%,持续3秒",
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 203603,
-          "Value": 0.01
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 203603,
-          "Value": 0.02
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 203603,
-          "Value": 0.03
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 203603,
-          "Value": 0.04
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 203603,
-          "Value": 0.05
+          "$type": "BuffInitIdAdd",
+          "SkillIds": [
+            10100032,
+            10100033,
+            10100034,
+            10100035,
+            10100036,
+            69100031,
+            69100032,
+            69100033,
+            69100034,
+            69100035,
+            69100036,
+            69100037,
+            69100038,
+            69100039,
+            69100040,
+            69100041,
+            69100042,
+            69100043,
+            69100044,
+            69100045
+          ],
+          "BuffId": 90110017
         }
       ]
     ]
   },
   {
     "Id": 13002,
-    "Name": "焚心",
+    "Name": "生命汲取",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       13001
     ],
     "NeedKillBoss": [],
     "Icon": "10018",
-    "Des": "描述。。。。",
+    "Des": "生命汲取属性提升1%/2%/3%",
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110012,
-            1110013,
-            1110014,
-            1110015,
-            1110016
-          ],
-          "Attribute": 4,
-          "Value": 2
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206603,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206603,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206603,
+          "Value": 0.03
         }
       ]
     ]
   },
   {
     "Id": 13003,
-    "Name": "焚心",
+    "Name": "幻影冲击伤害",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       13001
     ],
     "NeedKillBoss": [],
     "Icon": "10019",
-    "Des": "描述。。。。",
+    "Des": "幻影冲击技能伤害系数提升20%/40%/60%",
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110032,
-            1110033,
-            1110034,
-            1110035,
-            1110036
-          ],
-          "Attribute": 2,
-          "Value": 0.2
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100032,
+          "NewSkillId": 69100031
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100033,
+          "NewSkillId": 69100032
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100034,
+          "NewSkillId": 69100033
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100035,
+          "NewSkillId": 69100034
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100036,
+          "NewSkillId": 69100035
         }
       ],
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110032,
-            1110033,
-            1110034,
-            1110035,
-            1110036
-          ],
-          "Attribute": 2,
-          "Value": 0.4
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100032,
+          "NewSkillId": 69100036
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100033,
+          "NewSkillId": 69100037
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100034,
+          "NewSkillId": 69100038
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100035,
+          "NewSkillId": 69100039
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100036,
+          "NewSkillId": 69100040
         }
       ],
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110032,
-            1110033,
-            1110034,
-            1110035,
-            1110036
-          ],
-          "Attribute": 2,
-          "Value": 0.6
-        }
-      ],
-      [
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100032,
+          "NewSkillId": 69100041
+        },
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110032,
-            1110033,
-            1110034,
-            1110035,
-            1110036
-          ],
-          "Attribute": 2,
-          "Value": 0.8
-        }
-      ],
-      [
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100033,
+          "NewSkillId": 69100042
+        },
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1110032,
-            1110033,
-            1110034,
-            1110035,
-            1110036
-          ],
-          "Attribute": 2,
-          "Value": 1
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100034,
+          "NewSkillId": 69100043
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100035,
+          "NewSkillId": 69100044
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100036,
+          "NewSkillId": 69100045
         }
       ]
     ]
   },
   {
     "Id": 13004,
-    "Name": "焚心",
+    "Name": "重击之击",
     "Occ": 1,
     "Lv": 1,
     "Type": 3,
@@ -731,137 +828,142 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10020",
-    "Des": "描述。。。。",
+    "Des": "普通攻击有10%概率将目标的防御降至0，持续3秒",
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 204003,
-          "Value": 0.1
+          "$type": "SkillIdAdd",
+          "SkillId": 69100046
         }
       ]
     ]
   },
   {
     "Id": 13005,
-    "Name": "焚心",
+    "Name": "雷霆一击",
     "Occ": 1,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 3,
     "PreId": [
       13004
     ],
     "NeedKillBoss": [],
     "Icon": "10021",
-    "Des": "描述。。。。",
+    "Des": "对当前目标造成275%伤害,并造成1秒眩晕效果,并使其产生易伤效果,受到伤害额外提升18%,持续3秒",
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200001,
-            1200002,
-            1200003
-          ],
-          "Attribute": 2,
-          "Value": 0.08
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200001,
-            1200002,
-            1200003
-          ],
-          "Attribute": 2,
-          "Value": 0.16
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200001,
-            1200002,
-            1200003
-          ],
-          "Attribute": 2,
-          "Value": 0.24
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200001,
-            1200002,
-            1200003
-          ],
-          "Attribute": 2,
-          "Value": 0.32
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200001,
-            1200002,
-            1200003
-          ],
-          "Attribute": 2,
-          "Value": 0.4
+          "$type": "SkillIdAdd",
+          "SkillId": 2010121
         }
       ]
     ]
   },
   {
     "Id": 13006,
-    "Name": "焚心",
+    "Name": "雷霆爆发",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       13005
     ],
     "NeedKillBoss": [],
     "Icon": "10001",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "主动施法时有2%/4%/6%概率对选中的目标额外释放雷霆一击。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100051
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100052
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100053
+        }
+      ]
+    ]
   },
   {
     "Id": 13007,
-    "Name": "焚心",
+    "Name": "冷却缩减",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       13005
     ],
     "NeedKillBoss": [],
     "Icon": "10002",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "技能冷却时间降低1.5%/3%/4.5%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 203603,
+          "Value": 0.015
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 203603,
+          "Value": 0.03
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 203603,
+          "Value": 0.045
+        }
+      ]
+    ]
   },
   {
     "Id": 13008,
-    "Name": "焚心",
+    "Name": "雷霆普攻",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       13005
     ],
     "NeedKillBoss": [],
     "Icon": "10003",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "普通攻击有4%/8%/12%概率对目标造成雷霆一击",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100054
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100055
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100056
+        }
+      ]
+    ]
   },
   {
     "Id": 14001,
-    "Name": "焚心",
+    "Name": "暴击恢复",
     "Occ": 1,
     "Lv": 1,
     "Type": 4,
@@ -870,40 +972,88 @@
       310163
     ],
     "Icon": "10004",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "每次暴击恢复自身生命的2% (内置冷却:1秒)",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100060
+        }
+      ]
+    ]
   },
   {
     "Id": 14002,
-    "Name": "焚心",
+    "Name": "前冲",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       14001
     ],
     "NeedKillBoss": [],
     "Icon": "10005",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "前冲距离延长2码,4码,6码距离",
+    "AddPropreList": [
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 600000111,
+          "NewSkillId": 69100057
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 600000111,
+          "NewSkillId": 69100058
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 600000111,
+          "NewSkillId": 69100059
+        }
+      ]
+    ]
   },
   {
     "Id": 14003,
-    "Name": "焚心",
+    "Name": "英勇恢复",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       14001
     ],
     "NeedKillBoss": [],
     "Icon": "10006",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "每次主动施法恢复自身最大生命的1%/2%/3%。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100061
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100062
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100063
+        }
+      ]
+    ]
   },
   {
     "Id": 14004,
-    "Name": "焚心",
+    "Name": "生命护卫",
     "Occ": 1,
     "Lv": 1,
     "Type": 4,
@@ -913,68 +1063,243 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10007",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "当生命降低50%时,自身受到的伤害降低50%,持续6秒   (45秒冷却时间)",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100064
+        }
+      ]
+    ]
   },
   {
     "Id": 14005,
-    "Name": "焚心",
+    "Name": "崩裂之击",
     "Occ": 1,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 4,
     "PreId": [
       14004
     ],
     "NeedKillBoss": [],
     "Icon": "10008",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "立即跳跃至目标区域并对其怪物造成225%攻击伤害+750点固定伤害,并使目标眩晕1秒。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 2010131
+        }
+      ]
+    ]
   },
   {
     "Id": 14006,
-    "Name": "焚心",
+    "Name": "崩裂削防",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       14005
     ],
     "NeedKillBoss": [],
     "Icon": "10009",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "使用崩裂之击对目标造成伤害后,使其物防和魔防属性降低33%/66%/100%,持续3秒.",
+    "AddPropreList": [
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110022
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110023
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110024
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110025
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110026
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110027
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110028
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110029
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110002
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110003
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110004
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100074,
+            10100075,
+            10100076,
+            10100077,
+            10100078
+          ],
+          "BuffId": 90110005
+        }
+      ]
+    ]
   },
   {
     "Id": 14007,
-    "Name": "焚心",
+    "Name": "攻击速度",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       14005
     ],
     "NeedKillBoss": [],
     "Icon": "10010",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "普通攻击速度提升2%/4%/6%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 205003,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 205003,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 205003,
+          "Value": 0.06
+        }
+      ]
+    ]
   },
   {
     "Id": 14008,
-    "Name": "焚心",
+    "Name": "崩裂之击",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       14005
     ],
     "NeedKillBoss": [],
     "Icon": "10011",
-    "Des": "描述。。。。",
+    "Des": "【效果未启用】施放崩裂之击技能时,当目标血量低于50%,目标受到技能攻击的伤害额外提升10%/20%/30%,持续3秒",
     "AddPropreList": []
   },
   {
     "Id": 15001,
-    "Name": "焚心",
+    "Name": "暴击本能",
     "Occ": 1,
     "Lv": 1,
     "Type": 5,
@@ -983,40 +1308,62 @@
       310164
     ],
     "Icon": "10012",
-    "Des": "描述。。。。",
+    "Des": "【效果未启用】每隔10秒获得一次暴击触发,下一次伤害必定暴击的效果。",
     "AddPropreList": []
   },
   {
     "Id": 15002,
-    "Name": "焚心",
+    "Name": "闪避恢复",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       15001
     ],
     "NeedKillBoss": [],
     "Icon": "10013",
-    "Des": "描述。。。。",
+    "Des": "【效果未启用】每次闪避有概率恢复自身相当于自身1%/1.5%/2%的生命上限的生命值(内置冷却CD：1秒)",
     "AddPropreList": []
   },
   {
     "Id": 15003,
-    "Name": "焚心",
+    "Name": "重击提升",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       15001
     ],
     "NeedKillBoss": [],
     "Icon": "10014",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "重击概率永久提升1%/2%/3%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202103,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202103,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202103,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 15004,
-    "Name": "焚心",
+    "Name": "绝地希望",
     "Occ": 1,
     "Lv": 1,
     "Type": 5,
@@ -1026,70 +1373,189 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10015",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "在生命值低于10%时,立即回复自身20%最大生命,并使自身造成伤害提升25%,持续6秒，120秒冷却时间",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100047
+        }
+      ]
+    ]
   },
   {
     "Id": 15005,
-    "Name": "焚心",
+    "Name": "深渊炸弹",
     "Occ": 1,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 5,
     "PreId": [
       15004
     ],
     "NeedKillBoss": [],
     "Icon": "10016",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "在目标区域上方凝聚巨型炸弹，炸弹缓缓向地面降落，每秒造成100%伤害,并使其移动速度降低10%,持续3秒,状态可叠加5层。落地后立即对范围内造成400%攻击伤害+1000点固定伤害，并额外造成2秒眩晕。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 2010141
+        }
+      ]
+    ]
   },
   {
     "Id": 15006,
-    "Name": "焚心",
+    "Name": "技能触发",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       15005
     ],
     "NeedKillBoss": [],
     "Icon": "10017",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "深渊炸弹每次触碰到敌人会对目标触发感电状态,使其额外受到10%/20%/30%伤害,持续3秒",
+    "AddPropreList": [
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100080,
+            10100081,
+            10100082,
+            10100083,
+            10100084
+          ],
+          "BuffId": 90110030
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100080,
+            10100081,
+            10100082,
+            10100083,
+            10100084
+          ],
+          "BuffId": 90110031
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100080,
+            10100081,
+            10100082,
+            10100083,
+            10100084
+          ],
+          "BuffId": 90110032
+        }
+      ]
+    ]
   },
   {
     "Id": 15007,
-    "Name": "焚心",
+    "Name": "暴击提升",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       15005
     ],
     "NeedKillBoss": [],
     "Icon": "10018",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "暴击概率永久提升1%/2%/3%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200103,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200103,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200103,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 15008,
-    "Name": "焚心",
+    "Name": "冷却时间",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       15005
     ],
     "NeedKillBoss": [],
     "Icon": "10019",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "深渊炸弹技能冷却时间降低1.5秒/3秒/4.5秒",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100080,
+            10100081,
+            10100082,
+            10100083,
+            10100084
+          ],
+          "Attribute": 4,
+          "Value": 1.5
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100080,
+            10100081,
+            10100082,
+            10100083,
+            10100084
+          ],
+          "Attribute": 4,
+          "Value": 3
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100080,
+            10100081,
+            10100082,
+            10100083,
+            10100084
+          ],
+          "Attribute": 4,
+          "Value": 4.5
+        }
+      ]
+    ]
   },
   {
     "Id": 16001,
-    "Name": "焚心",
+    "Name": "怪物抵抗",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       11004,
@@ -1097,14 +1563,51 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10020",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "【效果未启用】受到怪物和宠物的伤害降低10%/15%/20%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223203,
+          "Value": 0.1
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223303,
+          "Value": 0.1
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223203,
+          "Value": 0.15
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223303,
+          "Value": 0.15
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223203,
+          "Value": 0.2
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223303,
+          "Value": 0.2
+        }
+      ]
+    ]
   },
   {
     "Id": 16002,
-    "Name": "焚心",
+    "Name": "物理穿透",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       12004,
@@ -1112,14 +1615,36 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10021",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "物理穿透提升2%/4%/6%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202203,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202203,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202203,
+          "Value": 0.06
+        }
+      ]
+    ]
   },
   {
     "Id": 16003,
-    "Name": "焚心",
+    "Name": "闪避提升",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       13004,
@@ -1127,14 +1652,36 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10021",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "闪避上限永久提升1%/2%/3%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200303,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200303,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200303,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 16004,
-    "Name": "焚心",
+    "Name": "攻击上升",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       14004,
@@ -1142,14 +1689,51 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10021",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "攻击永久提升1%/2%/3%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100302,
+          "Value": 0.01
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100402,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100302,
+          "Value": 0.02
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100402,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100302,
+          "Value": 0.03
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100402,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 16005,
-    "Name": "焚心",
+    "Name": "重力之击",
     "Occ": 1,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       15004,
@@ -1157,8 +1741,27 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10021",
-    "Des": "描述。。。。",
-    "AddPropreList": []
+    "Des": "普通攻击有3%/6%/9%概率使目标防御降至0，持续3秒，冷却7秒。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100048
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100049
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100050
+        }
+      ]
+    ]
   },
   {
     "Id": 17001,
@@ -1198,7 +1801,7 @@
   },
   {
     "Id": 21001,
-    "Name": "焚心",
+    "Name": "冰封冷却",
     "Occ": 2,
     "Lv": 1,
     "Type": 1,
@@ -1207,120 +1810,174 @@
       310160
     ],
     "Icon": "10001",
-    "Des": "攻击永久提升1%/2%/3%。",
-    "AddPropreList": [
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100402,
-          "Value": 0.01
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100402,
-          "Value": 0.02
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100402,
-          "Value": 0.03
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 21002,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
-    "Type": 1,
-    "PreId": [
-      21001
-    ],
-    "NeedKillBoss": [],
-    "Icon": "10002",
-    "Des": "冰封冲击技能冷却时间缩减2秒。",
+    "Des": "冰封冲击技能冷却时间缩减1秒。",
     "AddPropreList": [
       [
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1120002,
-            1120003,
-            1120004,
-            1120005,
-            1120006
+            10100038,
+            10100039,
+            10100040,
+            10100041,
+            10100042,
+            69100080,
+            69100081,
+            69100082,
+            69100083,
+            69100084,
+            69100085,
+            69100086,
+            69100087,
+            69100088,
+            69100089,
+            69100090,
+            69100091,
+            69100092,
+            69100093,
+            69100094
           ],
           "Attribute": 4,
-          "Value": 2
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 21003,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
-    "Type": 1,
-    "PreId": [
-      21001
-    ],
-    "NeedKillBoss": [],
-    "Icon": "10003",
-    "Des": "冰封冲击伤害提升30%/60%/100%。",
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120002,
-            1120003,
-            1120004,
-            1120005,
-            1120006
-          ],
-          "Attribute": 2,
-          "Value": 0.3
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120002,
-            1120003,
-            1120004,
-            1120005,
-            1120006
-          ],
-          "Attribute": 2,
-          "Value": 0.6
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120002,
-            1120003,
-            1120004,
-            1120005,
-            1120006
-          ],
-          "Attribute": 2,
           "Value": 1
         }
       ]
     ]
   },
   {
+    "Id": 21002,
+    "Name": "技能提升",
+    "Occ": 2,
+    "Lv": 3,
+    "Type": 1,
+    "PreId": [
+      21001
+    ],
+    "NeedKillBoss": [],
+    "Icon": "10002",
+    "Des": "技能伤害提升1%/2%/3%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200603,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200603,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200603,
+          "Value": 0.03
+        }
+      ]
+    ]
+  },
+  {
+    "Id": 21003,
+    "Name": "技能伤害",
+    "Occ": 2,
+    "Lv": 3,
+    "Type": 1,
+    "PreId": [
+      21001
+    ],
+    "NeedKillBoss": [],
+    "Icon": "10003",
+    "Des": "冰封冲击伤害系数增加20%/40%/60%。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100038,
+          "NewSkillId": 69100080
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100039,
+          "NewSkillId": 69100081
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100040,
+          "NewSkillId": 69100082
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100041,
+          "NewSkillId": 69100083
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100042,
+          "NewSkillId": 69100084
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100038,
+          "NewSkillId": 69100085
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100039,
+          "NewSkillId": 69100086
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100040,
+          "NewSkillId": 69100087
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100041,
+          "NewSkillId": 69100088
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100042,
+          "NewSkillId": 69100089
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100038,
+          "NewSkillId": 69100090
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100039,
+          "NewSkillId": 69100091
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100040,
+          "NewSkillId": 69100092
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100041,
+          "NewSkillId": 69100093
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100042,
+          "NewSkillId": 69100094
+        }
+      ]
+    ]
+  },
+  {
     "Id": 21004,
-    "Name": "焚心",
+    "Name": "攻击触发",
     "Occ": 2,
     "Lv": 1,
     "Type": 1,
@@ -1330,324 +1987,460 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10004",
-    "Des": "普攻使目标移动速度降低30%,持续3秒。",
+    "Des": "每次普通攻击有5%概率对目标触发点燃,对其造成每秒75%伤害,并使其物防和魔防降低30%,持续3秒",
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 6,
-          "Value": 1000001
+          "$type": "SkillIdAdd",
+          "SkillId": 69100111
         }
       ]
     ]
   },
   {
     "Id": 21005,
-    "Name": "焚心",
+    "Name": "燃烧之地",
     "Occ": 2,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 1,
     "PreId": [
       21004
     ],
     "NeedKillBoss": [],
     "Icon": "10005",
-    "Des": "破冰飞弹伤害提升30%,60%,100%。",
+    "Des": "在目标区域进行燃烧,每秒造成100%伤害+300点固定伤害,并使其造成灼热效果,受到攻击伤害额外提升10%,持续8秒。",
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120012,
-            1120013,
-            1120014,
-            1120015,
-            1120016
-          ],
-          "Attribute": 2,
-          "Value": 0.3
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120012,
-            1120013,
-            1120014,
-            1120015,
-            1120016
-          ],
-          "Attribute": 2,
-          "Value": 0.6
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120012,
-            1120013,
-            1120014,
-            1120015,
-            1120016
-          ],
-          "Attribute": 2,
-          "Value": 1
+          "$type": "SkillIdAdd",
+          "SkillId": 2020101
         }
       ]
     ]
   },
   {
     "Id": 21006,
-    "Name": "焚心",
+    "Name": "炎龙印记",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 1,
     "PreId": [
       21005
     ],
     "NeedKillBoss": [],
     "Icon": "10006",
-    "Des": "破冰飞弹使目标受到伤害增加10%/20%/30%。",
+    "Des": "使用燃烧之地时对目标附加炎龙印记,使其受到攻击暴击概率提升10%/20%/30%,持续3秒",
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
+          "$type": "BuffIdAdd",
           "SkillIds": [
-            1120012,
-            1120013,
-            1120014,
-            1120015,
-            1120016
+            10100086,
+            10100087,
+            10100088,
+            10100089,
+            10100090,
+            69100095,
+            69100096,
+            69100097,
+            69100098,
+            69100099,
+            69100100,
+            69100101,
+            69100102,
+            69100103,
+            69100104,
+            69100105,
+            69100106,
+            69100107,
+            69100108,
+            69100109
           ],
-          "Attribute": 6,
-          "Value": 11200110
+          "BuffId": 90110008
         }
       ],
       [
         {
-          "$type": "SkillPropertyAdd",
+          "$type": "BuffIdAdd",
           "SkillIds": [
-            1120012,
-            1120013,
-            1120014,
-            1120015,
-            1120016
+            10100086,
+            10100087,
+            10100088,
+            10100089,
+            10100090,
+            69100095,
+            69100096,
+            69100097,
+            69100098,
+            69100099,
+            69100100,
+            69100101,
+            69100102,
+            69100103,
+            69100104,
+            69100105,
+            69100106,
+            69100107,
+            69100108,
+            69100109
           ],
-          "Attribute": 6,
-          "Value": 11200111
+          "BuffId": 90110009
         }
       ],
       [
         {
-          "$type": "SkillPropertyAdd",
+          "$type": "BuffIdAdd",
           "SkillIds": [
-            1120012,
-            1120013,
-            1120014,
-            1120015,
-            1120016
+            10100086,
+            10100087,
+            10100088,
+            10100089,
+            10100090,
+            69100095,
+            69100096,
+            69100097,
+            69100098,
+            69100099,
+            69100100,
+            69100101,
+            69100102,
+            69100103,
+            69100104,
+            69100105,
+            69100106,
+            69100107,
+            69100108,
+            69100109
           ],
-          "Attribute": 6,
-          "Value": 11200112
+          "BuffId": 90110010
         }
       ]
     ]
   },
   {
     "Id": 21007,
-    "Name": "焚心",
+    "Name": "普攻提升",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 1,
     "PreId": [
       21005
     ],
     "NeedKillBoss": [],
     "Icon": "10007",
-    "Des": "每次暴击有30%概率对目标附加伤害加深状态,使其受到伤害增加25%,持续3秒。",
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1302001
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 21008,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
-    "Type": 1,
-    "PreId": [
-      21005
-    ],
-    "NeedKillBoss": [],
-    "Icon": "10008",
-    "Des": "重击概率提升1%/2%/3%/4%/5%。",
+    "Des": "普通伤害提升2%/4%/6%",
     "AddPropreList": [
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 202103,
-          "Value": 0.01
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 202103,
+          "NumericKey": 202703,
           "Value": 0.02
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 202103,
-          "Value": 0.03
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 202103,
+          "NumericKey": 202703,
           "Value": 0.04
         }
       ],
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 202103,
-          "Value": 0.05
+          "NumericKey": 202703,
+          "Value": 0.06
+        }
+      ]
+    ]
+  },
+  {
+    "Id": 21008,
+    "Name": "燃烧伤害",
+    "Occ": 2,
+    "Lv": 3,
+    "Type": 1,
+    "PreId": [
+      21005
+    ],
+    "NeedKillBoss": [],
+    "Icon": "10008",
+    "Des": "使用燃烧之地攻击目标时,当目标血量低于50%时,技能伤害提升10%/20%/30%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100086,
+          "NewSkillId": 69100095
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100087,
+          "NewSkillId": 69100096
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100088,
+          "NewSkillId": 69100097
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100089,
+          "NewSkillId": 69100098
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100090,
+          "NewSkillId": 69100099
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100086,
+          "NewSkillId": 69100100
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100087,
+          "NewSkillId": 69100101
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100088,
+          "NewSkillId": 69100102
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100089,
+          "NewSkillId": 69100103
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100090,
+          "NewSkillId": 69100104
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100086,
+          "NewSkillId": 69100105
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100087,
+          "NewSkillId": 69100106
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100088,
+          "NewSkillId": 69100107
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100089,
+          "NewSkillId": 69100108
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100090,
+          "NewSkillId": 69100109
         }
       ]
     ]
   },
   {
     "Id": 22001,
-    "Name": "焚心",
+    "Name": "破冰冷却",
     "Occ": 2,
     "Lv": 1,
     "Type": 2,
     "PreId": [],
     "NeedKillBoss": [],
     "Icon": "10009",
-    "Des": "普通攻击有10%概率触发破冰飞弹。",
+    "Des": "破冰飞弹技能冷却时间缩减1秒",
     "AddPropreList": [
       [
         {
-          "$type": "SkillIdAdd",
-          "SkillId": 1302003
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100044,
+            10100045,
+            10100046,
+            10100047,
+            10100048,
+            69100065,
+            69100066,
+            69100067,
+            69100068,
+            69100069,
+            69100070,
+            69100071,
+            69100072,
+            69100073,
+            69100074,
+            69100075,
+            69100076,
+            69100077,
+            69100078,
+            69100079
+          ],
+          "Attribute": 4,
+          "Value": 1
         }
       ]
     ]
   },
   {
     "Id": 22002,
-    "Name": "焚心",
+    "Name": "攻击上升",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       22001
     ],
     "NeedKillBoss": [],
     "Icon": "10010",
-    "Des": "普通伤害提升3%/6%/9%/12%/15%。",
+    "Des": "攻击永久提升1%/2%/3%",
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 2,
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100302,
+          "Value": 0.01
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100402,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100302,
+          "Value": 0.02
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100402,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100302,
           "Value": 0.03
-        }
-      ],
-      [
+        },
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 2,
-          "Value": 0.06
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 2,
-          "Value": 0.09
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 2,
-          "Value": 0.12
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 2,
-          "Value": 0.15
+          "$type": "RolePropertyAdd",
+          "NumericKey": 100402,
+          "Value": 0.03
         }
       ]
     ]
   },
   {
     "Id": 22003,
-    "Name": "焚心",
+    "Name": "破冰易伤",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 2,
     "PreId": [
       22001
     ],
     "NeedKillBoss": [],
     "Icon": "10011",
-    "Des": "攻击目标有10%概率提升自身25%伤害,持续3秒。",
+    "Des": "破冰飞弹伤害系数增加20%/40%/60%。",
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1200101,
-            1200102
-          ],
-          "Attribute": 6,
-          "Value": 12001010
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100044,
+          "NewSkillId": 69100065
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100045,
+          "NewSkillId": 69100066
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100046,
+          "NewSkillId": 69100067
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100047,
+          "NewSkillId": 69100068
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100048,
+          "NewSkillId": 69100069
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100044,
+          "NewSkillId": 69100070
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100045,
+          "NewSkillId": 69100071
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100046,
+          "NewSkillId": 69100072
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100047,
+          "NewSkillId": 69100073
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100048,
+          "NewSkillId": 69100074
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100044,
+          "NewSkillId": 69100075
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100045,
+          "NewSkillId": 69100076
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100046,
+          "NewSkillId": 69100077
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100047,
+          "NewSkillId": 69100078
+        },
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 10100048,
+          "NewSkillId": 69100079
         }
       ]
     ]
   },
   {
     "Id": 22004,
-    "Name": "焚心",
+    "Name": "攻击触发",
     "Occ": 2,
     "Lv": 1,
     "Type": 2,
@@ -1657,19 +2450,147 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10012",
-    "Des": "圣御之击伤害提升20%/40%/60%/80%100%。",
+    "Des": "【效果未启用】每次普通攻击有概率触发破冰飞弹技能,且不与本体技能共享",
+    "AddPropreList": []
+  },
+  {
+    "Id": 22005,
+    "Name": "爆炸烈焰",
+    "Occ": 2,
+    "Lv": 1,
+    "Type": 2,
+    "PreId": [
+      22004
+    ],
+    "NeedKillBoss": [],
+    "Icon": "10013",
+    "Des": "立即对当前目标怪物造成225%攻击伤害+750点固定伤害,并使目标眩晕1秒。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 2020111
+        }
+      ]
+    ]
+  },
+  {
+    "Id": 22006,
+    "Name": "爆炸冷却",
+    "Occ": 2,
+    "Lv": 3,
+    "Type": 2,
+    "PreId": [
+      22005
+    ],
+    "NeedKillBoss": [],
+    "Icon": "10014",
+    "Des": "爆炸烈焰技能冷却时间缩减1秒/2秒/3秒。",
     "AddPropreList": [
       [
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1120022,
-            1120023,
-            1120024,
-            1120025,
-            1120026
+            10100092,
+            10100093,
+            10100094,
+            10100095,
+            10100096
           ],
-          "Attribute": 2,
+          "Attribute": 4,
+          "Value": 1
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100092,
+            10100093,
+            10100094,
+            10100095,
+            10100096
+          ],
+          "Attribute": 4,
+          "Value": 2
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100092,
+            10100093,
+            10100094,
+            10100095,
+            10100096
+          ],
+          "Attribute": 4,
+          "Value": 3
+        }
+      ]
+    ]
+  },
+  {
+    "Id": 22007,
+    "Name": "攻击速度",
+    "Occ": 2,
+    "Lv": 3,
+    "Type": 2,
+    "PreId": [
+      22005
+    ],
+    "NeedKillBoss": [],
+    "Icon": "10015",
+    "Des": "普通攻击速度提升2%/4%/6%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 205003,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 205003,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 205003,
+          "Value": 0.06
+        }
+      ]
+    ]
+  },
+  {
+    "Id": 22008,
+    "Name": "技能伤害",
+    "Occ": 2,
+    "Lv": 3,
+    "Type": 2,
+    "PreId": [
+      22005
+    ],
+    "NeedKillBoss": [],
+    "Icon": "10016",
+    "Des": "爆炸烈焰伤害提升20%/40%/60%。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100092,
+            10100093,
+            10100094,
+            10100095,
+            10100096
+          ],
+          "Attribute": 7,
           "Value": 0.2
         }
       ],
@@ -1677,13 +2598,13 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1120022,
-            1120023,
-            1120024,
-            1120025,
-            1120026
+            10100092,
+            10100093,
+            10100094,
+            10100095,
+            10100096
           ],
-          "Attribute": 2,
+          "Attribute": 7,
           "Value": 0.4
         }
       ],
@@ -1691,199 +2612,21 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1120022,
-            1120023,
-            1120024,
-            1120025,
-            1120026
+            10100092,
+            10100093,
+            10100094,
+            10100095,
+            10100096
           ],
-          "Attribute": 2,
+          "Attribute": 7,
           "Value": 0.6
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120022,
-            1120023,
-            1120024,
-            1120025,
-            1120026
-          ],
-          "Attribute": 2,
-          "Value": 0.8
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120022,
-            1120023,
-            1120024,
-            1120025,
-            1120026
-          ],
-          "Attribute": 2,
-          "Value": 1
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 22005,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 3,
-    "Type": 2,
-    "PreId": [
-      22004
-    ],
-    "NeedKillBoss": [],
-    "Icon": "10013",
-    "Des": "暴击上限永久提升1%/2%/3%/4%/5%。",
-    "AddPropreList": [
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.01
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.02
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.03
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.04
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 200103,
-          "Value": 0.05
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 22006,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
-    "Type": 2,
-    "PreId": [
-      22005
-    ],
-    "NeedKillBoss": [],
-    "Icon": "10014",
-    "Des": "圣御之击冷却时间降低1秒。",
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120022,
-            1120023,
-            1120024,
-            1120025,
-            1120026
-          ],
-          "Attribute": 4,
-          "Value": 1
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 22007,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
-    "Type": 2,
-    "PreId": [
-      22005
-    ],
-    "NeedKillBoss": [],
-    "Icon": "10015",
-    "Des": "技能有1%/2%/3%/4%/5%概率造成双倍伤害。",
-    "AddPropreList": [
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 204103,
-          "Value": 0.01
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 204103,
-          "Value": 0.02
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 204103,
-          "Value": 0.03
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 204103,
-          "Value": 0.04
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 204103,
-          "Value": 0.05
-        }
-      ]
-    ]
-  },
-  {
-    "Id": 22008,
-    "Name": "焚心",
-    "Occ": 2,
-    "Lv": 1,
-    "Type": 2,
-    "PreId": [
-      22005
-    ],
-    "NeedKillBoss": [],
-    "Icon": "10016",
-    "Des": "受到攻击有10%概率对目标释放圣御之击。",
-    "AddPropreList": [
-      [
-        {
-          "$type": "SkillIdAdd",
-          "SkillId": 1302004
         }
       ]
     ]
   },
   {
     "Id": 23001,
-    "Name": "焚心",
+    "Name": "圣御眩晕",
     "Occ": 2,
     "Lv": 1,
     "Type": 3,
@@ -1892,91 +2635,83 @@
       310161
     ],
     "Icon": "10017",
-    "Des": "技能攻击怪物伤害提升2%/4%/6%/8%/10%。",
+    "Des": "释放圣御之击会使敌方单位目标眩晕1秒。",
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 223103,
-          "Value": 0.02
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 223103,
-          "Value": 0.04
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 223103,
-          "Value": 0.06
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 223103,
-          "Value": 0.08
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 223103,
-          "Value": 0.1
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100050,
+            10100051,
+            10100052,
+            10100053,
+            10100054
+          ],
+          "BuffId": 90109001
         }
       ]
     ]
   },
   {
     "Id": 23002,
-    "Name": "焚心",
+    "Name": "生命汲取",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       23001
     ],
     "NeedKillBoss": [],
     "Icon": "10018",
-    "Des": "释放技能有5%概率不触发任何冷却时间。",
+    "Des": "生命汲取属性提升1%/2%/3%",
     "AddPropreList": [
       [
         {
           "$type": "RolePropertyAdd",
-          "NumericKey": 204003,
-          "Value": 0.05
+          "NumericKey": 206603,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206603,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206603,
+          "Value": 0.03
         }
       ]
     ]
   },
   {
     "Id": 23003,
-    "Name": "焚心",
+    "Name": "圣御伤害",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       23001
     ],
     "NeedKillBoss": [],
     "Icon": "10019",
-    "Des": "巨岩震击伤害提升20%/40%/60%/80%100%。",
+    "Des": "圣御之击伤害提升20%/40%/60%。",
     "AddPropreList": [
       [
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1120032,
-            1120033,
-            1120034,
-            1120035,
-            1120036
+            10100050,
+            10100051,
+            10100052,
+            10100053,
+            10100054
           ],
-          "Attribute": 2,
+          "Attribute": 7,
           "Value": 0.2
         }
       ],
@@ -1984,13 +2719,13 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1120032,
-            1120033,
-            1120034,
-            1120035,
-            1120036
+            10100050,
+            10100051,
+            10100052,
+            10100053,
+            10100054
           ],
-          "Attribute": 2,
+          "Attribute": 7,
           "Value": 0.4
         }
       ],
@@ -1998,49 +2733,21 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1120032,
-            1120033,
-            1120034,
-            1120035,
-            1120036
+            10100050,
+            10100051,
+            10100052,
+            10100053,
+            10100054
           ],
-          "Attribute": 2,
+          "Attribute": 7,
           "Value": 0.6
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120032,
-            1120033,
-            1120034,
-            1120035,
-            1120036
-          ],
-          "Attribute": 2,
-          "Value": 0.8
-        }
-      ],
-      [
-        {
-          "$type": "SkillPropertyAdd",
-          "SkillIds": [
-            1120032,
-            1120033,
-            1120034,
-            1120035,
-            1120036
-          ],
-          "Attribute": 2,
-          "Value": 1
         }
       ]
     ]
   },
   {
     "Id": 23004,
-    "Name": "焚心",
+    "Name": "技能命中",
     "Occ": 2,
     "Lv": 1,
     "Type": 3,
@@ -2050,111 +2757,181 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10020",
-    "Des": "新增技能熔岩爆裂,对目标造成350%伤害,并使目标眩晕2秒。",
+    "Des": "主动施法时有10%概率使选中的目标受到的伤害增加25%，持续3秒。",
     "AddPropreList": [
       [
         {
           "$type": "SkillIdAdd",
-          "SkillId": 1302005
+          "SkillId": 69100112
         }
       ]
     ]
   },
   {
     "Id": 23005,
-    "Name": "焚心",
+    "Name": "炎魔之力",
     "Occ": 2,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 3,
     "PreId": [
       23004
     ],
     "NeedKillBoss": [],
     "Icon": "10021",
-    "Des": "移动速度提升2%/4%/6%/8%/10%。",
+    "Des": "立即提升自身18%攻击和30%的攻击速度,并使自身的任何攻击都转换为必中状态并无视目标所有防御，如果造成暴击则暴击伤害提升50%，持续5秒。",
     "AddPropreList": [
       [
         {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100902,
-          "Value": 0.02
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100902,
-          "Value": 0.04
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100902,
-          "Value": 0.06
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100902,
-          "Value": 0.08
-        }
-      ],
-      [
-        {
-          "$type": "RolePropertyAdd",
-          "NumericKey": 100902,
-          "Value": 0.1
+          "$type": "SkillIdAdd",
+          "SkillId": 2020121
         }
       ]
     ]
   },
   {
     "Id": 23006,
-    "Name": "焚心",
+    "Name": "魔法释放",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       23005
     ],
     "NeedKillBoss": [],
     "Icon": "10001",
-    "Des": "攻击永久提升1%/2%/3%。",
-    "AddPropreList": []
+    "Des": "释放技能时有3%/6%/9%概率释放炎魔之力。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100113
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100114
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100115
+        }
+      ]
+    ]
   },
   {
     "Id": 23007,
-    "Name": "焚心",
+    "Name": "怪物之伤",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       23005
     ],
     "NeedKillBoss": [],
     "Icon": "10002",
-    "Des": "冰封冲击技能冷却时间缩减2秒。",
-    "AddPropreList": []
+    "Des": "【效果未启用】攻击怪物伤害提升2%/4%/6%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223003,
+          "Value": 0.02
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223103,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223003,
+          "Value": 0.04
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223103,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223003,
+          "Value": 0.06
+        },
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 223103,
+          "Value": 0.06
+        }
+      ]
+    ]
   },
   {
     "Id": 23008,
-    "Name": "焚心",
+    "Name": "时间冷却",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 3,
     "PreId": [
       23005
     ],
     "NeedKillBoss": [],
     "Icon": "10003",
-    "Des": "冰封冲击伤害提升30%/60%/100%。",
-    "AddPropreList": []
+    "Des": "炎魔之力技能冷却时间降低1秒/2秒/3秒。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100098,
+            10100099,
+            10100100,
+            10100101,
+            10100102
+          ],
+          "Attribute": 4,
+          "Value": 1
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100098,
+            10100099,
+            10100100,
+            10100101,
+            10100102
+          ],
+          "Attribute": 4,
+          "Value": 2
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100098,
+            10100099,
+            10100100,
+            10100101,
+            10100102
+          ],
+          "Attribute": 4,
+          "Value": 3
+        }
+      ]
+    ]
   },
   {
     "Id": 24001,
-    "Name": "焚心",
+    "Name": "暴击攻击",
     "Occ": 2,
     "Lv": 1,
     "Type": 4,
@@ -2163,40 +2940,88 @@
       310162
     ],
     "Icon": "10004",
-    "Des": "普攻使目标移动速度降低30%,持续3秒。",
-    "AddPropreList": []
+    "Des": "每次暴击使自身的攻击提升20%,持续3秒",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100116
+        }
+      ]
+    ]
   },
   {
     "Id": 24002,
-    "Name": "焚心",
+    "Name": "伤害减免",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       24001
     ],
     "NeedKillBoss": [],
     "Icon": "10005",
-    "Des": "破冰飞弹伤害提升30%,60%,100%。",
-    "AddPropreList": []
+    "Des": "受到伤害降低1%/2%/3%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 201003,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 201003,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 201003,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 24003,
-    "Name": "焚心",
+    "Name": "暴击叠加",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       24001
     ],
     "NeedKillBoss": [],
     "Icon": "10006",
-    "Des": "破冰飞弹使目标防御和魔御降低10%/20%/30%。",
-    "AddPropreList": []
+    "Des": "每次暴击使目标的抗暴属性降低3%/6%/10%,持续10秒",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100117
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100118
+        }
+      ],
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100119
+        }
+      ]
+    ]
   },
   {
     "Id": 24004,
-    "Name": "焚心",
+    "Name": "施法技能",
     "Occ": 2,
     "Lv": 1,
     "Type": 4,
@@ -2206,68 +3031,287 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10007",
-    "Des": "每次暴击有30%概率对目标附加伤害加深状态,使其受到伤害增加25%,持续3秒。",
-    "AddPropreList": []
+    "Des": "施放技能有3%概率使本次冷却时间缩短至1秒。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 204003,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 24005,
-    "Name": "焚心",
+    "Name": "火焰之力",
     "Occ": 2,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 4,
     "PreId": [
       24004
     ],
     "NeedKillBoss": [],
     "Icon": "10008",
-    "Des": "重击概率提升1%/2%/3%/4%/5%。",
-    "AddPropreList": []
+    "Des": "给目标释放一个持续8秒的灼烧效果,每秒造成100%攻击伤害,此效果每2秒会自动释放一个范围伤害,对敌方目标造成150%攻击伤害+300点固定伤害,如果目标为怪物,会对其额外造成50%的伤害",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 2020131
+        }
+      ]
+    ]
   },
   {
     "Id": 24006,
-    "Name": "焚心",
+    "Name": "火焰削弱",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       24005
     ],
     "NeedKillBoss": [],
     "Icon": "10009",
-    "Des": "普通攻击有10%概率触发破冰飞弹。",
-    "AddPropreList": []
+    "Des": "释放火焰之力在目标身上时,会降低目标10%/20%/30%防御值,时间和技能持续时间同步",
+    "AddPropreList": [
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110044
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110045
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110046
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110047
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110048
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110049
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110050
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110051
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110052
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110053
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110054
+        },
+        {
+          "$type": "BuffIdAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "BuffId": 90110055
+        }
+      ]
+    ]
   },
   {
     "Id": 24007,
-    "Name": "焚心",
+    "Name": "暴击提升",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       24005
     ],
     "NeedKillBoss": [],
     "Icon": "10010",
-    "Des": "普通伤害提升3%/6%/9%/12%/15%。",
-    "AddPropreList": []
+    "Des": "暴击概率永久提升1%/2%/3%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200103,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200103,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200103,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 24008,
-    "Name": "焚心",
+    "Name": "技能冷却",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 4,
     "PreId": [
       24005
     ],
     "NeedKillBoss": [],
     "Icon": "10011",
-    "Des": "攻击目标有10%概率提升自身25%伤害,持续3秒。",
-    "AddPropreList": []
+    "Des": "火焰之力技能冷却时间缩减1秒/2秒/3秒",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "Attribute": 4,
+          "Value": 1
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "Attribute": 4,
+          "Value": 2
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            10100104,
+            10100105,
+            10100106,
+            10100107,
+            10100108
+          ],
+          "Attribute": 4,
+          "Value": 3
+        }
+      ]
+    ]
   },
   {
     "Id": 25001,
-    "Name": "焚心",
+    "Name": "暴击本能",
     "Occ": 2,
     "Lv": 1,
     "Type": 5,
@@ -2276,40 +3320,84 @@
       310163
     ],
     "Icon": "10012",
-    "Des": "圣御之击伤害提升20%/40%/60%/80%100%。",
+    "Des": "【效果未启用】每隔10秒获得一次暴击触发,下一次伤害必定暴击的效果。",
     "AddPropreList": []
   },
   {
     "Id": 25002,
-    "Name": "焚心",
+    "Name": "魔法穿透",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       25001
     ],
     "NeedKillBoss": [],
     "Icon": "10013",
-    "Des": "暴击上限永久提升1%/2%/3%/4%/5%。",
-    "AddPropreList": []
+    "Des": "魔法穿透提升2%/4%/6%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202303,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202303,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202303,
+          "Value": 0.06
+        }
+      ]
+    ]
   },
   {
     "Id": 25003,
-    "Name": "焚心",
+    "Name": "暴击伤害提升",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       25001
     ],
     "NeedKillBoss": [],
     "Icon": "10014",
-    "Des": "圣御之击冷却时间降低1秒,并使目标移动速度降低50%,持续3秒。",
-    "AddPropreList": []
+    "Des": "暴击造成的伤害提升5%/10%/15%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206203,
+          "Value": 0.05
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206203,
+          "Value": 0.1
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 206203,
+          "Value": 0.15
+        }
+      ]
+    ]
   },
   {
     "Id": 25004,
-    "Name": "焚心",
+    "Name": "普攻重击",
     "Occ": 2,
     "Lv": 1,
     "Type": 5,
@@ -2319,70 +3407,192 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10015",
-    "Des": "巨岩震击有20%/40%/60%/80%/100%概率眩晕目标2秒。",
-    "AddPropreList": []
+    "Des": "普通攻击有10%概率将目标的防御降至0，持续3秒",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100120
+        }
+      ]
+    ]
   },
   {
     "Id": 25005,
-    "Name": "焚心",
+    "Name": "熔岩大地",
     "Occ": 2,
-    "Lv": 3,
+    "Lv": 1,
     "Type": 5,
     "PreId": [
       25004
     ],
     "NeedKillBoss": [],
     "Icon": "10016",
-    "Des": "受到攻击有10%概率对目标释放圣御之击。",
-    "AddPropreList": []
+    "Des": "此技能需要持续性施法,对目标区域持续造成伤害,在此范围内的敌方目标每秒造成2次180%攻击伤害+1000点固定伤害,目标移动速度降低75%,持续6秒,当在施法过程中进行移动会中断此技能施放",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 2020141
+        }
+      ]
+    ]
   },
   {
     "Id": 25006,
-    "Name": "焚心",
+    "Name": "法师冷却",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       25005
     ],
     "NeedKillBoss": [],
     "Icon": "10017",
-    "Des": "技能伤害提升2%/4%/6%/8%/10%。",
-    "AddPropreList": []
+    "Des": "熔岩大地冷却时间降低1秒/2秒/3秒",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004
+          ],
+          "Attribute": 4,
+          "Value": 1
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004
+          ],
+          "Attribute": 4,
+          "Value": 2
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004
+          ],
+          "Attribute": 4,
+          "Value": 3
+        }
+      ]
+    ]
   },
   {
     "Id": 25007,
-    "Name": "焚心",
+    "Name": "冷却降低",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       25005
     ],
     "NeedKillBoss": [],
     "Icon": "10018",
-    "Des": "受到伤害有5%概率给自己释放一个护盾,护盾可以抵抗50%伤害,最大承受生命的30%,持续20秒。",
-    "AddPropreList": []
+    "Des": "技能冷却时间降低1.5%/3%/4.5%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 203603,
+          "Value": 0.015
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 203603,
+          "Value": 0.03
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 203603,
+          "Value": 0.045
+        }
+      ]
+    ]
   },
   {
     "Id": 25008,
-    "Name": "焚心",
+    "Name": "熔岩伤害",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 5,
     "PreId": [
       25005
     ],
     "NeedKillBoss": [],
     "Icon": "10019",
-    "Des": "巨岩震击伤害提升20%/40%/60%/80%100%。",
-    "AddPropreList": []
+    "Des": "熔岩大地伤害提升20%/40%/60%。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004
+          ],
+          "Attribute": 7,
+          "Value": 0.2
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004
+          ],
+          "Attribute": 7,
+          "Value": 0.4
+        }
+      ],
+      [
+        {
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004
+          ],
+          "Attribute": 7,
+          "Value": 0.6
+        }
+      ]
+    ]
   },
   {
     "Id": 26001,
-    "Name": "焚心",
+    "Name": "火焰穿透",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       21004,
@@ -2390,14 +3600,36 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10020",
-    "Des": "新增技能熔岩爆裂,对目标造成350%伤害,并使目标眩晕2秒。",
-    "AddPropreList": []
+    "Des": "魔法穿透提升2%/4%/6%。",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202303,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202303,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202303,
+          "Value": 0.06
+        }
+      ]
+    ]
   },
   {
     "Id": 26002,
-    "Name": "焚心",
+    "Name": "技能伤害",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       22004,
@@ -2405,14 +3637,36 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10021",
-    "Des": "移动速度提升2%/4%/6%/8%/10%。",
-    "AddPropreList": []
+    "Des": "技能伤害提升2%/4%/6%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200603,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200603,
+          "Value": 0.04
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 200603,
+          "Value": 0.06
+        }
+      ]
+    ]
   },
   {
     "Id": 26003,
-    "Name": "焚心",
+    "Name": "重击提升",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       23004,
@@ -2420,14 +3674,36 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10021",
-    "Des": "",
-    "AddPropreList": []
+    "Des": "重击概率永久提升1%/2%/3%",
+    "AddPropreList": [
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202103,
+          "Value": 0.01
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202103,
+          "Value": 0.02
+        }
+      ],
+      [
+        {
+          "$type": "RolePropertyAdd",
+          "NumericKey": 202103,
+          "Value": 0.03
+        }
+      ]
+    ]
   },
   {
     "Id": 26004,
-    "Name": "焚心",
+    "Name": "前冲",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       24004,
@@ -2435,14 +3711,36 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10021",
-    "Des": "",
-    "AddPropreList": []
+    "Des": "前冲距离延长2码,4码,6码距离",
+    "AddPropreList": [
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 600000111,
+          "NewSkillId": 69100057
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 600000111,
+          "NewSkillId": 69100058
+        }
+      ],
+      [
+        {
+          "$type": "ReplaceSkillId",
+          "SkillId": 600000111,
+          "NewSkillId": 69100059
+        }
+      ]
+    ]
   },
   {
     "Id": 26005,
-    "Name": "焚心",
+    "Name": "护甲削弱",
     "Occ": 2,
-    "Lv": 1,
+    "Lv": 3,
     "Type": 0,
     "PreId": [
       25004,
@@ -2450,7 +3748,7 @@
     ],
     "NeedKillBoss": [],
     "Icon": "10021",
-    "Des": "",
+    "Des": "【效果未启用】护甲削弱属性提升2%/4%/6%",
     "AddPropreList": []
   },
   {
