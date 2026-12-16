@@ -7,33 +7,19 @@
     "Type": 1,
     "PreId": [],
     "NeedKillBoss": [
-      310160
+      310180
     ],
     "AddPropreList": [
       [
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100020,
-            10100021,
-            10100022,
-            10100023,
-            10100024,
-            69100001,
-            69100002,
-            69100003,
-            69100004,
-            69100005,
-            69100006,
-            69100007,
-            69100008,
-            69100009,
-            69100010,
-            69100011,
-            69100012,
-            69100013,
-            69100014,
-            69100015
+            1010001,
+            1010002,
+            1010003,
+            1010004,
+            1010005,
+            1010006
           ],
           "Attribute": 4,
           "Value": 1
@@ -66,83 +52,47 @@
     "AddPropreList": [
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100020,
-          "NewSkillId": 69100001
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100021,
-          "NewSkillId": 69100002
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100022,
-          "NewSkillId": 69100003
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100023,
-          "NewSkillId": 69100004
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100024,
-          "NewSkillId": 69100005
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1010001,
+            1010002,
+            1010003,
+            1010004,
+            1010005,
+            1010006
+          ],
+          "Attribute": 2,
+          "Value": 0.2
         }
       ],
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100020,
-          "NewSkillId": 69100006
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100021,
-          "NewSkillId": 69100007
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100022,
-          "NewSkillId": 69100008
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100023,
-          "NewSkillId": 69100009
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100024,
-          "NewSkillId": 69100010
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1010001,
+            1010002,
+            1010003,
+            1010004,
+            1010005,
+            1010006
+          ],
+          "Attribute": 2,
+          "Value": 0.4
         }
       ],
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100020,
-          "NewSkillId": 69100011
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100021,
-          "NewSkillId": 69100012
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100022,
-          "NewSkillId": 69100013
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100023,
-          "NewSkillId": 69100014
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100024,
-          "NewSkillId": 69100015
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1010001,
+            1010002,
+            1010003,
+            1010004,
+            1010005,
+            1010006
+          ],
+          "Attribute": 2,
+          "Value": 0.6
         }
       ]
     ]
@@ -240,11 +190,12 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100056,
-            10100057,
-            10100058,
-            10100059,
-            10100060
+            2010101,
+            2010102,
+            2010103,
+            2010104,
+            2010105,
+            2010106
           ],
           "BuffId": 90110008
         }
@@ -253,11 +204,12 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100056,
-            10100057,
-            10100058,
-            10100059,
-            10100060
+            2010101,
+            2010102,
+            2010103,
+            2010104,
+            2010105,
+            2010106
           ],
           "BuffId": 90110009
         }
@@ -266,11 +218,12 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100056,
-            10100057,
-            10100058,
-            10100059,
-            10100060
+            2010101,
+            2010102,
+            2010103,
+            2010104,
+            2010105,
+            2010106
           ],
           "BuffId": 90110010
         }
@@ -285,7 +238,7 @@
     "Type": 2,
     "PreId": [],
     "NeedKillBoss": [
-      310161
+      310180
     ],
     "AddPropreList": []
   },
@@ -336,83 +289,47 @@
     "AddPropreList": [
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100026,
-          "NewSkillId": 69100016
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100027,
-          "NewSkillId": 69100017
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100028,
-          "NewSkillId": 69100018
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100029,
-          "NewSkillId": 69100019
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100030,
-          "NewSkillId": 69100020
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1010011,
+            1010012,
+            1010013,
+            1010014,
+            1010015,
+            1010016
+          ],
+          "Attribute": 2,
+          "Value": 0.1
         }
       ],
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100026,
-          "NewSkillId": 69100021
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100027,
-          "NewSkillId": 69100022
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100028,
-          "NewSkillId": 69100023
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100029,
-          "NewSkillId": 69100024
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100030,
-          "NewSkillId": 69100025
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1010011,
+            1010012,
+            1010013,
+            1010014,
+            1010015,
+            1010016
+          ],
+          "Attribute": 2,
+          "Value": 0.2
         }
       ],
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100026,
-          "NewSkillId": 69100026
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100027,
-          "NewSkillId": 69100027
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100028,
-          "NewSkillId": 69100028
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100029,
-          "NewSkillId": 69100029
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100030,
-          "NewSkillId": 69100030
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1010011,
+            1010012,
+            1010013,
+            1010014,
+            1010015,
+            1010016
+          ],
+          "Attribute": 2,
+          "Value": 0.3
         }
       ]
     ]
@@ -433,26 +350,12 @@
         {
           "$type": "BuffInitIdAdd",
           "SkillIds": [
-            10100026,
-            10100027,
-            10100028,
-            10100029,
-            10100030,
-            69100016,
-            69100017,
-            69100018,
-            69100019,
-            69100020,
-            69100021,
-            69100022,
-            69100023,
-            69100024,
-            69100025,
-            69100026,
-            69100027,
-            69100028,
-            69100029,
-            69100030
+            1010011,
+            1010012,
+            1010013,
+            1010014,
+            1010015,
+            1010016
           ],
           "BuffId": 90110001
         }
@@ -539,22 +442,24 @@
         {
           "$type": "BuffInitIdAdd",
           "SkillIds": [
-            10100062,
-            10100063,
-            10100064,
-            10100065,
-            10100066
+            2010111,
+            2010112,
+            2010113,
+            2010114,
+            2010115,
+            2010116
           ],
           "BuffId": 90110011
         },
         {
           "$type": "BuffInitIdAdd",
           "SkillIds": [
-            10100062,
-            10100063,
-            10100064,
-            10100065,
-            10100066
+            2010111,
+            2010112,
+            2010113,
+            2010114,
+            2010115,
+            2010116
           ],
           "BuffId": 90110012
         }
@@ -563,22 +468,24 @@
         {
           "$type": "BuffInitIdAdd",
           "SkillIds": [
-            10100062,
-            10100063,
-            10100064,
-            10100065,
-            10100066
+            2010111,
+            2010112,
+            2010113,
+            2010114,
+            2010115,
+            2010116
           ],
           "BuffId": 90110013
         },
         {
           "$type": "BuffInitIdAdd",
           "SkillIds": [
-            10100062,
-            10100063,
-            10100064,
-            10100065,
-            10100066
+            2010111,
+            2010112,
+            2010113,
+            2010114,
+            2010115,
+            2010116
           ],
           "BuffId": 90110014
         }
@@ -587,22 +494,24 @@
         {
           "$type": "BuffInitIdAdd",
           "SkillIds": [
-            10100062,
-            10100063,
-            10100064,
-            10100065,
-            10100066
+            2010111,
+            2010112,
+            2010113,
+            2010114,
+            2010115,
+            2010116
           ],
           "BuffId": 90110015
         },
         {
           "$type": "BuffInitIdAdd",
           "SkillIds": [
-            10100062,
-            10100063,
-            10100064,
-            10100065,
-            10100066
+            2010111,
+            2010112,
+            2010113,
+            2010114,
+            2010115,
+            2010116
           ],
           "BuffId": 90110016
         }
@@ -617,33 +526,19 @@
     "Type": 3,
     "PreId": [],
     "NeedKillBoss": [
-      310162
+      310180
     ],
     "AddPropreList": [
       [
         {
           "$type": "BuffInitIdAdd",
           "SkillIds": [
-            10100032,
-            10100033,
-            10100034,
-            10100035,
-            10100036,
-            69100031,
-            69100032,
-            69100033,
-            69100034,
-            69100035,
-            69100036,
-            69100037,
-            69100038,
-            69100039,
-            69100040,
-            69100041,
-            69100042,
-            69100043,
-            69100044,
-            69100045
+            1010021,
+            1010022,
+            1010023,
+            1010024,
+            1010025,
+            1010026
           ],
           "BuffId": 90110017
         }
@@ -697,83 +592,47 @@
     "AddPropreList": [
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100032,
-          "NewSkillId": 69100031
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100033,
-          "NewSkillId": 69100032
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100034,
-          "NewSkillId": 69100033
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100035,
-          "NewSkillId": 69100034
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100036,
-          "NewSkillId": 69100035
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1010021,
+            1010022,
+            1010023,
+            1010024,
+            1010025,
+            1010026
+          ],
+          "Attribute": 2,
+          "Value": 0.2
         }
       ],
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100032,
-          "NewSkillId": 69100036
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100033,
-          "NewSkillId": 69100037
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100034,
-          "NewSkillId": 69100038
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100035,
-          "NewSkillId": 69100039
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100036,
-          "NewSkillId": 69100040
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1010021,
+            1010022,
+            1010023,
+            1010024,
+            1010025,
+            1010026
+          ],
+          "Attribute": 2,
+          "Value": 0.4
         }
       ],
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100032,
-          "NewSkillId": 69100041
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100033,
-          "NewSkillId": 69100042
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100034,
-          "NewSkillId": 69100043
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100035,
-          "NewSkillId": 69100044
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100036,
-          "NewSkillId": 69100045
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1010021,
+            1010022,
+            1010023,
+            1010024,
+            1010025,
+            1010026
+          ],
+          "Attribute": 2,
+          "Value": 0.6
         }
       ]
     ]
@@ -921,7 +780,7 @@
     "Type": 4,
     "PreId": [],
     "NeedKillBoss": [
-      310163
+      310180
     ],
     "AddPropreList": [
       [
@@ -1051,44 +910,48 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100074,
-            10100075,
-            10100076,
-            10100077,
-            10100078
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
           ],
           "BuffId": 90110022
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100074,
-            10100075,
-            10100076,
-            10100077,
-            10100078
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
           ],
           "BuffId": 90110023
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100074,
-            10100075,
-            10100076,
-            10100077,
-            10100078
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
           ],
           "BuffId": 90110024
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100074,
-            10100075,
-            10100076,
-            10100077,
-            10100078
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
           ],
           "BuffId": 90110025
         }
@@ -1097,44 +960,48 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100074,
-            10100075,
-            10100076,
-            10100077,
-            10100078
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
           ],
           "BuffId": 90110026
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100074,
-            10100075,
-            10100076,
-            10100077,
-            10100078
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
           ],
           "BuffId": 90110027
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100074,
-            10100075,
-            10100076,
-            10100077,
-            10100078
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
           ],
           "BuffId": 90110028
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100074,
-            10100075,
-            10100076,
-            10100077,
-            10100078
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
           ],
           "BuffId": 90110029
         }
@@ -1143,44 +1010,48 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100074,
-            10100075,
-            10100076,
-            10100077,
-            10100078
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
           ],
           "BuffId": 90110002
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100074,
-            10100075,
-            10100076,
-            10100077,
-            10100078
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
           ],
           "BuffId": 90110003
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100074,
-            10100075,
-            10100076,
-            10100077,
-            10100078
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
           ],
           "BuffId": 90110004
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100074,
-            10100075,
-            10100076,
-            10100077,
-            10100078
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
           ],
           "BuffId": 90110005
         }
@@ -1241,7 +1112,7 @@
     "Type": 5,
     "PreId": [],
     "NeedKillBoss": [
-      310164
+      310180
     ],
     "AddPropreList": []
   },
@@ -1345,11 +1216,12 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100080,
-            10100081,
-            10100082,
-            10100083,
-            10100084
+            2010141,
+            2010142,
+            2010143,
+            2010144,
+            2010145,
+            2010146
           ],
           "BuffId": 90110030
         }
@@ -1358,11 +1230,12 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100080,
-            10100081,
-            10100082,
-            10100083,
-            10100084
+            2010141,
+            2010142,
+            2010143,
+            2010144,
+            2010145,
+            2010146
           ],
           "BuffId": 90110031
         }
@@ -1371,11 +1244,12 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100080,
-            10100081,
-            10100082,
-            10100083,
-            10100084
+            2010141,
+            2010142,
+            2010143,
+            2010144,
+            2010145,
+            2010146
           ],
           "BuffId": 90110032
         }
@@ -1431,11 +1305,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100080,
-            10100081,
-            10100082,
-            10100083,
-            10100084
+            2010141,
+            2010142,
+            2010143,
+            2010144,
+            2010145,
+            2010146
           ],
           "Attribute": 4,
           "Value": 1.5
@@ -1445,11 +1320,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100080,
-            10100081,
-            10100082,
-            10100083,
-            10100084
+            2010141,
+            2010142,
+            2010143,
+            2010144,
+            2010145,
+            2010146
           ],
           "Attribute": 4,
           "Value": 3
@@ -1459,11 +1335,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100080,
-            10100081,
-            10100082,
-            10100083,
-            10100084
+            2010141,
+            2010142,
+            2010143,
+            2010144,
+            2010145,
+            2010146
           ],
           "Attribute": 4,
           "Value": 4.5
@@ -1711,33 +1588,19 @@
     "Type": 1,
     "PreId": [],
     "NeedKillBoss": [
-      310160
+      310180
     ],
     "AddPropreList": [
       [
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100038,
-            10100039,
-            10100040,
-            10100041,
-            10100042,
-            69100080,
-            69100081,
-            69100082,
-            69100083,
-            69100084,
-            69100085,
-            69100086,
-            69100087,
-            69100088,
-            69100089,
-            69100090,
-            69100091,
-            69100092,
-            69100093,
-            69100094
+            1020001,
+            1020002,
+            1020003,
+            1020004,
+            1020005,
+            1020006
           ],
           "Attribute": 4,
           "Value": 1
@@ -1792,83 +1655,47 @@
     "AddPropreList": [
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100038,
-          "NewSkillId": 69100080
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100039,
-          "NewSkillId": 69100081
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100040,
-          "NewSkillId": 69100082
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100041,
-          "NewSkillId": 69100083
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100042,
-          "NewSkillId": 69100084
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1020001,
+            1020002,
+            1020003,
+            1020004,
+            1020005,
+            1020006
+          ],
+          "Attribute": 2,
+          "Value": 0.2
         }
       ],
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100038,
-          "NewSkillId": 69100085
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100039,
-          "NewSkillId": 69100086
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100040,
-          "NewSkillId": 69100087
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100041,
-          "NewSkillId": 69100088
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100042,
-          "NewSkillId": 69100089
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1020001,
+            1020002,
+            1020003,
+            1020004,
+            1020005,
+            1020006
+          ],
+          "Attribute": 2,
+          "Value": 0.4
         }
       ],
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100038,
-          "NewSkillId": 69100090
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100039,
-          "NewSkillId": 69100091
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100040,
-          "NewSkillId": 69100092
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100041,
-          "NewSkillId": 69100093
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100042,
-          "NewSkillId": 69100094
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1020001,
+            1020002,
+            1020003,
+            1020004,
+            1020005,
+            1020006
+          ],
+          "Attribute": 2,
+          "Value": 0.6
         }
       ]
     ]
@@ -1927,11 +1754,12 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100086,
-            10100087,
-            10100088,
-            10100089,
-            10100090,
+            2020101,
+            2020102,
+            2020103,
+            2020104,
+            2020105,
+            2020106,
             69100095,
             69100096,
             69100097,
@@ -1955,11 +1783,12 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100086,
-            10100087,
-            10100088,
-            10100089,
-            10100090,
+            2020101,
+            2020102,
+            2020103,
+            2020104,
+            2020105,
+            2020106,
             69100095,
             69100096,
             69100097,
@@ -1983,11 +1812,12 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100086,
-            10100087,
-            10100088,
-            10100089,
-            10100090,
+            2020101,
+            2020102,
+            2020103,
+            2020104,
+            2020105,
+            2020106,
             69100095,
             69100096,
             69100097,
@@ -2057,81 +1887,81 @@
       [
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100086,
+          "SkillId": 2020102,
           "NewSkillId": 69100095
         },
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100087,
+          "SkillId": 2020103,
           "NewSkillId": 69100096
         },
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100088,
+          "SkillId": 2020104,
           "NewSkillId": 69100097
         },
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100089,
+          "SkillId": 2020105,
           "NewSkillId": 69100098
         },
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100090,
+          "SkillId": 2020106,
           "NewSkillId": 69100099
         }
       ],
       [
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100086,
+          "SkillId": 2020102,
           "NewSkillId": 69100100
         },
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100087,
+          "SkillId": 2020103,
           "NewSkillId": 69100101
         },
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100088,
+          "SkillId": 2020104,
           "NewSkillId": 69100102
         },
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100089,
+          "SkillId": 2020105,
           "NewSkillId": 69100103
         },
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100090,
+          "SkillId": 2020106,
           "NewSkillId": 69100104
         }
       ],
       [
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100086,
+          "SkillId": 2020102,
           "NewSkillId": 69100105
         },
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100087,
+          "SkillId": 2020103,
           "NewSkillId": 69100106
         },
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100088,
+          "SkillId": 2020104,
           "NewSkillId": 69100107
         },
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100089,
+          "SkillId": 2020105,
           "NewSkillId": 69100108
         },
         {
           "$type": "ReplaceSkillId",
-          "SkillId": 10100090,
+          "SkillId": 2020106,
           "NewSkillId": 69100109
         }
       ]
@@ -2150,26 +1980,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100044,
-            10100045,
-            10100046,
-            10100047,
-            10100048,
-            69100065,
-            69100066,
-            69100067,
-            69100068,
-            69100069,
-            69100070,
-            69100071,
-            69100072,
-            69100073,
-            69100074,
-            69100075,
-            69100076,
-            69100077,
-            69100078,
-            69100079
+            1020011,
+            1020012,
+            1020013,
+            1020014,
+            1020015,
+            1020016
           ],
           "Attribute": 4,
           "Value": 1
@@ -2239,83 +2055,47 @@
     "AddPropreList": [
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100044,
-          "NewSkillId": 69100065
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100045,
-          "NewSkillId": 69100066
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100046,
-          "NewSkillId": 69100067
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100047,
-          "NewSkillId": 69100068
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100048,
-          "NewSkillId": 69100069
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1020011,
+            1020012,
+            1020013,
+            1020014,
+            1020015,
+            1020016
+          ],
+          "Attribute": 2,
+          "Value": 0.2
         }
       ],
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100044,
-          "NewSkillId": 69100070
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100045,
-          "NewSkillId": 69100071
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100046,
-          "NewSkillId": 69100072
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100047,
-          "NewSkillId": 69100073
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100048,
-          "NewSkillId": 69100074
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1020011,
+            1020012,
+            1020013,
+            1020014,
+            1020015,
+            1020016
+          ],
+          "Attribute": 2,
+          "Value": 0.4
         }
       ],
       [
         {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100044,
-          "NewSkillId": 69100075
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100045,
-          "NewSkillId": 69100076
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100046,
-          "NewSkillId": 69100077
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100047,
-          "NewSkillId": 69100078
-        },
-        {
-          "$type": "ReplaceSkillId",
-          "SkillId": 10100048,
-          "NewSkillId": 69100079
+          "$type": "SkillPropertyAdd",
+          "SkillIds": [
+            1020011,
+            1020012,
+            1020013,
+            1020014,
+            1020015,
+            1020016
+          ],
+          "Attribute": 2,
+          "Value": 0.6
         }
       ]
     ]
@@ -2367,11 +2147,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100092,
-            10100093,
-            10100094,
-            10100095,
-            10100096
+            2020111,
+            2020112,
+            2020113,
+            2020114,
+            2020115,
+            2020116
           ],
           "Attribute": 4,
           "Value": 1
@@ -2381,11 +2162,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100092,
-            10100093,
-            10100094,
-            10100095,
-            10100096
+            2020111,
+            2020112,
+            2020113,
+            2020114,
+            2020115,
+            2020116
           ],
           "Attribute": 4,
           "Value": 2
@@ -2395,11 +2177,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100092,
-            10100093,
-            10100094,
-            10100095,
-            10100096
+            2020111,
+            2020112,
+            2020113,
+            2020114,
+            2020115,
+            2020116
           ],
           "Attribute": 4,
           "Value": 3
@@ -2456,11 +2239,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100092,
-            10100093,
-            10100094,
-            10100095,
-            10100096
+            2020111,
+            2020112,
+            2020113,
+            2020114,
+            2020115,
+            2020116
           ],
           "Attribute": 7,
           "Value": 0.2
@@ -2470,11 +2254,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100092,
-            10100093,
-            10100094,
-            10100095,
-            10100096
+            2020111,
+            2020112,
+            2020113,
+            2020114,
+            2020115,
+            2020116
           ],
           "Attribute": 7,
           "Value": 0.4
@@ -2484,11 +2269,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100092,
-            10100093,
-            10100094,
-            10100095,
-            10100096
+            2020111,
+            2020112,
+            2020113,
+            2020114,
+            2020115,
+            2020116
           ],
           "Attribute": 7,
           "Value": 0.6
@@ -2504,18 +2290,19 @@
     "Type": 3,
     "PreId": [],
     "NeedKillBoss": [
-      310161
+      310180
     ],
     "AddPropreList": [
       [
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100050,
-            10100051,
-            10100052,
-            10100053,
-            10100054
+            1020021,
+            1020022,
+            1020023,
+            1020024,
+            1020025,
+            1020026
           ],
           "BuffId": 90109001
         }
@@ -2571,11 +2358,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100050,
-            10100051,
-            10100052,
-            10100053,
-            10100054
+            1020021,
+            1020022,
+            1020023,
+            1020024,
+            1020025,
+            1020026
           ],
           "Attribute": 7,
           "Value": 0.2
@@ -2585,11 +2373,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100050,
-            10100051,
-            10100052,
-            10100053,
-            10100054
+            1020021,
+            1020022,
+            1020023,
+            1020024,
+            1020025,
+            1020026
           ],
           "Attribute": 7,
           "Value": 0.4
@@ -2599,11 +2388,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100050,
-            10100051,
-            10100052,
-            10100053,
-            10100054
+            1020021,
+            1020022,
+            1020023,
+            1020024,
+            1020025,
+            1020026
           ],
           "Attribute": 7,
           "Value": 0.6
@@ -2745,11 +2535,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100098,
-            10100099,
-            10100100,
-            10100101,
-            10100102
+            2020121,
+            2020122,
+            2020123,
+            2020124,
+            2020125,
+            2020126
           ],
           "Attribute": 4,
           "Value": 1
@@ -2759,11 +2550,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100098,
-            10100099,
-            10100100,
-            10100101,
-            10100102
+            2020121,
+            2020122,
+            2020123,
+            2020124,
+            2020125,
+            2020126
           ],
           "Attribute": 4,
           "Value": 2
@@ -2773,11 +2565,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100098,
-            10100099,
-            10100100,
-            10100101,
-            10100102
+            2020121,
+            2020122,
+            2020123,
+            2020124,
+            2020125,
+            2020126
           ],
           "Attribute": 4,
           "Value": 3
@@ -2793,7 +2586,7 @@
     "Type": 4,
     "PreId": [],
     "NeedKillBoss": [
-      310162
+      310180
     ],
     "AddPropreList": [
       [
@@ -2924,44 +2717,48 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "BuffId": 90110044
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "BuffId": 90110045
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "BuffId": 90110046
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "BuffId": 90110047
         }
@@ -2970,44 +2767,48 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "BuffId": 90110048
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "BuffId": 90110049
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "BuffId": 90110050
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "BuffId": 90110051
         }
@@ -3016,44 +2817,48 @@
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "BuffId": 90110052
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "BuffId": 90110053
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "BuffId": 90110054
         },
         {
           "$type": "BuffIdAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "BuffId": 90110055
         }
@@ -3109,11 +2914,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "Attribute": 4,
           "Value": 1
@@ -3123,11 +2929,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "Attribute": 4,
           "Value": 2
@@ -3137,11 +2944,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            10100104,
-            10100105,
-            10100106,
-            10100107,
-            10100108
+            2020131,
+            2020132,
+            2020133,
+            2020134,
+            2020135,
+            2020136
           ],
           "Attribute": 4,
           "Value": 3
@@ -3157,7 +2965,7 @@
     "Type": 5,
     "PreId": [],
     "NeedKillBoss": [
-      310163
+      310180
     ],
     "AddPropreList": []
   },
@@ -3283,11 +3091,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1000,
-            1001,
-            1002,
-            1003,
-            1004
+            2020141,
+            2020142,
+            2020143,
+            2020144,
+            2020145,
+            2020146
           ],
           "Attribute": 4,
           "Value": 1
@@ -3297,11 +3106,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1000,
-            1001,
-            1002,
-            1003,
-            1004
+            2020141,
+            2020142,
+            2020143,
+            2020144,
+            2020145,
+            2020146
           ],
           "Attribute": 4,
           "Value": 2
@@ -3311,11 +3121,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1000,
-            1001,
-            1002,
-            1003,
-            1004
+            2020141,
+            2020142,
+            2020143,
+            2020144,
+            2020145,
+            2020146
           ],
           "Attribute": 4,
           "Value": 3
@@ -3372,11 +3183,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1000,
-            1001,
-            1002,
-            1003,
-            1004
+            2020141,
+            2020142,
+            2020143,
+            2020144,
+            2020145,
+            2020146
           ],
           "Attribute": 7,
           "Value": 0.2
@@ -3386,11 +3198,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1000,
-            1001,
-            1002,
-            1003,
-            1004
+            2020141,
+            2020142,
+            2020143,
+            2020144,
+            2020145,
+            2020146
           ],
           "Attribute": 7,
           "Value": 0.4
@@ -3400,11 +3213,12 @@
         {
           "$type": "SkillPropertyAdd",
           "SkillIds": [
-            1000,
-            1001,
-            1002,
-            1003,
-            1004
+            2020141,
+            2020142,
+            2020143,
+            2020144,
+            2020145,
+            2020146
           ],
           "Attribute": 7,
           "Value": 0.6
