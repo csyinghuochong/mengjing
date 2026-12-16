@@ -738,8 +738,7 @@ namespace ET.Server
                     actDamgeValue = skillconfig.DamgeChiXuValue;
                 }
 
-                //damge = (long)(damge * (actDamge + skillHandler.ActTargetTemporaryAddPro + skillHandler.ActTargetAddPro + skillHandler.GetSkillPropertyAdd(SkillAttributeEnum.AddDamageCoefficient) + skillProAdd)) + actDamgeValue;
-                damge = (long)(damge * (actDamge + skillHandlerS.ActTargetTemporaryAddPro + skillHandlerS.ActTargetAddPro + skillProAdd)) + actDamgeValue;
+                damge = (long)(damge * (actDamge + skillHandlerS.ActTargetTemporaryAddPro + skillHandlerS.ActTargetAddPro + skillHandlerS.GetSkillPropertyAdd(SkillAttributeEnum.AddDamageCoefficient) + skillProAdd)) + actDamgeValue;
 
                 float damgePro = 1;
                 //伤害加成
