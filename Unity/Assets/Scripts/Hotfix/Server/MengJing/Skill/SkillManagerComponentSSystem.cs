@@ -471,6 +471,33 @@ namespace ET.Server
           }
 
           /// <summary>
+          /// 玩家主动移动时打断引导中的技能（SkillSingTime > 0），旋转攻击可以边转边走，不打断
+          /// </summary>
+          public static void InterruptSingByMove(this SkillManagerComponentS self)
+          {
+              Unit unit = self.GetParent<Unit>();
+              for (int i = self.Skills.Count - 1; i >= 0; i--)
+              {
+                  SkillS skillHandler = self.Skills[i];
+                  if (skillHandler.SkillConf.SkillSingTime == 0 || skillHandler.GetSkillState() == SkillState.Finished)
+                  {
+                      continue;
+                  }
+
+                  if (skillHandler.SkillConf.GameObjectName.Equals(ConfigData.Skill_XuanZhuan_Attack_2))
+                  {
+                      continue;
+                  }
+
+                  skillHandler.SetSkillState(SkillState.Finished);
+                  M2C_SkillInterruptResult m2C_SkillInterruptResult = M2C_SkillInterruptResult.Create();
+                  m2C_SkillInterruptResult.UnitId = unit.Id;
+                  m2C_SkillInterruptResult.SkillId = skillHandler.SkillConf.Id;
+                  MapMessageHelper.BroadcastSkill(unit, m2C_SkillInterruptResult);
+              }
+          }
+
+          /// <summary>
           /// 打断吟唱中， 吟唱前客户端处理
           /// </summary>
           /// <param name="self"></param>

@@ -34,6 +34,7 @@ namespace ET.Server
 				}
 			}
             
+			skillManagerComponent.InterruptSingByMove();
 			unit.GetComponent<SkillPassiveComponent>().OnPlayerMove();
 			unit.GetComponent<BuffManagerComponentS>().BuffRemoveType(1);
 			unit.FindPathMoveToAsync(message.Position).Coroutine();

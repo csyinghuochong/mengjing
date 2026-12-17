@@ -95,6 +95,22 @@ namespace ET.Client
             }
         }
 
+        /// <summary>
+        /// 释放后的引导（Type == 2）被打断，停止进度条
+        /// </summary>
+        public static void StopAfterSing(this SingingComponent self)
+        {
+            if (self.Type != 2 || self.PassTime < 0)
+            {
+                return;
+            }
+
+            self.PassTime = -1;
+            self.TotalTime = -1;
+            self.Root().GetComponent<TimerComponent>()?.Remove(ref self.Timer);
+            self.UpdateUISinging();
+        }
+
         //被攻击，吟唱时间倒退0.3秒
         public static void StateTypeAdd(this SingingComponent self, long nowStateType)
         {

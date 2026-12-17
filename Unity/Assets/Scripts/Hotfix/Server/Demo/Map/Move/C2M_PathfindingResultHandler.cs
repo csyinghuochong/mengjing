@@ -26,6 +26,9 @@ namespace ET.Server
                 return;
             }
 
+            // 移动打断引导中的技能
+            unit.GetComponent<SkillManagerComponentS>()?.InterruptSingByMove();
+
             M2C_PathfindingResult m2CPathfindingResult = new();
            
             MoveComponent  moveComponent = unit.GetComponent<MoveComponent>();

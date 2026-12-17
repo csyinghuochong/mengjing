@@ -559,6 +559,13 @@ namespace ET.Client
 
                 skillHandler.SetSkillState(SkillState.Finished);
             }
+
+            //引导技能被打断：清掉引导时间，避免状态机在引导结束时再切回 Idle，同时停掉引导进度条
+            if (SkillConfigCategory.Instance.Contain(skillId) && SkillConfigCategory.Instance.Get(skillId).SkillSingTime > 0f)
+            {
+                self.SkillSingTime = 0;
+                self.GetParent<Unit>().GetComponent<SingingComponent>()?.StopAfterSing();
+            }
         }
 
         public static bool HaveChongJi(this SkillManagerComponentC self)
