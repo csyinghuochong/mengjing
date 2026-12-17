@@ -84,7 +84,15 @@ namespace ET
                 SynchronizationContext.SetSynchronizationContext(fiber.ThreadSynchronizationContext);
                 fiber.LateUpdate();
                 Fiber.Instance = null;
-                
+
+                // FiberManager.Remove 投递到 fiber 自己的同步上下文, 在 fiber.LateUpdate 中执行。
+                // 若随后用相同 id 重新 Create(如返回登录重建 Main 纤程), 新 Fiber 已通过 Add 进入 addIds,
+                // 这里不能再把旧 Fiber 的 id 放回队列, 否则同一 id 会被调度两次(Update/LateUpdate 每帧多执行一次)
+                if (fiber.IsDisposed)
+                {
+                    continue;
+                }
+
                 this.idQueue.Enqueue(id);
             }
 
