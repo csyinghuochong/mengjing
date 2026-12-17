@@ -37513,48 +37513,6 @@
   },
   {
     "Id": 90109005,
-    "BuffName": "圣御之击击退效果",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 500,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 4,
-    "BuffScript": "RoleBuff_JiTui",
-    "BuffType": 1,
-    "BuffBenefitType": 2,
-    "buffParameterType": 0,
-    "buffParameterValue": 15,
-    "buffParameterValue2": "",
-    "buffParameterValueType": 0,
-    "buffParameterValueDef": 0,
-    "BuffAddClass": 0,
-    "BuffAddClassMax": 0,
-    "BuffAddSync": 0,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 0,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 0,
-    "BuffEffectID": 40000002,
-    "BuffDescribe": "",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      0
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109006,
     "BuffName": "沉默3秒",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -37596,14 +37554,14 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109007,
-    "BuffName": "霸体10秒",
+    "Id": 90109006,
+    "BuffName": "霸体3秒",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 10000,
+    "BuffTime": 3000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 1,
@@ -37638,7 +37596,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109008,
+    "Id": 90109007,
     "BuffName": "魔魂状态·解除眩晕",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -37680,7 +37638,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109009,
+    "Id": 90109008,
     "BuffName": "生命消耗10%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -37722,7 +37680,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109010,
+    "Id": 90109009,
     "BuffName": "持续损耗1%生命",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -37764,7 +37722,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109011,
+    "Id": 90109010,
     "BuffName": "提升600最低攻击",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -37806,7 +37764,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109012,
+    "Id": 90109011,
     "BuffName": "提升600最高攻击",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -37848,7 +37806,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109013,
+    "Id": 90109012,
     "BuffName": "攻速提升20%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -37890,7 +37848,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109014,
+    "Id": 90109013,
     "BuffName": "移速提升20%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -37932,7 +37890,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109015,
+    "Id": 90109014,
     "BuffName": "普攻增伤50%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -37974,7 +37932,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109016,
+    "Id": 90109015,
     "BuffName": "提升900最低攻击",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38016,7 +37974,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109017,
+    "Id": 90109016,
     "BuffName": "提升900最高攻击",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38058,7 +38016,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109018,
+    "Id": 90109017,
     "BuffName": "普攻增伤65%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38100,7 +38058,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109019,
+    "Id": 90109018,
     "BuffName": "提升1250最低攻击",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38142,7 +38100,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109020,
+    "Id": 90109019,
     "BuffName": "提升1250最高攻击",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38184,7 +38142,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109021,
+    "Id": 90109020,
     "BuffName": "普攻增伤70%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38226,7 +38184,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109022,
+    "Id": 90109021,
     "BuffName": "提升1800最低攻击",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38268,7 +38226,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109023,
+    "Id": 90109022,
     "BuffName": "提升1800最高攻击",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38310,7 +38268,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109024,
+    "Id": 90109023,
     "BuffName": "普攻增伤85%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38352,7 +38310,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109025,
+    "Id": 90109024,
     "BuffName": "提升2400最低攻击",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38394,7 +38352,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109026,
+    "Id": 90109025,
     "BuffName": "提升2400最高攻击",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38436,7 +38394,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109027,
+    "Id": 90109026,
     "BuffName": "普攻增伤100%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38478,7 +38436,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109028,
+    "Id": 90109027,
     "BuffName": "易伤",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38520,7 +38478,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109029,
+    "Id": 90109028,
     "BuffName": "易伤",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38562,7 +38520,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109030,
+    "Id": 90109029,
     "BuffName": "易伤",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38604,7 +38562,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109031,
+    "Id": 90109030,
     "BuffName": "易伤",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38646,7 +38604,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109032,
+    "Id": 90109031,
     "BuffName": "易伤",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38688,7 +38646,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109033,
+    "Id": 90109032,
     "BuffName": "叠加减速10%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38730,7 +38688,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109034,
+    "Id": 90109033,
     "BuffName": "受到攻击伤害额外提升10%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38772,7 +38730,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109035,
+    "Id": 90109034,
     "BuffName": "受到攻击伤害额外提升15%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38814,7 +38772,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109036,
+    "Id": 90109035,
     "BuffName": "受到攻击伤害额外提升50%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38856,7 +38814,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109037,
+    "Id": 90109036,
     "BuffName": "受到攻击伤害额外提升25%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38898,7 +38856,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109038,
+    "Id": 90109037,
     "BuffName": "受到攻击伤害额外提升30%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38940,7 +38898,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109039,
+    "Id": 90109038,
     "BuffName": "最低攻击提升18%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -38982,7 +38940,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109040,
+    "Id": 90109039,
     "BuffName": "最高攻击提升18%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39024,7 +38982,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109041,
+    "Id": 90109040,
     "BuffName": "攻速提升30%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39066,7 +39024,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109042,
+    "Id": 90109041,
     "BuffName": "100%物理穿透",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39108,7 +39066,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109043,
+    "Id": 90109042,
     "BuffName": "100%法术穿透",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39150,7 +39108,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109044,
+    "Id": 90109043,
     "BuffName": "暴击伤害提升50%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39192,7 +39150,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109045,
+    "Id": 90109044,
     "BuffName": "最低攻击提升21%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39234,7 +39192,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109046,
+    "Id": 90109045,
     "BuffName": "最高攻击提升21%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39276,7 +39234,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109047,
+    "Id": 90109046,
     "BuffName": "攻速提升35%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39318,7 +39276,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109048,
+    "Id": 90109047,
     "BuffName": "最低攻击提升24%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39360,7 +39318,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109049,
+    "Id": 90109048,
     "BuffName": "最高攻击提升24%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39402,7 +39360,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109050,
+    "Id": 90109049,
     "BuffName": "攻速提升40%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39444,7 +39402,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109051,
+    "Id": 90109050,
     "BuffName": "最低攻击提升27%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39486,7 +39444,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109052,
+    "Id": 90109051,
     "BuffName": "最高攻击提升27%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39528,7 +39486,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109053,
+    "Id": 90109052,
     "BuffName": "攻速提升45%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39570,7 +39528,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109054,
+    "Id": 90109053,
     "BuffName": "最低攻击提升30%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39612,7 +39570,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109055,
+    "Id": 90109054,
     "BuffName": "最高攻击提升30%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39654,7 +39612,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109056,
+    "Id": 90109055,
     "BuffName": "攻速提升50%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39696,7 +39654,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109057,
+    "Id": 90109056,
     "BuffName": "火焰之力·灼烧",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -39710,7 +39668,7 @@
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 62193401,
+    "buffParameterType": 61193507,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -39725,6 +39683,48 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
     "BuffEffectID": 80200217,
+    "BuffDescribe": "",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      0
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
+  },
+  {
+    "Id": 90109057,
+    "BuffName": "火焰之力·爆炸",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 8100,
+    "BuffDelayTime": 2000,
+    "BuffLoopTime": 2,
+    "TargetType": 4,
+    "BuffScript": "RoleBuff_Attribute",
+    "BuffType": 3,
+    "BuffBenefitType": 1,
+    "buffParameterType": 61193508,
+    "buffParameterValue": 0,
+    "buffParameterValue2": "",
+    "buffParameterValueType": 0,
+    "buffParameterValueDef": 0,
+    "BuffAddClass": 0,
+    "BuffAddClassMax": 0,
+    "BuffAddSync": 0,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 0,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 0,
+    "BuffEffectID": 0,
     "BuffDescribe": "",
     "BuffTargetType": [
       0
@@ -39739,20 +39739,20 @@
   },
   {
     "Id": 90109058,
-    "BuffName": "火焰之力·爆炸",
+    "BuffName": "火焰之力·灼烧",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
     "BuffTime": 8100,
-    "BuffDelayTime": 2000,
-    "BuffLoopTime": 2,
+    "BuffDelayTime": 1000,
+    "BuffLoopTime": 1,
     "TargetType": 4,
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 62194401,
+    "buffParameterType": 61193509,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -39766,7 +39766,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 0,
+    "BuffEffectID": 80200217,
     "BuffDescribe": "",
     "BuffTargetType": [
       0
@@ -39781,20 +39781,20 @@
   },
   {
     "Id": 90109059,
-    "BuffName": "火焰之力·灼烧",
+    "BuffName": "火焰之力·爆炸",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
     "BuffTime": 8100,
-    "BuffDelayTime": 1000,
-    "BuffLoopTime": 1,
+    "BuffDelayTime": 2000,
+    "BuffLoopTime": 2,
     "TargetType": 4,
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 62193402,
+    "buffParameterType": 61193510,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -39808,7 +39808,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 80200217,
+    "BuffEffectID": 0,
     "BuffDescribe": "",
     "BuffTargetType": [
       0
@@ -39823,20 +39823,20 @@
   },
   {
     "Id": 90109060,
-    "BuffName": "火焰之力·爆炸",
+    "BuffName": "火焰之力·灼烧",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
     "BuffTime": 8100,
-    "BuffDelayTime": 2000,
-    "BuffLoopTime": 2,
+    "BuffDelayTime": 1000,
+    "BuffLoopTime": 1,
     "TargetType": 4,
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 62194402,
+    "buffParameterType": 61193511,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -39850,7 +39850,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 0,
+    "BuffEffectID": 80200217,
     "BuffDescribe": "",
     "BuffTargetType": [
       0
@@ -39865,20 +39865,20 @@
   },
   {
     "Id": 90109061,
-    "BuffName": "火焰之力·灼烧",
+    "BuffName": "火焰之力·爆炸",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
     "BuffTime": 8100,
-    "BuffDelayTime": 1000,
-    "BuffLoopTime": 1,
+    "BuffDelayTime": 2000,
+    "BuffLoopTime": 2,
     "TargetType": 4,
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 62193403,
+    "buffParameterType": 61193512,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -39892,7 +39892,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 80200217,
+    "BuffEffectID": 0,
     "BuffDescribe": "",
     "BuffTargetType": [
       0
@@ -39907,20 +39907,20 @@
   },
   {
     "Id": 90109062,
-    "BuffName": "火焰之力·爆炸",
+    "BuffName": "火焰之力·灼烧",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
     "BuffTime": 8100,
-    "BuffDelayTime": 2000,
-    "BuffLoopTime": 2,
+    "BuffDelayTime": 1000,
+    "BuffLoopTime": 1,
     "TargetType": 4,
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 62194403,
+    "buffParameterType": 61193513,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -39934,7 +39934,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 0,
+    "BuffEffectID": 80200217,
     "BuffDescribe": "",
     "BuffTargetType": [
       0
@@ -39949,20 +39949,20 @@
   },
   {
     "Id": 90109063,
-    "BuffName": "火焰之力·灼烧",
+    "BuffName": "火焰之力·爆炸",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
     "BuffTime": 8100,
-    "BuffDelayTime": 1000,
-    "BuffLoopTime": 1,
+    "BuffDelayTime": 2000,
+    "BuffLoopTime": 2,
     "TargetType": 4,
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 62193404,
+    "buffParameterType": 61193514,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -39976,7 +39976,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 80200217,
+    "BuffEffectID": 0,
     "BuffDescribe": "",
     "BuffTargetType": [
       0
@@ -39991,20 +39991,20 @@
   },
   {
     "Id": 90109064,
-    "BuffName": "火焰之力·爆炸",
+    "BuffName": "火焰之力·灼烧",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
     "BuffTime": 8100,
-    "BuffDelayTime": 2000,
-    "BuffLoopTime": 2,
+    "BuffDelayTime": 1000,
+    "BuffLoopTime": 1,
     "TargetType": 4,
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 62194404,
+    "buffParameterType": 61193515,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -40018,7 +40018,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 0,
+    "BuffEffectID": 80200217,
     "BuffDescribe": "",
     "BuffTargetType": [
       0
@@ -40033,20 +40033,20 @@
   },
   {
     "Id": 90109065,
-    "BuffName": "火焰之力·灼烧",
+    "BuffName": "火焰之力·爆炸",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
     "BuffTime": 8100,
-    "BuffDelayTime": 1000,
-    "BuffLoopTime": 1,
+    "BuffDelayTime": 2000,
+    "BuffLoopTime": 2,
     "TargetType": 4,
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 62193405,
+    "buffParameterType": 61193516,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -40060,7 +40060,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 80200217,
+    "BuffEffectID": 0,
     "BuffDescribe": "",
     "BuffTargetType": [
       0
@@ -40075,48 +40075,6 @@
   },
   {
     "Id": 90109066,
-    "BuffName": "火焰之力·爆炸",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 8100,
-    "BuffDelayTime": 2000,
-    "BuffLoopTime": 2,
-    "TargetType": 4,
-    "BuffScript": "RoleBuff_Attribute",
-    "BuffType": 3,
-    "BuffBenefitType": 1,
-    "buffParameterType": 62194405,
-    "buffParameterValue": 0,
-    "buffParameterValue2": "",
-    "buffParameterValueType": 0,
-    "buffParameterValueDef": 0,
-    "BuffAddClass": 0,
-    "BuffAddClassMax": 0,
-    "BuffAddSync": 0,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 0,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 0,
-    "BuffEffectID": 0,
-    "BuffDescribe": "",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      0
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109067,
     "BuffName": "火焰之力·灼烧",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40130,7 +40088,7 @@
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 62193406,
+    "buffParameterType": 61193517,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -40158,7 +40116,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109068,
+    "Id": 90109067,
     "BuffName": "火焰之力·爆炸",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40172,7 +40130,7 @@
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 62194406,
+    "buffParameterType": 61193518,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -40200,7 +40158,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109069,
+    "Id": 90109068,
     "BuffName": "必定命中",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40242,7 +40200,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109071,
+    "Id": 90109069,
     "BuffName": "减速75%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40284,6 +40242,132 @@
     "BuffToSkill": ""
   },
   {
+    "Id": 90109070,
+    "BuffName": "卫士防御20%",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 30000,
+    "BuffDelayTime": 0,
+    "BuffLoopTime": 0,
+    "TargetType": 1,
+    "BuffScript": "RoleBuff_Shield",
+    "BuffType": 1,
+    "BuffBenefitType": 1,
+    "buffParameterType": 1,
+    "buffParameterValue": 0.2,
+    "buffParameterValue2": "61193519",
+    "buffParameterValueType": 1,
+    "buffParameterValueDef": 0,
+    "BuffAddClass": 0,
+    "BuffAddClassMax": 0,
+    "BuffAddSync": 0,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 1,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 1,
+    "BuffEffectID": 80200218,
+    "BuffDescribe": "卫士防御",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      0
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
+  },
+  {
+    "Id": 90109071,
+    "BuffName": "卫士防御20%",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 30000,
+    "BuffDelayTime": 0,
+    "BuffLoopTime": 0,
+    "TargetType": 1,
+    "BuffScript": "RoleBuff_Shield",
+    "BuffType": 1,
+    "BuffBenefitType": 1,
+    "buffParameterType": 1,
+    "buffParameterValue": 0.2,
+    "buffParameterValue2": "61193520",
+    "buffParameterValueType": 1,
+    "buffParameterValueDef": 0,
+    "BuffAddClass": 0,
+    "BuffAddClassMax": 0,
+    "BuffAddSync": 0,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 1,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 1,
+    "BuffEffectID": 80200218,
+    "BuffDescribe": "卫士防御",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      0
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
+  },
+  {
+    "Id": 90109072,
+    "BuffName": "卫士防御20%",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 30000,
+    "BuffDelayTime": 0,
+    "BuffLoopTime": 0,
+    "TargetType": 1,
+    "BuffScript": "RoleBuff_Shield",
+    "BuffType": 1,
+    "BuffBenefitType": 1,
+    "buffParameterType": 1,
+    "buffParameterValue": 0.2,
+    "buffParameterValue2": "61193521",
+    "buffParameterValueType": 1,
+    "buffParameterValueDef": 0,
+    "BuffAddClass": 0,
+    "BuffAddClassMax": 0,
+    "BuffAddSync": 0,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 1,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 1,
+    "BuffEffectID": 80200218,
+    "BuffDescribe": "卫士防御",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      0
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
+  },
+  {
     "Id": 90109073,
     "BuffName": "卫士防御20%",
     "BroadcastType": 0,
@@ -40300,7 +40384,7 @@
     "BuffBenefitType": 1,
     "buffParameterType": 1,
     "buffParameterValue": 0.2,
-    "buffParameterValue2": "61194102",
+    "buffParameterValue2": "61193522",
     "buffParameterValueType": 1,
     "buffParameterValueDef": 0,
     "BuffAddClass": 0,
@@ -40342,7 +40426,7 @@
     "BuffBenefitType": 1,
     "buffParameterType": 1,
     "buffParameterValue": 0.2,
-    "buffParameterValue2": "61194103",
+    "buffParameterValue2": "61193523",
     "buffParameterValueType": 1,
     "buffParameterValueDef": 0,
     "BuffAddClass": 0,
@@ -40369,132 +40453,6 @@
   },
   {
     "Id": 90109075,
-    "BuffName": "卫士防御20%",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 30000,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 1,
-    "BuffScript": "RoleBuff_Shield",
-    "BuffType": 1,
-    "BuffBenefitType": 1,
-    "buffParameterType": 1,
-    "buffParameterValue": 0.2,
-    "buffParameterValue2": "61194104",
-    "buffParameterValueType": 1,
-    "buffParameterValueDef": 0,
-    "BuffAddClass": 0,
-    "BuffAddClassMax": 0,
-    "BuffAddSync": 0,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 1,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 1,
-    "BuffEffectID": 80200218,
-    "BuffDescribe": "卫士防御",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      0
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109076,
-    "BuffName": "卫士防御20%",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 30000,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 1,
-    "BuffScript": "RoleBuff_Shield",
-    "BuffType": 1,
-    "BuffBenefitType": 1,
-    "buffParameterType": 1,
-    "buffParameterValue": 0.2,
-    "buffParameterValue2": "61194105",
-    "buffParameterValueType": 1,
-    "buffParameterValueDef": 0,
-    "BuffAddClass": 0,
-    "BuffAddClassMax": 0,
-    "BuffAddSync": 0,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 1,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 1,
-    "BuffEffectID": 80200218,
-    "BuffDescribe": "卫士防御",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      0
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109077,
-    "BuffName": "卫士防御20%",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 30000,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 1,
-    "BuffScript": "RoleBuff_Shield",
-    "BuffType": 1,
-    "BuffBenefitType": 1,
-    "buffParameterType": 1,
-    "buffParameterValue": 0.2,
-    "buffParameterValue2": "61194106",
-    "buffParameterValueType": 1,
-    "buffParameterValueDef": 0,
-    "BuffAddClass": 0,
-    "BuffAddClassMax": 0,
-    "BuffAddSync": 0,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 1,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 1,
-    "BuffEffectID": 80200218,
-    "BuffDescribe": "卫士防御",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      0
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109079,
     "BuffName": "攻速降低50%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40536,7 +40494,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109080,
+    "Id": 90109076,
     "BuffName": "受到伤害提升20%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40578,7 +40536,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109081,
+    "Id": 90109077,
     "BuffName": "减速30%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40620,7 +40578,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109082,
+    "Id": 90109078,
     "BuffName": "减速35%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40662,7 +40620,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109083,
+    "Id": 90109079,
     "BuffName": "减速40%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40704,7 +40662,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109084,
+    "Id": 90109080,
     "BuffName": "减速45%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40746,7 +40704,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109085,
+    "Id": 90109081,
     "BuffName": "减速50%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40788,7 +40746,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109086,
+    "Id": 90109082,
     "BuffName": "冰霜护盾20%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40804,7 +40762,7 @@
     "BuffBenefitType": 1,
     "buffParameterType": 1,
     "buffParameterValue": 0.2,
-    "buffParameterValue2": "61194502",
+    "buffParameterValue2": "61193536",
     "buffParameterValueType": 1,
     "buffParameterValueDef": 0,
     "BuffAddClass": 0,
@@ -40830,7 +40788,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109091,
+    "Id": 90109083,
     "BuffName": "冰裂·受到伤害提升20%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -40860,6 +40818,346 @@
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
     "BuffDescribe": "冰裂·受到伤害提升20%",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      0
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
+  },
+  {
+    "Id": 90109084,
+    "BuffName": "冰封之地·冰封层数",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 1000,
+    "BuffDelayTime": 0,
+    "BuffLoopTime": 0,
+    "TargetType": 4,
+    "BuffScript": "RoleBuff_Attribute",
+    "BuffType": 1,
+    "BuffBenefitType": 2,
+    "buffParameterType": 100912,
+    "buffParameterValue": 0,
+    "buffParameterValue2": "",
+    "buffParameterValueType": 0,
+    "buffParameterValueDef": 1,
+    "BuffAddClass": 1,
+    "BuffAddClassMax": 5,
+    "BuffAddSync": 1,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 0,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 1,
+    "BuffEffectID": 0,
+    "BuffDescribe": "冰封之地·冰封层数",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      5,
+      61193530
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
+  },
+  {
+    "Id": 90109085,
+    "BuffName": "减速40%",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 6000,
+    "BuffDelayTime": 0,
+    "BuffLoopTime": 0,
+    "TargetType": 4,
+    "BuffScript": "RoleBuff_Attribute",
+    "BuffType": 1,
+    "BuffBenefitType": 2,
+    "buffParameterType": 100912,
+    "buffParameterValue": -0.4,
+    "buffParameterValue2": "",
+    "buffParameterValueType": 0,
+    "buffParameterValueDef": 1,
+    "BuffAddClass": 0,
+    "BuffAddClassMax": 0,
+    "BuffAddSync": 0,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 0,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 1,
+    "BuffEffectID": 0,
+    "BuffDescribe": "减速40%",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      0
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
+  },
+  {
+    "Id": 90109086,
+    "BuffName": "冰封之地·冰封层数",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 1000,
+    "BuffDelayTime": 0,
+    "BuffLoopTime": 0,
+    "TargetType": 4,
+    "BuffScript": "RoleBuff_Attribute",
+    "BuffType": 1,
+    "BuffBenefitType": 2,
+    "buffParameterType": 100912,
+    "buffParameterValue": 0,
+    "buffParameterValue2": "",
+    "buffParameterValueType": 0,
+    "buffParameterValueDef": 1,
+    "BuffAddClass": 1,
+    "BuffAddClassMax": 5,
+    "BuffAddSync": 1,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 0,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 1,
+    "BuffEffectID": 0,
+    "BuffDescribe": "冰封之地·冰封层数",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      5,
+      61193531
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
+  },
+  {
+    "Id": 90109087,
+    "BuffName": "冰裂·受到伤害提升25%",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 5000,
+    "BuffDelayTime": 0,
+    "BuffLoopTime": 0,
+    "TargetType": 4,
+    "BuffScript": "RoleBuff_Attribute",
+    "BuffType": 1,
+    "BuffBenefitType": 2,
+    "buffParameterType": 201011,
+    "buffParameterValue": -0.25,
+    "buffParameterValue2": "",
+    "buffParameterValueType": 0,
+    "buffParameterValueDef": 1,
+    "BuffAddClass": 0,
+    "BuffAddClassMax": 0,
+    "BuffAddSync": 0,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 0,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 1,
+    "BuffEffectID": 0,
+    "BuffDescribe": "冰裂·受到伤害提升25%",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      0
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
+  },
+  {
+    "Id": 90109088,
+    "BuffName": "冰封之地·冰封层数",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 1000,
+    "BuffDelayTime": 0,
+    "BuffLoopTime": 0,
+    "TargetType": 4,
+    "BuffScript": "RoleBuff_Attribute",
+    "BuffType": 1,
+    "BuffBenefitType": 2,
+    "buffParameterType": 100912,
+    "buffParameterValue": 0,
+    "buffParameterValue2": "",
+    "buffParameterValueType": 0,
+    "buffParameterValueDef": 1,
+    "BuffAddClass": 1,
+    "BuffAddClassMax": 5,
+    "BuffAddSync": 1,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 0,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 1,
+    "BuffEffectID": 0,
+    "BuffDescribe": "冰封之地·冰封层数",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      5,
+      61193532
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
+  },
+  {
+    "Id": 90109089,
+    "BuffName": "冰裂·受到伤害提升30%",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 5000,
+    "BuffDelayTime": 0,
+    "BuffLoopTime": 0,
+    "TargetType": 4,
+    "BuffScript": "RoleBuff_Attribute",
+    "BuffType": 1,
+    "BuffBenefitType": 2,
+    "buffParameterType": 201011,
+    "buffParameterValue": -0.3,
+    "buffParameterValue2": "",
+    "buffParameterValueType": 0,
+    "buffParameterValueDef": 1,
+    "BuffAddClass": 0,
+    "BuffAddClassMax": 0,
+    "BuffAddSync": 0,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 0,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 1,
+    "BuffEffectID": 0,
+    "BuffDescribe": "冰裂·受到伤害提升30%",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      0
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
+  },
+  {
+    "Id": 90109090,
+    "BuffName": "冰封之地·冰封层数",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 1000,
+    "BuffDelayTime": 0,
+    "BuffLoopTime": 0,
+    "TargetType": 4,
+    "BuffScript": "RoleBuff_Attribute",
+    "BuffType": 1,
+    "BuffBenefitType": 2,
+    "buffParameterType": 100912,
+    "buffParameterValue": 0,
+    "buffParameterValue2": "",
+    "buffParameterValueType": 0,
+    "buffParameterValueDef": 1,
+    "BuffAddClass": 1,
+    "BuffAddClassMax": 5,
+    "BuffAddSync": 1,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 0,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 1,
+    "BuffEffectID": 0,
+    "BuffDescribe": "冰封之地·冰封层数",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      5,
+      61193533
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
+  },
+  {
+    "Id": 90109091,
+    "BuffName": "冰裂·受到伤害提升35%",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 5000,
+    "BuffDelayTime": 0,
+    "BuffLoopTime": 0,
+    "TargetType": 4,
+    "BuffScript": "RoleBuff_Attribute",
+    "BuffType": 1,
+    "BuffBenefitType": 2,
+    "buffParameterType": 201011,
+    "buffParameterValue": -0.35,
+    "buffParameterValue2": "",
+    "buffParameterValueType": 0,
+    "buffParameterValueDef": 1,
+    "BuffAddClass": 0,
+    "BuffAddClassMax": 0,
+    "BuffAddSync": 0,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 0,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 1,
+    "BuffEffectID": 0,
+    "BuffDescribe": "冰裂·受到伤害提升35%",
     "BuffTargetType": [
       0
     ],
@@ -40909,27 +41207,27 @@
     "MoveAction": 0,
     "AddSkill": [
       5,
-      62194301
+      61193534
     ],
     "DeadNoRemove": 0,
     "BuffToSkill": ""
   },
   {
     "Id": 90109093,
-    "BuffName": "减速40%",
+    "BuffName": "冰裂·受到伤害提升40%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
     "BuffIconType": "0",
     "BuffIcon": "0",
-    "BuffTime": 6000,
+    "BuffTime": 5000,
     "BuffDelayTime": 0,
     "BuffLoopTime": 0,
     "TargetType": 4,
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 1,
     "BuffBenefitType": 2,
-    "buffParameterType": 100912,
+    "buffParameterType": 201011,
     "buffParameterValue": -0.4,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -40944,7 +41242,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
     "BuffEffectID": 0,
-    "BuffDescribe": "减速40%",
+    "BuffDescribe": "冰裂·受到伤害提升40%",
     "BuffTargetType": [
       0
     ],
@@ -40994,353 +41292,13 @@
     "MoveAction": 0,
     "AddSkill": [
       5,
-      62194302
+      61193535
     ],
     "DeadNoRemove": 0,
     "BuffToSkill": ""
   },
   {
     "Id": 90109095,
-    "BuffName": "冰裂·受到伤害提升25%",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 5000,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 4,
-    "BuffScript": "RoleBuff_Attribute",
-    "BuffType": 1,
-    "BuffBenefitType": 2,
-    "buffParameterType": 201011,
-    "buffParameterValue": -0.25,
-    "buffParameterValue2": "",
-    "buffParameterValueType": 0,
-    "buffParameterValueDef": 1,
-    "BuffAddClass": 0,
-    "BuffAddClassMax": 0,
-    "BuffAddSync": 0,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 0,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 1,
-    "BuffEffectID": 0,
-    "BuffDescribe": "冰裂·受到伤害提升25%",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      0
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109096,
-    "BuffName": "冰封之地·冰封层数",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 1000,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 4,
-    "BuffScript": "RoleBuff_Attribute",
-    "BuffType": 1,
-    "BuffBenefitType": 2,
-    "buffParameterType": 100912,
-    "buffParameterValue": 0,
-    "buffParameterValue2": "",
-    "buffParameterValueType": 0,
-    "buffParameterValueDef": 1,
-    "BuffAddClass": 1,
-    "BuffAddClassMax": 5,
-    "BuffAddSync": 1,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 0,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 1,
-    "BuffEffectID": 0,
-    "BuffDescribe": "冰封之地·冰封层数",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      5,
-      62194303
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109097,
-    "BuffName": "冰裂·受到伤害提升30%",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 5000,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 4,
-    "BuffScript": "RoleBuff_Attribute",
-    "BuffType": 1,
-    "BuffBenefitType": 2,
-    "buffParameterType": 201011,
-    "buffParameterValue": -0.3,
-    "buffParameterValue2": "",
-    "buffParameterValueType": 0,
-    "buffParameterValueDef": 1,
-    "BuffAddClass": 0,
-    "BuffAddClassMax": 0,
-    "BuffAddSync": 0,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 0,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 1,
-    "BuffEffectID": 0,
-    "BuffDescribe": "冰裂·受到伤害提升30%",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      0
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109098,
-    "BuffName": "冰封之地·冰封层数",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 1000,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 4,
-    "BuffScript": "RoleBuff_Attribute",
-    "BuffType": 1,
-    "BuffBenefitType": 2,
-    "buffParameterType": 100912,
-    "buffParameterValue": 0,
-    "buffParameterValue2": "",
-    "buffParameterValueType": 0,
-    "buffParameterValueDef": 1,
-    "BuffAddClass": 1,
-    "BuffAddClassMax": 5,
-    "BuffAddSync": 1,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 0,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 1,
-    "BuffEffectID": 0,
-    "BuffDescribe": "冰封之地·冰封层数",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      5,
-      62194304
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109099,
-    "BuffName": "冰裂·受到伤害提升35%",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 5000,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 4,
-    "BuffScript": "RoleBuff_Attribute",
-    "BuffType": 1,
-    "BuffBenefitType": 2,
-    "buffParameterType": 201011,
-    "buffParameterValue": -0.35,
-    "buffParameterValue2": "",
-    "buffParameterValueType": 0,
-    "buffParameterValueDef": 1,
-    "BuffAddClass": 0,
-    "BuffAddClassMax": 0,
-    "BuffAddSync": 0,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 0,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 1,
-    "BuffEffectID": 0,
-    "BuffDescribe": "冰裂·受到伤害提升35%",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      0
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109100,
-    "BuffName": "冰封之地·冰封层数",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 1000,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 4,
-    "BuffScript": "RoleBuff_Attribute",
-    "BuffType": 1,
-    "BuffBenefitType": 2,
-    "buffParameterType": 100912,
-    "buffParameterValue": 0,
-    "buffParameterValue2": "",
-    "buffParameterValueType": 0,
-    "buffParameterValueDef": 1,
-    "BuffAddClass": 1,
-    "BuffAddClassMax": 5,
-    "BuffAddSync": 1,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 0,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 1,
-    "BuffEffectID": 0,
-    "BuffDescribe": "冰封之地·冰封层数",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      5,
-      62194305
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109101,
-    "BuffName": "冰裂·受到伤害提升40%",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 5000,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 4,
-    "BuffScript": "RoleBuff_Attribute",
-    "BuffType": 1,
-    "BuffBenefitType": 2,
-    "buffParameterType": 201011,
-    "buffParameterValue": -0.4,
-    "buffParameterValue2": "",
-    "buffParameterValueType": 0,
-    "buffParameterValueDef": 1,
-    "BuffAddClass": 0,
-    "BuffAddClassMax": 0,
-    "BuffAddSync": 0,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 0,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 1,
-    "BuffEffectID": 0,
-    "BuffDescribe": "冰裂·受到伤害提升40%",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      0
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109102,
-    "BuffName": "冰封之地·冰封层数",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 1000,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 4,
-    "BuffScript": "RoleBuff_Attribute",
-    "BuffType": 1,
-    "BuffBenefitType": 2,
-    "buffParameterType": 100912,
-    "buffParameterValue": 0,
-    "buffParameterValue2": "",
-    "buffParameterValueType": 0,
-    "buffParameterValueDef": 1,
-    "BuffAddClass": 1,
-    "BuffAddClassMax": 5,
-    "BuffAddSync": 1,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 0,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 1,
-    "BuffEffectID": 0,
-    "BuffDescribe": "冰封之地·冰封层数",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      5,
-      62194306
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
-    "Id": 90109104,
     "BuffName": "暴击光环",
     "BroadcastType": 1,
     "BuffLv": 1,
@@ -41382,7 +41340,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109105,
+    "Id": 90109096,
     "BuffName": "重击光环",
     "BroadcastType": 1,
     "BuffLv": 1,
@@ -41424,7 +41382,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109106,
+    "Id": 90109097,
     "BuffName": "闪避光环",
     "BroadcastType": 1,
     "BuffLv": 1,
@@ -41466,7 +41424,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109107,
+    "Id": 90109098,
     "BuffName": "伤害光环",
     "BroadcastType": 1,
     "BuffLv": 1,
@@ -41508,7 +41466,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109155,
+    "Id": 90109099,
     "BuffName": "增伤20%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -41550,7 +41508,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109156,
+    "Id": 90109100,
     "BuffName": "移速提升10%",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -41592,7 +41550,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109108,
+    "Id": 90109101,
     "BuffName": "火焰魔导·爆裂易伤",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -41634,7 +41592,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109109,
+    "Id": 90109102,
     "BuffName": "冰霜魔导·冻裂减速",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -41676,7 +41634,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109110,
+    "Id": 90109103,
     "BuffName": "冰霜魔导·冻裂",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -41718,7 +41676,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109111,
+    "Id": 90109104,
     "BuffName": "元素火雨技能特效",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -41760,7 +41718,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109112,
+    "Id": 90109105,
     "BuffName": "20%普攻汲取",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -41802,7 +41760,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109113,
+    "Id": 90109106,
     "BuffName": "22.5%普攻汲取",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -41844,7 +41802,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109114,
+    "Id": 90109107,
     "BuffName": "25%普攻汲取",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -41886,7 +41844,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109115,
+    "Id": 90109108,
     "BuffName": "27.5%普攻汲取",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -41928,7 +41886,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109116,
+    "Id": 90109109,
     "BuffName": "30%普攻汲取",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -41970,7 +41928,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109140,
+    "Id": 90109110,
     "BuffName": "卫士防御·伤害减免",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42012,7 +41970,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109141,
+    "Id": 90109111,
     "BuffName": "卫士防御·伤害减免",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42054,7 +42012,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109142,
+    "Id": 90109112,
     "BuffName": "卫士防御·伤害减免",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42096,7 +42054,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109143,
+    "Id": 90109113,
     "BuffName": "卫士防御·伤害减免",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42138,7 +42096,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109144,
+    "Id": 90109114,
     "BuffName": "卫士防御·伤害减免",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42180,7 +42138,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109145,
+    "Id": 90109115,
     "BuffName": "卫士防御·破盾移除减伤",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42196,7 +42154,7 @@
     "BuffBenefitType": 1,
     "buffParameterType": 0,
     "buffParameterValue": 0,
-    "buffParameterValue2": "90109140,90109141,90109142,90109143,90109144",
+    "buffParameterValue2": "90109110,90109111,90109112,90109113,90109114",
     "buffParameterValueType": 0,
     "buffParameterValueDef": 0,
     "BuffAddClass": 0,
@@ -42222,7 +42180,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109146,
+    "Id": 90109116,
     "BuffName": "守护之盾·起手特效",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42264,7 +42222,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109147,
+    "Id": 90109117,
     "BuffName": "冰霜护盾·伤害减免",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42306,7 +42264,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109148,
+    "Id": 90109118,
     "BuffName": "冰霜护盾·伤害减免",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42348,7 +42306,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109149,
+    "Id": 90109119,
     "BuffName": "冰霜护盾·伤害减免",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42390,7 +42348,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109150,
+    "Id": 90109120,
     "BuffName": "冰霜护盾·伤害减免",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42432,7 +42390,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109151,
+    "Id": 90109121,
     "BuffName": "冰霜护盾·伤害减免",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42474,7 +42432,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109152,
+    "Id": 90109122,
     "BuffName": "冰霜护盾·破盾清理",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42490,7 +42448,7 @@
     "BuffBenefitType": 1,
     "buffParameterType": 0,
     "buffParameterValue": 0,
-    "buffParameterValue2": "90109147,90109148,90109149,90109150,90109151,90109154",
+    "buffParameterValue2": "90109117,90109118,90109119,90109120,90109121,90109124",
     "buffParameterValueType": 0,
     "buffParameterValueDef": 0,
     "BuffAddClass": 0,
@@ -42516,7 +42474,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109153,
+    "Id": 90109123,
     "BuffName": "冰霜护盾·降低攻速",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42558,7 +42516,7 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109154,
+    "Id": 90109124,
     "BuffName": "冰霜护盾·寒霜反击",
     "BroadcastType": 0,
     "BuffLv": 1,
@@ -42572,7 +42530,7 @@
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 4,
     "BuffBenefitType": 1,
-    "buffParameterType": 61194507,
+    "buffParameterType": 61193537,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -42601,7 +42559,7 @@
   },
   {
     "Id": 90110001,
-    "BuffName": "龙印·移动速度提升50%",
+    "BuffName": "移动速度提升50%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -42643,7 +42601,7 @@
   },
   {
     "Id": 90110002,
-    "BuffName": "龙印·最低物防降低100%",
+    "BuffName": "最低物防降低100%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -42685,7 +42643,7 @@
   },
   {
     "Id": 90110003,
-    "BuffName": "龙印·最高物防降低100%",
+    "BuffName": "最高物防降低100%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -42727,7 +42685,7 @@
   },
   {
     "Id": 90110004,
-    "BuffName": "龙印·最低魔防降低100%",
+    "BuffName": "最低魔防降低100%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -42769,7 +42727,7 @@
   },
   {
     "Id": 90110005,
-    "BuffName": "龙印·最高魔防降低100%",
+    "BuffName": "最高魔防降低100%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -42895,7 +42853,7 @@
   },
   {
     "Id": 90110008,
-    "BuffName": "龙印·炎龙印记1",
+    "BuffName": "受到暴击概率提升10%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -42923,7 +42881,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
     "BuffEffectID": 0,
-    "BuffDescribe": "炎龙印记1",
+    "BuffDescribe": "受到暴击概率提升10%",
     "BuffTargetType": [
       0
     ],
@@ -42937,7 +42895,7 @@
   },
   {
     "Id": 90110009,
-    "BuffName": "龙印·炎龙印记2",
+    "BuffName": "受到暴击概率提升20%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -42965,7 +42923,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
     "BuffEffectID": 0,
-    "BuffDescribe": "炎龙印记2",
+    "BuffDescribe": "受到暴击概率提升20%",
     "BuffTargetType": [
       0
     ],
@@ -42979,7 +42937,7 @@
   },
   {
     "Id": 90110010,
-    "BuffName": "龙印·炎龙印记3",
+    "BuffName": "受到暴击概率提升30%",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -43007,7 +42965,7 @@
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
     "BuffEffectID": 0,
-    "BuffDescribe": "炎龙印记3",
+    "BuffDescribe": "受到暴击概率提升30%",
     "BuffTargetType": [
       0
     ],
@@ -43958,7 +43916,7 @@
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 2,
-    "buffParameterType": 69100110,
+    "buffParameterType": 69110035,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -45344,7 +45302,7 @@
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 2,
-    "buffParameterType": 69100159,
+    "buffParameterType": 69110069,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -45415,7 +45373,7 @@
   },
   {
     "Id": 90110068,
-    "BuffName": "龙印·灼烧印记",
+    "BuffName": "灼烧印记",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -45428,7 +45386,7 @@
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 2,
-    "buffParameterType": 69100168,
+    "buffParameterType": 69110077,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -45442,7 +45400,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 0,
+    "BuffEffectID": 80200217,
     "BuffDescribe": "每秒受到50%攻击伤害，持续6秒。",
     "BuffTargetType": [
       0
@@ -45470,7 +45428,7 @@
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 69100169,
+    "buffParameterType": 69110078,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
@@ -45499,7 +45457,7 @@
   },
   {
     "Id": 90110070,
-    "BuffName": "龙印·魔魂状态追加爆发",
+    "BuffName": "魔魂状态追加魔魂爆发",
     "BroadcastType": 0,
     "BuffLv": 1,
     "Transfer": 0,
@@ -45512,7 +45470,7 @@
     "BuffScript": "RoleBuff_Attribute",
     "BuffType": 3,
     "BuffBenefitType": 1,
-    "buffParameterType": 69100167,
+    "buffParameterType": 69110076,
     "buffParameterValue": 0,
     "buffParameterValue2": "",
     "buffParameterValueType": 0,
