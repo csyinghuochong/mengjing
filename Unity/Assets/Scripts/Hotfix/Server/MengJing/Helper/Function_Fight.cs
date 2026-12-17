@@ -1168,7 +1168,7 @@ namespace ET.Server
                         if (hushi > 0f)
                         {
                             int addHp = (int)((float)damge * hushi);
-                            numericComponentDefend.ApplyChange( NumericType.Now_Hp, addHp, true, true, attackUnit.Id, 0, 0);
+                            numericComponentAttack.ApplyChange( NumericType.Now_Hp, addHp, true, true, attackUnit.Id, 0, 0);
                         }
                     }
 
@@ -1217,16 +1217,25 @@ namespace ET.Server
                         //死亡
                     }
                 }
+                //反弹所有类型伤害: 按概率触发, 反弹 本次伤害*比例, 与下面的物理比例反弹叠加
+                float reboundAllPro = numericComponentDefend.GetAsFloat(NumericType.Now_ReboundAllPro);
+                float reboundAllDamgePro = numericComponentDefend.GetAsFloat(NumericType.Now_ReboundAllDamgePro);
+                if (damge < 0 && reboundAllPro > 0f && reboundAllDamgePro > 0f && RandomHelper.RandFloat01() < reboundAllPro)
+                {
+                    long reboundValue = (long)(damge * reboundAllDamgePro);
+                    //伤害来源记为防守方, 反伤击杀时归属正确
+                    numericComponentAttack.ApplyChange(NumericType.Now_Hp, reboundValue, true, true, defendUnit.Id, skillconfig.Id, DamgeType);
+                }
                 //普通攻击反弹伤害
                 if (numericComponentDefend.GetAsFloat(NumericType.Now_ActReboundDamgePro) > 0 && skillconfig.DamgeType == 1)
                 {
                     int fantanValue = (int)((float)damge * numericComponentDefend.GetAsFloat(NumericType.Now_ActReboundDamgePro));
-                    numericComponentAttack.ApplyChange( NumericType.Now_Hp, fantanValue, true, true, attackUnit.Id,  skillconfig.Id, DamgeType);
+                    numericComponentAttack.ApplyChange(NumericType.Now_Hp, fantanValue, true, true, defendUnit.Id,  skillconfig.Id, DamgeType);
                 }
                 if (attackUnit.IsDisposed == false)
                 {
                     //设置目标当前
-                    numericComponentDefend.ApplyChange( NumericType.Now_Hp, damge, true, true, attackUnit.Id, skillconfig.Id, DamgeType);
+                    numericComponentDefend.ApplyChange(NumericType.Now_Hp, damge, true, true, attackUnit.Id, skillconfig.Id, DamgeType);
 
                     //伤害转化: 受到攻击和技能伤害有一定概率立即恢复其造成伤害的30%生命值
                     if (damge < 0 && !defendUnit.IsDisposed && numericComponentDefend.GetAsLong(NumericType.Now_Hp) > 0)

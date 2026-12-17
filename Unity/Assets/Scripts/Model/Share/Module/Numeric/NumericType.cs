@@ -1247,5 +1247,21 @@
         public const int Base_PetZhuaBuPro_Add = Now_PetZhuaBuPro * 100 + 3;               //属性附加
         public const int Extra_Buff_PetZhuaBuPro_Add = Now_PetZhuaBuPro * 100 + 11;        //属性Buff附加加法
         public const int Extra_Buff_PetZhuaBuPro_Mul = Now_PetZhuaBuPro * 100 + 12;        //属性Buff附加乘法
+
+        //反弹所有类型伤害: 受到任意类型伤害时, 按Now_ReboundAllPro概率触发, 将本次伤害*Now_ReboundAllDamgePro反弹给攻击者
+        //与Now_ActReboundDamgePro(物理伤害比例反弹)区分, 两者独立结算、可叠加
+        public const int Now_ReboundAllPro = 2450;          //反弹所有类型伤害概率
+        public const int Base_ReboundAllPro_Base = Now_ReboundAllPro * 100 + 1;              //属性累加
+        public const int Base_ReboundAllPro_Mul = Now_ReboundAllPro * 100 + 2;               //属性乘法
+        public const int Base_ReboundAllPro_Add = Now_ReboundAllPro * 100 + 3;               //属性附加
+        public const int Extra_Buff_ReboundAllPro_Add = Now_ReboundAllPro * 100 + 11;        //属性Buff附加加法
+        public const int Extra_Buff_ReboundAllPro_Mul = Now_ReboundAllPro * 100 + 12;        //属性Buff附加乘法
+
+        public const int Now_ReboundAllDamgePro = 2451;          //反弹所有类型伤害比例(1 = 全部伤害)
+        public const int Base_ReboundAllDamgePro_Base = Now_ReboundAllDamgePro * 100 + 1;              //属性累加
+        public const int Base_ReboundAllDamgePro_Mul = Now_ReboundAllDamgePro * 100 + 2;               //属性乘法
+        public const int Base_ReboundAllDamgePro_Add = Now_ReboundAllDamgePro * 100 + 3;               //属性附加
+        public const int Extra_Buff_ReboundAllDamgePro_Add = Now_ReboundAllDamgePro * 100 + 11;        //属性Buff附加加法
+        public const int Extra_Buff_ReboundAllDamgePro_Mul = Now_ReboundAllDamgePro * 100 + 12;        //属性Buff附加乘法
     }
 }
