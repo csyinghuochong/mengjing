@@ -68,6 +68,19 @@
         <var name="BuffId" type="int" comment="BuffID"/>
     </bean>
 
+    <!-- 带概率的附加Buff：BuffIdAddPro;技能ID,技能ID;BuffID;0.3 表示 30% 概率 -->
+    <bean name="BuffIdAddPro" parent="PropEffect" sep=";" comment="概率附加Buff，技能命中目标时按概率给目标加Buff">
+        <var name="SkillIds" type="(list#sep=,),int" comment="作用的技能ID"/>
+        <var name="BuffId" type="int" comment="BuffID"/>
+        <var name="Probability" type="double" comment="触发概率，0~1，1 表示必定触发"/>
+    </bean>
+
+    <bean name="BuffInitIdAddPro" parent="PropEffect" sep=";" comment="概率初始Buff，释放技能时按概率给自己加Buff">
+        <var name="SkillIds" type="(list#sep=,),int" comment="作用的技能ID"/>
+        <var name="BuffId" type="int" comment="BuffID"/>
+        <var name="Probability" type="double" comment="触发概率，0~1，1 表示必定触发"/>
+    </bean>
+
     <bean name="ReplaceSkillId" parent="PropEffect" sep=";" comment="替换技能">
         <var name="SkillId" type="int" comment="原技能ID"/>
         <var name="NewSkillId" type="int" comment="替换后的技能ID"/>

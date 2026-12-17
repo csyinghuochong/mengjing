@@ -587,6 +587,8 @@ namespace ET.Server
                     case SkillPropertyAdd:
                     case BuffIdAdd:
                     case BuffInitIdAdd:
+                    case BuffIdAddPro:
+                    case BuffInitIdAddPro:
                     case ReplaceSkillId:
                     case BuffPropertyAdd:
                         break;
@@ -840,6 +842,13 @@ namespace ET.Server
                 {
                     addBuffs.Add(effect.BuffId);
                 }
+
+                //带概率的附加Buff，每命中一个目标单独判定一次
+                if (effects[i] is BuffIdAddPro proEffect && proEffect.SkillIds.Contains(skillId)
+                    && proEffect.Probability >= RandomHelper.RandFloat01())
+                {
+                    addBuffs.Add(proEffect.BuffId);
+                }
             }
 
             return addBuffs.Count == 0 ? null : addBuffs;
@@ -855,6 +864,13 @@ namespace ET.Server
                 if (effects[i] is BuffInitIdAdd effect && effect.SkillIds.Contains(skillId))
                 {
                     addBuffs.Add(effect.BuffId);
+                }
+
+                //带概率的初始Buff，每次释放技能判定一次
+                if (effects[i] is BuffInitIdAddPro proEffect && proEffect.SkillIds.Contains(skillId)
+                    && proEffect.Probability >= RandomHelper.RandFloat01())
+                {
+                    addBuffs.Add(proEffect.BuffId);
                 }
             }
 
