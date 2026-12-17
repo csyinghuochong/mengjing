@@ -41,6 +41,7 @@ namespace ET
                 case BuffInitIdAdd.__ID__: return new BuffInitIdAdd(_buf);
                 case BuffIdAddPro.__ID__: return new BuffIdAddPro(_buf);
                 case BuffInitIdAddPro.__ID__: return new BuffInitIdAddPro(_buf);
+                case BuffIdAddHpBelow.__ID__: return new BuffIdAddHpBelow(_buf);
                 case ReplaceSkillId.__ID__: return new ReplaceSkillId(_buf);
                 case SkillSingingCancel.__ID__: return new SkillSingingCancel(_buf);
                 default: throw new SerializationException();

@@ -329,7 +329,7 @@ namespace ET.Server
              }
 
              SkillSetComponentS skillSetComponent = self.TheUnitFrom.GetComponent<SkillSetComponentS>();
-             List<int> buffInitAdd = skillSetComponent != null ? skillSetComponent.GetBuffIdAdd(self.SkillConf.Id) : null;
+             List<int> buffInitAdd = skillSetComponent != null ? skillSetComponent.GetBuffIdAdd(self.SkillConf.Id, uu) : null;
              if (buffInitAdd != null && buffInitAdd.Count > 0)
              {
                  for (int k = 0; k < buffInitAdd.Count; k++)

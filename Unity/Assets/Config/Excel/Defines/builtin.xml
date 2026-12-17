@@ -81,6 +81,13 @@
         <var name="Probability" type="double" comment="触发概率，0~1，1 表示必定触发"/>
     </bean>
 
+    <!-- 目标血量条件附加Buff：BuffIdAddHpBelow;技能ID,技能ID;BuffID;0.3 表示目标当前血量低于最大血量 30% 时附加 -->
+    <bean name="BuffIdAddHpBelow" parent="PropEffect" sep=";" comment="技能命中目标时，目标血量低于比例则给目标加Buff">
+        <var name="SkillIds" type="(list#sep=,),int" comment="作用的技能ID"/>
+        <var name="BuffId" type="int" comment="BuffID"/>
+        <var name="HpBelow" type="double" comment="目标血量比例上限，0~1，当前血量/最大血量低于该值时触发"/>
+    </bean>
+
     <bean name="ReplaceSkillId" parent="PropEffect" sep=";" comment="替换技能">
         <var name="SkillId" type="int" comment="原技能ID"/>
         <var name="NewSkillId" type="int" comment="替换后的技能ID"/>

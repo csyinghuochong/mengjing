@@ -589,6 +589,7 @@ namespace ET.Server
                     case BuffInitIdAdd:
                     case BuffIdAddPro:
                     case BuffInitIdAddPro:
+                    case BuffIdAddHpBelow:
                     case ReplaceSkillId:
                     case BuffPropertyAdd:
                         break;
@@ -831,7 +832,10 @@ namespace ET.Server
             return false;
         }
 
-        public static List<int> GetBuffIdAdd(this SkillSetComponentS self, int skillId)
+        /// <summary>
+        /// 技能命中目标时额外附加给目标的Buff，target为被命中的目标，用于判断血量等条件
+        /// </summary>
+        public static List<int> GetBuffIdAdd(this SkillSetComponentS self, int skillId, Unit target)
         {
             List<PropEffect> effects = self.GetAllEffects();
 
@@ -849,9 +853,36 @@ namespace ET.Server
                 {
                     addBuffs.Add(proEffect.BuffId);
                 }
+
+                //目标血量低于比例时附加Buff
+                if (effects[i] is BuffIdAddHpBelow hpEffect && hpEffect.SkillIds.Contains(skillId)
+                    && GetHpPro(target) < hpEffect.HpBelow)
+                {
+                    addBuffs.Add(hpEffect.BuffId);
+                }
             }
 
             return addBuffs.Count == 0 ? null : addBuffs;
+        }
+
+        /// <summary>
+        /// 目标当前血量/最大血量，取不到时返回1(视为满血，不触发低血量条件)
+        /// </summary>
+        private static float GetHpPro(Unit target)
+        {
+            NumericComponentS numericComponent = target?.GetComponent<NumericComponentS>();
+            if (numericComponent == null)
+            {
+                return 1f;
+            }
+
+            long maxHp = numericComponent.GetAsLong(NumericType.Now_MaxHp);
+            if (maxHp <= 0)
+            {
+                return 1f;
+            }
+
+            return (float)numericComponent.GetAsLong(NumericType.Now_Hp) / maxHp;
         }
 
         public static List<int> GetBuffInitIdAdd(this SkillSetComponentS self, int skillId)
