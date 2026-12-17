@@ -1247,7 +1247,53 @@
       14005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "BuffIdAddHpBelow",
+          "SkillIds": [
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
+          ],
+          "BuffId": 90110072,
+          "HpBelow": 0.5
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAddHpBelow",
+          "SkillIds": [
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
+          ],
+          "BuffId": 90110073,
+          "HpBelow": 0.5
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAddHpBelow",
+          "SkillIds": [
+            2010131,
+            2010132,
+            2010133,
+            2010134,
+            2010135,
+            2010136
+          ],
+          "BuffId": 90110074,
+          "HpBelow": 0.5
+        }
+      ]
+    ]
   },
   {
     "Id": 15001,
