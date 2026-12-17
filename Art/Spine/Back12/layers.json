@@ -1,0 +1,209 @@
+{
+  "format": "Back12-v1",
+  "width": 384,
+  "height": 384,
+  "rootX": 288,
+  "rootY": 344,
+  "offsetX": 128,
+  "offsetY": 256,
+  "layers": [
+    {
+      "id": "leg_l",
+      "name": "左腿与长靴",
+      "parent": "",
+      "px": 271,
+      "py": 210.67,
+      "x": 244,
+      "y": 202,
+      "width": 43,
+      "height": 136
+    },
+    {
+      "id": "leg_r",
+      "name": "右腿与长靴",
+      "parent": "",
+      "px": 306,
+      "py": 211.33,
+      "x": 289,
+      "y": 202,
+      "width": 56,
+      "height": 145
+    },
+    {
+      "id": "torso",
+      "name": "躯干",
+      "parent": "",
+      "px": 288,
+      "py": 170,
+      "x": 249,
+      "y": 87,
+      "width": 76,
+      "height": 99
+    },
+    {
+      "id": "hem",
+      "name": "浅色内裙",
+      "parent": "torso",
+      "px": 285.67,
+      "py": 172.67,
+      "x": 190,
+      "y": 168,
+      "width": 144,
+      "height": 112
+    },
+    {
+      "id": "cords",
+      "name": "内裙垂带",
+      "parent": "hem",
+      "px": 228.67,
+      "py": 260.67,
+      "x": 175,
+      "y": 255,
+      "width": 64,
+      "height": 31
+    },
+    {
+      "id": "skirt",
+      "name": "深色外裙",
+      "parent": "torso",
+      "px": 287.67,
+      "py": 169.67,
+      "x": 192,
+      "y": 164,
+      "width": 154,
+      "height": 91
+    },
+    {
+      "id": "arm_l",
+      "name": "左臂",
+      "parent": "torso",
+      "px": 252,
+      "py": 121.33,
+      "x": 227,
+      "y": 110,
+      "width": 37,
+      "height": 96
+    },
+    {
+      "id": "belt",
+      "name": "腰带与腰包",
+      "parent": "torso",
+      "px": 289.67,
+      "py": 167.33,
+      "x": 251,
+      "y": 158,
+      "width": 81,
+      "height": 44
+    },
+    {
+      "id": "tassel",
+      "name": "右侧挂饰",
+      "parent": "belt",
+      "px": 319.33,
+      "py": 192.33,
+      "x": 315,
+      "y": 185,
+      "width": 42,
+      "height": 99
+    },
+    {
+      "id": "hand",
+      "name": "右手套",
+      "parent": "forearm",
+      "px": 341,
+      "py": 191.33,
+      "x": 335,
+      "y": 187,
+      "width": 16,
+      "height": 25
+    },
+    {
+      "id": "forearm",
+      "name": "右前臂与护腕",
+      "parent": "arm",
+      "px": 327.67,
+      "py": 164,
+      "x": 315,
+      "y": 152,
+      "width": 35,
+      "height": 45
+    },
+    {
+      "id": "arm",
+      "name": "右上臂与肩甲",
+      "parent": "torso",
+      "px": 316.67,
+      "py": 117.33,
+      "x": 297,
+      "y": 97,
+      "width": 43,
+      "height": 73
+    },
+    {
+      "id": "head",
+      "name": "头部与颈部",
+      "parent": "torso",
+      "px": 285.67,
+      "py": 84.33,
+      "x": 272,
+      "y": 49,
+      "width": 39,
+      "height": 45
+    },
+    {
+      "id": "hair",
+      "name": "头发",
+      "parent": "head",
+      "px": 287.67,
+      "py": 70,
+      "x": 252,
+      "y": 26,
+      "width": 67,
+      "height": 52
+    },
+    {
+      "id": "cape",
+      "name": "斗篷",
+      "parent": "torso",
+      "px": 303.67,
+      "py": 106.33,
+      "x": 28,
+      "y": 95,
+      "width": 302,
+      "height": 201
+    },
+    {
+      "id": "hood",
+      "name": "兜帽与披肩",
+      "parent": "torso",
+      "px": 287.67,
+      "py": 95.67,
+      "x": 248,
+      "y": 75,
+      "width": 75,
+      "height": 55
+    },
+    {
+      "id": "scarf",
+      "name": "围巾飘带",
+      "parent": "hood",
+      "px": 247,
+      "py": 114,
+      "x": 157,
+      "y": 97,
+      "width": 97,
+      "height": 45
+    },
+    {
+      "id": "trim",
+      "name": "金色细带",
+      "parent": "scarf",
+      "px": 222,
+      "py": 119,
+      "x": 168,
+      "y": 85,
+      "width": 60,
+      "height": 40
+    }
+  ]
+}
