@@ -1038,6 +1038,20 @@ namespace ET.Server
                     }
                 }
 
+                //受到怪物或宠物攻击时的减伤：普攻扣怪攻减伤，技能扣怪技减伤
+                if (attackUnit.Type == UnitType.Monster || attackUnit.Type == UnitType.Pet)
+                {
+                    if (skillconfig.SkillActType == 0)
+                    {
+                        damgePro -= numericComponentDefend.GetAsFloat(NumericType.Now_MonsterActReduceDamgeSubPro);
+                    }
+
+                    if (skillconfig.SkillActType == 1)
+                    {
+                        damgePro -= numericComponentDefend.GetAsFloat(NumericType.Now_MonsterMageReduceDamgeSubPro);
+                    }
+                }
+
                 damgePro = damgePro < 0 ? 0 : damgePro;
                 damge = (int)(damge * damgePro);
 
