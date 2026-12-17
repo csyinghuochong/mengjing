@@ -1038,6 +1038,20 @@ namespace ET.Server
                     }
                 }
 
+                //攻击怪物时的增伤：普攻加怪攻增伤，技能加怪技增伤
+                if (defendUnit.Type == UnitType.Monster || defendUnit.Type == UnitType.Pet)
+                {
+                    if (skillconfig.SkillActType == 0)
+                    {
+                        damgePro += numericComponentAttack.GetAsFloat(NumericType.Now_MonsterActIncreaseDamgeSubPro);
+                    }
+
+                    if (skillconfig.SkillActType == 1)
+                    {
+                        damgePro += numericComponentAttack.GetAsFloat(NumericType.Now_MonsterMageIncreaseDamgeSubPro);
+                    }
+                }
+
                 //受到怪物或宠物攻击时的减伤：普攻扣怪攻减伤，技能扣怪技减伤
                 if (attackUnit.Type == UnitType.Monster || attackUnit.Type == UnitType.Pet)
                 {
