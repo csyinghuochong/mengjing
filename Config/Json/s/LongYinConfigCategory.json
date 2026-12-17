@@ -171,7 +171,56 @@
       11005
     ],
     "NeedKillBoss": [],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "BuffIdAddPro",
+          "SkillIds": [
+            2010101,
+            2010102,
+            2010103,
+            2010104,
+            2010105,
+            2010106,
+            69100167
+          ],
+          "BuffId": 90110068,
+          "Probability": 0.1
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAddPro",
+          "SkillIds": [
+            2010101,
+            2010102,
+            2010103,
+            2010104,
+            2010105,
+            2010106,
+            69100167
+          ],
+          "BuffId": 90110068,
+          "Probability": 0.15
+        }
+      ],
+      [
+        {
+          "$type": "BuffIdAddPro",
+          "SkillIds": [
+            2010101,
+            2010102,
+            2010103,
+            2010104,
+            2010105,
+            2010106,
+            69100167
+          ],
+          "BuffId": 90110068,
+          "Probability": 0.2
+        }
+      ]
+    ]
   },
   {
     "Id": 11007,
@@ -275,7 +324,23 @@
     "NeedKillBoss": [
       310180
     ],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "BuffIdAddPro",
+          "SkillIds": [
+            1010011,
+            1010012,
+            1010013,
+            1010014,
+            1010015,
+            1010016
+          ],
+          "BuffId": 90110069,
+          "Probability": 0.2
+        }
+      ]
+    ]
   },
   {
     "Id": 12002,
@@ -429,7 +494,7 @@
     "AddPropreList": [
       [
         {
-          "$type": "SkillPropertyAdd",
+          "$type": "BuffInitIdAddPro",
           "SkillIds": [
             2010111,
             2010112,
@@ -438,13 +503,13 @@
             2010115,
             2010116
           ],
-          "Attribute": 2,
-          "Value": 0
+          "BuffId": 90110070,
+          "Probability": 0.3
         }
       ],
       [
         {
-          "$type": "SkillPropertyAdd",
+          "$type": "BuffInitIdAddPro",
           "SkillIds": [
             2010111,
             2010112,
@@ -453,8 +518,8 @@
             2010115,
             2010116
           ],
-          "Attribute": 2,
-          "Value": 0
+          "BuffId": 90110070,
+          "Probability": 0.6
         }
       ],
       [
@@ -1194,7 +1259,14 @@
     "NeedKillBoss": [
       310180
     ],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100170
+        }
+      ]
+    ]
   },
   {
     "Id": 15002,
@@ -3112,7 +3184,14 @@
     "NeedKillBoss": [
       310180
     ],
-    "AddPropreList": []
+    "AddPropreList": [
+      [
+        {
+          "$type": "SkillIdAdd",
+          "SkillId": 69100170
+        }
+      ]
+    ]
   },
   {
     "Id": 25002,
