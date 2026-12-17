@@ -45370,5 +45370,47 @@
     ],
     "DeadNoRemove": 0,
     "BuffToSkill": ""
+  },
+  {
+    "Id": 90110067,
+    "BuffName": "龙印·恢复最大生命1.5%",
+    "BroadcastType": 0,
+    "BuffLv": 1,
+    "Transfer": 0,
+    "BuffIconType": "0",
+    "BuffIcon": "0",
+    "BuffTime": 500,
+    "BuffDelayTime": 0,
+    "BuffLoopTime": 0,
+    "TargetType": 1,
+    "BuffScript": "RoleBuff_Attribute",
+    "BuffType": 1,
+    "BuffBenefitType": 1,
+    "buffParameterType": 3001,
+    "buffParameterValue": 0.015,
+    "buffParameterValue2": "",
+    "buffParameterValueType": 1002,
+    "buffParameterValueDef": 0,
+    "BuffAddClass": 0,
+    "BuffAddClassMax": 0,
+    "BuffAddSync": 0,
+    "WeiYiBuffID": "0",
+    "DamgeType": 1,
+    "DamgePro": 0,
+    "DamgeValue": 0,
+    "IfImmediatelyUse": 0,
+    "IfShowIconTips": 0,
+    "BuffEffectID": 0,
+    "BuffDescribe": "恢复自身最大生命的1.5%。",
+    "BuffTargetType": [
+      0
+    ],
+    "Remove": 0,
+    "MoveAction": 0,
+    "AddSkill": [
+      0
+    ],
+    "DeadNoRemove": 0,
+    "BuffToSkill": ""
   }
 ]
