@@ -203,7 +203,17 @@ namespace ET.Server
             switch (numericType)
             {
                 case NumericType.Now_Hp:
-                    long nowCostHp = self.GetAsLong(NumericType.Now_MaxHp) - self.GetAsLong(NumericType.Now_Hp);
+                    //伤害转生命状态: 所有扣血(Buff掉血、反伤等)全部转换为回血
+                    if (changedValue < 0)
+                    {
+                        StateComponentS stateComponent = self.GetParent<Unit>()?.GetComponent<StateComponentS>();
+                        if (stateComponent != null && (stateComponent.CurrentStateType & StateTypeEnum.HurtToHp) != 0)
+                        {
+                            changedValue = -changedValue;
+                        }
+                    }
+
+                    long nowCostHp =self.GetAsLong(NumericType.Now_MaxHp) - self.GetAsLong(NumericType.Now_Hp);
                     if (changedValue >= nowCostHp)
                     {
                         changedValue = nowCostHp;

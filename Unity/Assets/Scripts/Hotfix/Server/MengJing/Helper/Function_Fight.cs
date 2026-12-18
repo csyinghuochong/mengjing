@@ -1187,6 +1187,13 @@ namespace ET.Server
                         }
                     }
 
+                    //伤害转生命状态: 伤害优先全部转为回血(不消耗护盾, 攻击方不吸血, 不触发死亡/反弹)
+                    if (defendUnit.GetComponent<StateComponentS>().StateTypeGet(StateTypeEnum.HurtToHp))
+                    {
+                        numericComponentDefend.ApplyChange(NumericType.Now_Hp, damge, true, true, attackUnit.Id, skillconfig.Id, DamgeType);
+                        damge = 0;
+                    }
+
                     int shield_Hp = numericComponentDefend.GetAsInt(NumericType.Now_Shield_HP);
                     float shield_pro = numericComponentDefend.GetAsFloat(NumericType.Now_Shield_DamgeCostPro);
                     if (shield_Hp > 0)

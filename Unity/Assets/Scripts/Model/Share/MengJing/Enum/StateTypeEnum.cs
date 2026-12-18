@@ -127,5 +127,10 @@ namespace ET
         /// 必中状态 攻击无视所有闪避
         /// </summary>
         public const long MustHit = 1 << 24;
+
+        /// <summary>
+        /// 伤害转生命 受到的所有伤害全部转换为生命值恢复(不超过上限), 不掉血
+        /// </summary>
+        public const long HurtToHp = 1 << 25;
     }
 }
