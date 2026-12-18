@@ -403,7 +403,15 @@ namespace ET.Server
             //闪避概率
             bool ifHit = true;
 
-            if (skillconfig.IfMustAct != 1)
+            //必中
+            bool mustHit = skillconfig.IfMustAct == 1;
+            StateComponentS attackStateComponent = attackUnit.GetComponent<StateComponentS>();
+            if (attackStateComponent != null && attackStateComponent.StateTypeGet(StateTypeEnum.MustHit))
+            {
+                mustHit = true;
+            }
+
+            if (!mustHit)
             {
 
                 if (RandomHelper.RandFloat() >= HitPro)

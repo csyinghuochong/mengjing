@@ -121,6 +121,11 @@ namespace ET
         /// <summary>
         /// 传送状态
         /// </summary>
-        public const long Transfer = 1 << 23;   
+        public const long Transfer = 1 << 23;
+
+        /// <summary>
+        /// 必中状态 攻击无视所有闪避
+        /// </summary>
+        public const long MustHit = 1 << 24;
     }
 }
