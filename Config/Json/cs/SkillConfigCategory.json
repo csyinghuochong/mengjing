@@ -178784,7 +178784,6 @@
       90109039,
       90109040,
       90109041,
-      90109042,
       90109043,
       90109068
     ],
@@ -178883,7 +178882,6 @@
       90109039,
       90109040,
       90109041,
-      90109042,
       90109043,
       90109068
     ],
@@ -178982,7 +178980,6 @@
       90109045,
       90109046,
       90109041,
-      90109042,
       90109043,
       90109068
     ],
@@ -179081,7 +179078,6 @@
       90109048,
       90109049,
       90109041,
-      90109042,
       90109043,
       90109068
     ],
@@ -179180,7 +179176,6 @@
       90109051,
       90109052,
       90109041,
-      90109042,
       90109043,
       90109068
     ],
@@ -179279,7 +179274,6 @@
       90109054,
       90109055,
       90109041,
-      90109042,
       90109043,
       90109068
     ],
@@ -194968,7 +194962,6 @@
       90109039,
       90109040,
       90109041,
-      90109042,
       90109043
     ],
     "BuffID": [
@@ -195066,7 +195059,6 @@
       90109039,
       90109040,
       90109041,
-      90109042,
       90109043
     ],
     "BuffID": [
@@ -195164,7 +195156,6 @@
       90109039,
       90109040,
       90109041,
-      90109042,
       90109043
     ],
     "BuffID": [
@@ -204790,7 +204781,7 @@
     "GameObjectParameter": "0",
     "ComObjParameter": "0",
     "IsShow": 0,
-    "SkillDescribe": "自身进入无敌状态，持续3秒。",
+    "SkillDescribe": "持续3秒，期间受到的伤害全部转为等量生命恢复，最多恢复至生命上限。",
     "IfLookAtTatgetTime": 0,
     "AddSkillID": 0,
     "PassiveSkillTriggerTime": 0,
@@ -205432,8 +205423,8 @@
       0
     ],
     "BuffID": [
-      96110401,
-      90109001
+      90109001,
+      96110401
     ],
     "OnlyOnceBuffID": [
       0
@@ -205820,7 +205811,7 @@
     "SkillMusic": "",
     "SkillHitEffectID": 86110152,
     "SkillEffectID": [
-      91000315
+      86110506
     ],
     "GameObjectName": "Skill_ChainLightning_3",
     "GameObjectParameter": "0",
@@ -206109,7 +206100,7 @@
     "GameObjectParameter": "0",
     "ComObjParameter": "0",
     "IsShow": 0,
-    "SkillDescribe": "立即提升自身100%攻击速度和20%攻击，并使自身技能一定命中目标，持续5秒。",
+    "SkillDescribe": "立即提升自身100%攻击速度和20%攻击力，普攻和技能均必中，持续5秒。",
     "IfLookAtTatgetTime": 0,
     "AddSkillID": 0,
     "PassiveSkillTriggerTime": 0,
@@ -206170,12 +206161,12 @@
     "SkillCD": 12,
     "DamgeRangeType": 1,
     "DamgeRange": [
-      3
+      2
     ],
     "SkillTargetType": 2,
     "SkillZhishiType": 1,
     "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 6,
+    "SkillRangeSize": 8,
     "SkillRangeZhiShiSize": 0,
     "SkillFrontSingTime": 0,
     "SkillSingTime": 0,
@@ -206241,7 +206232,7 @@
     "EquipSkill": "0",
     "SkillType": 2,
     "PassiveSkillType": [
-      3
+      21
     ],
     "PassiveSkillPro": [
       0.05
@@ -206260,7 +206251,7 @@
     "SkillAddMP": 0,
     "IfPublicSkillCD": 1,
     "IfSkillCD": 0,
-    "SkillCD": 5,
+    "SkillCD": 0,
     "DamgeRangeType": 0,
     "DamgeRange": [
       0
@@ -206295,7 +206286,7 @@
     "GameObjectParameter": "0",
     "ComObjParameter": "0",
     "IsShow": 0,
-    "SkillDescribe": "受到攻击时有5%概率使攻击者眩晕1秒。",
+    "SkillDescribe": "受到攻击并实际损失生命时，有5%概率对攻击者造成等同于本次损失生命值的伤害，并使其眩晕1秒。",
     "IfLookAtTatgetTime": 0,
     "AddSkillID": 0,
     "PassiveSkillTriggerTime": 0,
