@@ -12,6 +12,46 @@ namespace ET.Server
     {
         
         /// <summary>
+        /// 应用反弹伤害: 目标无敌则无效; 护盾优先吸收, 剩余直接扣血, 不走减伤护甲
+        /// </summary>
+        /// <param name="fromUnit">伤害来源(反弹方), 用于击杀归属</param>
+        /// <param name="targetUnit">受到反弹伤害的单位</param>
+        /// <param name="damage">伤害值(正数)</param>
+        public static void ApplyReboundDamage(Unit fromUnit, Unit targetUnit, long damage, int skillId, int damgeType)
+        {
+            if (damage <= 0 || targetUnit == null || targetUnit.IsDisposed)
+            {
+                return;
+            }
+
+            //目标无敌, 不受反弹伤害
+            StateComponentS stateComponent = targetUnit.GetComponent<StateComponentS>();
+            if (stateComponent != null && stateComponent.StateTypeGet(StateTypeEnum.WuDi))
+            {
+                return;
+            }
+
+            NumericComponentS numericComponent = targetUnit.GetComponent<NumericComponentS>();
+            if (numericComponent == null)
+            {
+                return;
+            }
+
+            long fromId = fromUnit != null ? fromUnit.Id : 0;
+            long shieldCost = Math.Min(Math.Max(numericComponent.GetAsLong(NumericType.Now_Shield_HP), 0), damage);
+            if (shieldCost > 0)
+            {
+                numericComponent.ApplyChange(NumericType.Now_Shield_HP, -shieldCost, true, true, fromId, skillId, damgeType);
+            }
+
+            long hpCost = damage - shieldCost;
+            if (hpCost > 0)
+            {
+                numericComponent.ApplyChange(NumericType.Now_Hp, -hpCost, true, true, fromId, skillId, damgeType);
+            }
+        }
+
+        /// <summary>
         /// 
         /// </summary>
         /// <param name="attackUnit"></param>
@@ -1265,9 +1305,9 @@ namespace ET.Server
                 float reboundAllDamgePro = numericComponentDefend.GetAsFloat(NumericType.Now_ReboundAllDamgePro);
                 if (damge < 0 && reboundAllPro > 0f && reboundAllDamgePro > 0f && RandomHelper.RandFloat01() < reboundAllPro)
                 {
-                    long reboundValue = (long)(damge * reboundAllDamgePro);
+                    long reboundValue = (long)(-damge * reboundAllDamgePro);
                     //伤害来源记为防守方, 反伤击杀时归属正确
-                    numericComponentAttack.ApplyChange(NumericType.Now_Hp, reboundValue, true, true, defendUnit.Id, skillconfig.Id, DamgeType);
+                    ApplyReboundDamage(defendUnit, attackUnit, reboundValue, skillconfig.Id, DamgeType);
                 }
                 //普通攻击反弹伤害
                 if (numericComponentDefend.GetAsFloat(NumericType.Now_ActReboundDamgePro) > 0 && skillconfig.DamgeType == 1)
@@ -1278,7 +1318,19 @@ namespace ET.Server
                 if (attackUnit.IsDisposed == false)
                 {
                     //设置目标当前
+                    long defendHpBefore = numericComponentDefend.GetAsLong(NumericType.Now_Hp);
                     numericComponentDefend.ApplyChange(NumericType.Now_Hp, damge, true, true, attackUnit.Id, skillconfig.Id, DamgeType);
+
+                    //受伤反击被动: 按本次实际扣掉的血量触发
+                    if (damge < 0 && !defendUnit.IsDisposed && numericComponentDefend.GetAsLong(NumericType.Now_Hp) > 0
+                        && numericComponentDefend.GetAsInt(NumericType.Now_Dead) == 0)
+                    {
+                        long actualHurt = defendHpBefore - numericComponentDefend.GetAsLong(NumericType.Now_Hp);
+                        if (actualHurt > 0)
+                        {
+                            defendUnit.GetComponent<SkillPassiveComponent>()?.OnTrigegerPassiveSkill(SkillPassiveTypeEnum.BeHurtRebound_21, attackUnit.Id, 0, actualHurt);
+                        }
+                    }
 
                     //伤害转化: 受到攻击和技能伤害有一定概率立即恢复其造成伤害的30%生命值
                     if (damge < 0 && !defendUnit.IsDisposed && numericComponentDefend.GetAsLong(NumericType.Now_Hp) > 0)

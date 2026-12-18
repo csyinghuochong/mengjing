@@ -533,7 +533,8 @@ namespace ET.Server
             }
         }
 
-        public static void OnTrigegerPassiveSkill(this SkillPassiveComponent self, int skillPassiveTypeEnum, long targetId = 0, int skillid = 0)
+        /// <param name="hurtValue">本次实际受到的伤害(仅BeHurtRebound_21使用)</param>
+        public static void OnTrigegerPassiveSkill(this SkillPassiveComponent self, int skillPassiveTypeEnum, long targetId = 0, int skillid = 0, long hurtValue = 0)
         {
             Unit unit = self.GetParent<Unit>();
 
@@ -543,7 +544,7 @@ namespace ET.Server
                 if (chengJiuComponent.JingLingUnitId != 0 && unit.GetParent<UnitComponent>().Get(chengJiuComponent.JingLingUnitId) != null)
                 {
                     Unit jingling = unit.GetParent<UnitComponent>().Get(chengJiuComponent.JingLingUnitId);
-                    jingling.GetComponent<SkillPassiveComponent>().OnTrigegerPassiveSkill(skillPassiveTypeEnum, targetId, skillid);
+                    jingling.GetComponent<SkillPassiveComponent>().OnTrigegerPassiveSkill(skillPassiveTypeEnum, targetId, skillid, hurtValue);
                 }
             }
 
@@ -640,6 +641,7 @@ namespace ET.Server
                     case SkillPassiveTypeEnum.AllSkill_17:
                     case SkillPassiveTypeEnum.AckCritical_19:
                     case SkillPassiveTypeEnum.FanGunCD_20:
+                    case SkillPassiveTypeEnum.BeHurtRebound_21:
                         trigger = skillproValue >= RandomHelper.RandFloat01();
                         break;
                     case SkillPassiveTypeEnum.TeamerEnter_12:
@@ -666,6 +668,14 @@ namespace ET.Server
                     continue;
                 }
 
+                //受伤反击: 不检查释放条件, 不释放技能, 直接结算对等伤害和BuffID里的Buff
+                if (skillPassiveTypeEnum == SkillPassiveTypeEnum.BeHurtRebound_21)
+                {
+                    self.OnBeHurtRebound(skillIfo.SkillId, targetId, hurtValue);
+                    skillIfo.LastTriggerTime = serverTime;
+                    continue;
+                }
+
                 SkillManagerComponentS skillManagerComponent = unit.GetComponent<SkillManagerComponentS>();
                 if (skillManagerComponent.IsCanUseSkill(skillIfo.SkillId, false, skillPassiveTypeEnum != SkillPassiveTypeEnum.WillDead_6) !=
                     ErrorCode.ERR_Success)
@@ -684,6 +694,60 @@ namespace ET.Server
                 }
 
                 skillIfo.LastTriggerTime = serverTime;
+            }
+        }
+
+        /// <summary>
+        /// 受伤反击: 对攻击者造成对等伤害(护盾优先吸收, 剩余扣血, 不走减伤), 并直接施加技能BuffID里的Buff
+        /// 攻击者无敌时伤害和Buff都不生效, 隐身不影响
+        /// </summary>
+        private static void OnBeHurtRebound(this SkillPassiveComponent self, int skillId, long targetId, long hurtValue)
+        {
+            Unit unit = self.GetParent<Unit>();
+            Unit target = unit.GetParent<UnitComponent>().Get(targetId);
+            if (target == null || target.IsDisposed || target == unit)
+            {
+                return;
+            }
+
+            NumericComponentS targetNumeric = target.GetComponent<NumericComponentS>();
+            if (targetNumeric == null || targetNumeric.GetAsInt(NumericType.Now_Dead) == 1)
+            {
+                return;
+            }
+
+            //攻击者无敌: 不造成伤害也不眩晕(隐身不影响伤害)
+            StateComponentS targetState = target.GetComponent<StateComponentS>();
+            if (targetState != null && targetState.StateTypeGet(StateTypeEnum.WuDi))
+            {
+                return;
+            }
+
+            Function_Fight.ApplyReboundDamage(unit, target, hurtValue, skillId, 0);
+
+            if (target.IsDisposed || targetNumeric.GetAsLong(NumericType.Now_Hp) <= 0)
+            {
+                return;
+            }
+
+            int[] buffIds = SkillConfigCategory.Instance.Get(skillId).BuffID;
+            BuffManagerComponentS buffManager = target.GetComponent<BuffManagerComponentS>();
+            if (buffIds == null || buffManager == null)
+            {
+                return;
+            }
+
+            for (int i = 0; i < buffIds.Length; i++)
+            {
+                if (buffIds[i] == 0)
+                {
+                    continue;
+                }
+
+                BuffData buffData = new BuffData();
+                buffData.SkillId = skillId;
+                buffData.BuffId = buffIds[i];
+                buffManager.BuffFactory(buffData, unit, null);
             }
         }
     }

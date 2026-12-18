@@ -67,6 +67,12 @@ namespace ET
         public const int PetBattleBegin_18 = 18;
         public const int AckCritical_19 = 19;
         public const int FanGunCD_20 = 20;
+
+        /// <summary>
+        /// 受到技能伤害后按概率触发(无释放条件, 眩晕沉默也可触发):
+        /// 对攻击者造成与本次实际扣血对等的伤害(护盾优先吸收, 不走减伤), 并直接对其施加该技能BuffID里的Buff(如眩晕, 不释放技能)
+        /// </summary>
+        public const int BeHurtRebound_21 = 21;
     }
 
     //1：主动技能
