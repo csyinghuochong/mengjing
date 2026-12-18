@@ -105,6 +105,7 @@ namespace ET.Client
                 case 1:
                     self.View.ES_SkillSet.uiTransform.gameObject.SetActive(true);
                     self.View.ES_SkillSet.UpdateSkillListUI();
+                    self.View.ES_SkillSet.OnSkillSetting();
                     break;
                 case 2:
                     self.View.ES_SkillLongYin.uiTransform.gameObject.SetActive(true);
