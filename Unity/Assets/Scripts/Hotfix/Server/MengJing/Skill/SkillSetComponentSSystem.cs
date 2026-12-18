@@ -1275,6 +1275,9 @@ namespace ET.Server
             }
 
             self.RefreshSkillAugments();
+
+            //SkillPassiveComponent不入库(非IUnitCache)，登录时是空的，需按已保存的技能列表(含装备/饰品技能)重建被动
+            self.GetParent<Unit>().GetComponent<SkillPassiveComponent>()?.UpdatePassiveSkill();
         }
 
         public static int SetSkillAugment(this SkillSetComponentS self, int augmentId)
