@@ -282,6 +282,63 @@ namespace ET.Server
                     return;
                 }
 
+                // 添加技能（来源同技能书，永久保存，可用 #removeskill 移除）
+                // #addskill#60000101
+                // #addskill#60000101#60000102	一次添加多个技能
+                if (commands.Length > 1 && commands[1] == "addskill")
+                {
+                    SkillSetComponentS skillSetComponent = unit.GetComponent<SkillSetComponentS>();
+                    if (skillSetComponent == null)
+                    {
+                        Log.Error($"角色没有技能组件，unitId: {unit.Id}");
+                        return;
+                    }
+
+                    for (int i = 2; i < commands.Length; i++)
+                    {
+                        int addSkillId = int.Parse(commands[i]);
+                        if (!SkillConfigCategory.Instance.Contain(addSkillId))
+                        {
+                            Log.Error($"GM添加技能失败，技能配置不存在: {addSkillId}");
+                            continue;
+                        }
+
+                        skillSetComponent.OnAddkillId(addSkillId, 0, SkillSetEnum.Skill, SkillSourceEnum.Book, false);
+                    }
+
+                    skillSetComponent.UpdateSkillSet();
+                    return;
+                }
+
+                // 移除技能（不限来源，镶嵌的技能符文回到背包）
+                // #removeskill#60000101
+                // #removeskill#60000101#60000102	一次移除多个技能
+                if (commands.Length > 1 && commands[1] == "removeskill")
+                {
+                    SkillSetComponentS skillSetComponent = unit.GetComponent<SkillSetComponentS>();
+                    if (skillSetComponent == null)
+                    {
+                        Log.Error($"角色没有技能组件，unitId: {unit.Id}");
+                        return;
+                    }
+
+                    for (int i = 2; i < commands.Length; i++)
+                    {
+                        int removeSkillId = int.Parse(commands[i]);
+                        if (skillSetComponent.GetBySkillID(removeSkillId) == null)
+                        {
+                            Log.Error($"GM移除技能失败，角色没有该技能: {removeSkillId}");
+                            continue;
+                        }
+
+                        skillSetComponent.OnRemoveSkillId(removeSkillId, -1, false);
+                    }
+
+                    skillSetComponent.UpdateSkillSet();
+                    unit.GetComponent<SkillRuneComponent>()?.SyncToClient();
+                    return;
+                }
+
                 switch (int.Parse(commands[0]))
                 {
                     case 1: //新增道具1#12000003#200 【添加道具/道具id/道具数量】

@@ -99,8 +99,15 @@ namespace ET.Client
                     "#fps", "#fps60", "#resetall", "#allitemui", "#hightest", "#middletest"
                 };
 
+                // 带参数的命令，格式为 命令#参数1#参数2...，参数部分也不做敏感词替换
+                var paramCommands = new List<string>
+                {
+                    "#addskill", "#removeskill"
+                };
+
                 // 检查当前输入是否是完整命令，或者是某个命令的前缀
-                bool isExcludedCommand = excludedCommands.Any(cmd => text_old == cmd || cmd.StartsWith(text_old));
+                bool isExcludedCommand = excludedCommands.Any(cmd => text_old == cmd || cmd.StartsWith(text_old))
+                        || paramCommands.Any(cmd => cmd.StartsWith(text_old) || text_old.StartsWith(cmd + "#"));
 
                 if (isExcludedCommand)
                 {
