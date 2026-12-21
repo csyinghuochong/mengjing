@@ -1,5 +1,6 @@
 ﻿using System;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 using UnityEngine.SceneManagement;
 
 namespace ET.Client
@@ -58,6 +59,7 @@ namespace ET.Client
             string paramss = CellDungeonConfigCategory.Instance.Get(sceneid).MapID.ToString();
 
             var path = ABPathHelper.GetScenePath(paramss);
+            self.SetShadowDistance(paramss);
             await self.Root().GetComponent<ResourcesLoaderComponent>().LoadSceneAsync(path, LoadSceneMode.Additive);
             Log.Warning("切换场景" + path);
 
@@ -135,6 +137,8 @@ namespace ET.Client
                 
             path = ABPathHelper.GetScenePath(paramss);
 
+            self.SetShadowDistance(paramss);
+
             await resourcesLoaderComponent.LoadSceneAsync(path, LoadSceneMode.Single);
 
             Debug.Log("切换场景" + path);
@@ -170,6 +174,20 @@ namespace ET.Client
 
             int sousceneid = self.Root().GetComponent<MapComponent>().SonSceneId;
             self.Root().GetComponent<SoundComponent>().PlayBgmSound(sceneTypeEnum, sceneid, sousceneid);
+        }
+
+        /// <summary>
+        /// 按场景设置 URP 阴影的 Max Distance：50003、50004 为 150，其它场景为 20
+        /// </summary>
+        private static void SetShadowDistance(this SceneManagerComponent self, string sceneName)
+        {
+            UniversalRenderPipelineAsset urpAsset = UniversalRenderPipeline.asset;
+            if (urpAsset == null)
+            {
+                return;
+            }
+
+            urpAsset.shadowDistance = sceneName is "50003" or "50004" ? 150f : 20f;
         }
 
         public static void BeforeChangeScene(this SceneManagerComponent self)
