@@ -27,8 +27,7 @@ Material:
   m_ValidKeywords:
   - _ALPHATEST_ON
   - _GLOSSINESS_FROM_BASE_ALPHA
-  - _NORMALMAP
-  - _SPECGLOSSMAP
+  - _SPECULAR_COLOR
   m_InvalidKeywords: []
   m_LightmapFlags: 6
   m_EnableInstancingVariants: 0
@@ -46,7 +45,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
-        m_Texture: {fileID: 2800000, guid: f52cee20bd564d5469de681fc2f281ca, type: 3}
+        m_Texture: {fileID: 2800000, guid: fe57c455860c4464fab691b2c63f29fc, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DetailAlbedoMap:
@@ -82,7 +81,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SpecGlossMap:
-        m_Texture: {fileID: 2800000, guid: 60f2cfce807f1d24f9e485f2175fa36e, type: 3}
+        m_Texture: {fileID: 2800000, guid: 2c00c8b600c361743b1dda8e64e5f8d6, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:

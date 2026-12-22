@@ -65021,6 +65021,11 @@ MonoBehaviour:
   colorB: {r: 0.86, g: 0.96, b: 0.45, a: 1}
   maxCameraDistance: 40
   cellSize: 2
+  coverHeight: 0.5
+  coverProbeHeight: 15
+  coverMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
   shakeGrass: 1
   shakeDuration: 0.35
   shakeMaxRadius: 2.5
