@@ -121,6 +121,11 @@ namespace ET.Client
                             }
 
                             MonsterConfig monsterConfig = MonsterConfigCategory.Instance.Get(monsterId);
+                            if (!monsterConfig.IfShowTuJian)
+                            {
+                                continue;
+                            }
+
                             if (monsterConfig.MonsterType != MonsterTypeEnum.Normal &&
                                 monsterConfig.MonsterType != MonsterTypeEnum.Elite &&
                                 monsterConfig.MonsterType != MonsterTypeEnum.Boss)
