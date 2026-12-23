@@ -77,6 +77,7 @@ namespace ET
             Backstory = _buf.ReadString();
             {int __n0 = _buf.ReadSize(); QiYuPetId = new int[__n0];for(var __index0 = 0 ; __index0 < __n0 ; __index0++) { int __e0;__e0 = _buf.ReadInt(); QiYuPetId[__index0] = __e0;}}
             TuJianModelScale = _buf.ReadString();
+            IfShowTuJian = _buf.ReadBool();
 
             PostInit();
         }
@@ -366,12 +367,18 @@ namespace ET
         /// </summary>
         public string TuJianModelScale;
 
+        /// <summary>
+        /// 是否显示在图鉴
+        /// </summary>
+        public bool IfShowTuJian;
+
 
         public const int __ID__ = -55174244;
         public override int GetTypeId() => __ID__;
 
         public  void ResolveRef()
         {
+            
             
             
             
@@ -489,6 +496,7 @@ namespace ET
             + "Backstory:" + Backstory + ","
             + "QiYuPetId:" + Luban.StringUtil.CollectionToString(QiYuPetId) + ","
             + "TuJianModelScale:" + TuJianModelScale + ","
+            + "IfShowTuJian:" + IfShowTuJian + ","
             + "}";
         }
 
