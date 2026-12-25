@@ -7232,7 +7232,7 @@
     "EffectType": 1,
     "IfFollowCollider": 0,
     "EffectName": "Eff_Skill_SelfRange_1",
-    "SkillEffectDelayTime": 1,
+    "SkillEffectDelayTime": 0,
     "SkillParent": 1,
     "SkillParentPosition": "Center",
     "HideTime": 0,
@@ -7284,7 +7284,7 @@
     "EffectType": 1,
     "IfFollowCollider": 0,
     "EffectName": "Eff_Skill_SelfRange_1",
-    "SkillEffectDelayTime": 1,
+    "SkillEffectDelayTime": 0,
     "SkillParent": 1,
     "SkillParentPosition": "Center",
     "HideTime": 0,
@@ -8175,5 +8175,31 @@
     "SkillEffectLiveTime": 5000,
     "PlayType": 0,
     "Scale": 1
+  },
+  {
+    "Id": 70101012,
+    "EffectType": 1,
+    "IfFollowCollider": 0,
+    "EffectName": "Eff_Skill_SelfRange_1",
+    "SkillEffectDelayTime": 0,
+    "SkillParent": 1,
+    "SkillParentPosition": "Center",
+    "HideTime": 0,
+    "SkillEffectLiveTime": 6000,
+    "PlayType": 0,
+    "Scale": 0
+  },
+  {
+    "Id": 70101013,
+    "EffectType": 1,
+    "IfFollowCollider": 0,
+    "EffectName": "Eff_Skill_BaoZha_41",
+    "SkillEffectDelayTime": 1.8,
+    "SkillParent": 1,
+    "SkillParentPosition": "Center",
+    "HideTime": 1,
+    "SkillEffectLiveTime": 999999,
+    "PlayType": 0,
+    "Scale": 0
   }
 ]

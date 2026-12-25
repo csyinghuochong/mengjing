@@ -168342,7 +168342,8 @@
     "InitBuffID": [
       90108002,
       90108003,
-      90108004
+      90108004,
+      90108020
     ],
     "BuffID": [
       0
@@ -168385,7 +168386,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70109001,
+    "Id": 70108003,
     "SkillName": "焦土",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -168429,7 +168430,7 @@
     "SkillFrontSingTime": 0,
     "SkillSingTime": 0,
     "SkillRigidity": 1,
-    "SkillLiveTime": 6000,
+    "SkillLiveTime": 6500,
     "SkillDelayTime": 0.5,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
@@ -168476,7 +168477,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70109002,
+    "Id": 70108004,
     "SkillName": "燃烧冲击",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -168521,7 +168522,7 @@
     "SkillSingTime": 0,
     "SkillRigidity": 2.5,
     "SkillLiveTime": 5000,
-    "SkillDelayTime": 2,
+    "SkillDelayTime": 0,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
       0
@@ -168536,7 +168537,7 @@
     "SkillMusic": "xuanfengzhan",
     "SkillHitEffectID": 1001,
     "SkillEffectID": [
-      70102001
+      70101012
     ],
     "GameObjectName": "Skill_Action_Common",
     "GameObjectParameter": "0",
@@ -168567,7 +168568,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70109003,
+    "Id": 70108005,
     "SkillName": "灼烧",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -168658,7 +168659,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70109004,
+    "Id": 70108006,
     "SkillName": "烈焰爆炸",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -168721,11 +168722,11 @@
       70101003
     ],
     "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "70109004;1;3",
+    "GameObjectParameter": "70108006;1;3",
     "ComObjParameter": "0",
     "IsShow": 0,
     "IfLookAtTatgetTime": 0,
-    "AddSkillID": 70109005,
+    "AddSkillID": 70208001,
     "PassiveSkillTriggerTime": 0,
     "IfLookAtTarget": 0,
     "MonsterDelayTime": 1,
@@ -168749,7 +168750,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70109005,
+    "Id": 70208001,
     "SkillName": "烈焰爆炸",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -168812,11 +168813,11 @@
       70101003
     ],
     "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "70109004;1;5",
+    "GameObjectParameter": "70108006;1;5",
     "ComObjParameter": "0",
     "IsShow": 0,
     "IfLookAtTatgetTime": 0,
-    "AddSkillID": 70109006,
+    "AddSkillID": 70208002,
     "PassiveSkillTriggerTime": 0,
     "IfLookAtTarget": 0,
     "MonsterDelayTime": 1,
@@ -168840,7 +168841,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70109006,
+    "Id": 70208002,
     "SkillName": "烈焰爆炸",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -168903,7 +168904,7 @@
       70101003
     ],
     "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "70109004;1;5",
+    "GameObjectParameter": "70108006;1;5",
     "ComObjParameter": "0",
     "IsShow": 0,
     "IfLookAtTatgetTime": 0,
@@ -168931,7 +168932,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70110001,
+    "Id": 70108007,
     "SkillName": "软泥恢复",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -168972,7 +168973,7 @@
     "SkillZhishiTargetType": 0,
     "SkillRangeSize": 0,
     "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
+    "SkillFrontSingTime": 3,
     "SkillSingTime": 0,
     "SkillRigidity": 0,
     "SkillLiveTime": 1000,
@@ -169022,7 +169023,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70110002,
+    "Id": 70108008,
     "SkillName": "水晶突刺",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -169113,7 +169114,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70110003,
+    "Id": 70108009,
     "SkillName": "召唤伙伴",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -169176,7 +169177,7 @@
       0
     ],
     "GameObjectName": "Skill_Com_Summon_1",
-    "GameObjectParameter": "310101;0;1;3",
+    "GameObjectParameter": "3010129;0;1;3",
     "ComObjParameter": "0",
     "IsShow": 0,
     "IfLookAtTatgetTime": 0,
@@ -169204,7 +169205,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70110004,
+    "Id": 70108010,
     "SkillName": "水晶地刺",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -169296,7 +169297,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70111001,
+    "Id": 70108011,
     "SkillName": "巨石重击",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -169337,11 +169338,11 @@
     "SkillZhishiTargetType": 0,
     "SkillRangeSize": 2,
     "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
+    "SkillFrontSingTime": 1,
     "SkillSingTime": 0,
     "SkillRigidity": 3,
     "SkillLiveTime": 5000,
-    "SkillDelayTime": 1,
+    "SkillDelayTime": 0,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
       0
@@ -169387,7 +169388,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70111002,
+    "Id": 70108012,
     "SkillName": "召唤结晶",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -169478,7 +169479,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70111003,
+    "Id": 70208003,
     "SkillName": "结晶脉冲",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -169557,7 +169558,7 @@
     "DamgeChiXuPro": 0,
     "DamgeChiXuValue": 0,
     "IfShowSkillZhiShi": 0,
-    "EndSkillId": 70111003,
+    "EndSkillId": 70208003,
     "BuffToSkill": "0",
     "SkillDamgeAddValue": "0",
     "MaxAttackNumber": 0,
@@ -169567,7 +169568,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70111004,
+    "Id": 70108013,
     "SkillName": "旋风移动",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -169658,7 +169659,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70111005,
+    "Id": 70108014,
     "SkillName": "晶石生长",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -169721,11 +169722,11 @@
       0
     ],
     "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "70111006;2;5",
+    "GameObjectParameter": "70208004;2;5",
     "ComObjParameter": "0",
     "IsShow": 0,
     "IfLookAtTatgetTime": 0,
-    "AddSkillID": 70111007,
+    "AddSkillID": 70208005,
     "PassiveSkillTriggerTime": 0,
     "IfLookAtTarget": 0,
     "MonsterDelayTime": 0,
@@ -169749,7 +169750,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70111006,
+    "Id": 70208004,
     "SkillName": "晶石生长·爆炸",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -169840,7 +169841,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70111007,
+    "Id": 70208005,
     "SkillName": "晶石生长·第二颗",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -169903,11 +169904,11 @@
       0
     ],
     "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "70111006;2;5",
+    "GameObjectParameter": "70208004;2;5",
     "ComObjParameter": "0",
     "IsShow": 0,
     "IfLookAtTatgetTime": 0,
-    "AddSkillID": 70111008,
+    "AddSkillID": 70208006,
     "PassiveSkillTriggerTime": 0,
     "IfLookAtTarget": 0,
     "MonsterDelayTime": 0,
@@ -169931,7 +169932,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70111008,
+    "Id": 70208006,
     "SkillName": "晶石生长·第三颗",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -169994,7 +169995,7 @@
       0
     ],
     "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "70111006;2;5",
+    "GameObjectParameter": "70208004;2;5",
     "ComObjParameter": "0",
     "IsShow": 0,
     "IfLookAtTatgetTime": 0,
@@ -170022,7 +170023,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70112001,
+    "Id": 70108015,
     "SkillName": "地裂重击",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -170114,7 +170115,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70112002,
+    "Id": 70108016,
     "SkillName": "岩柱凸起",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -170177,7 +170178,7 @@
       70101002
     ],
     "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "70112002;0.5;2",
+    "GameObjectParameter": "70108016;0.5;2.5",
     "ComObjParameter": "0",
     "IsShow": 0,
     "IfLookAtTatgetTime": 0,
@@ -170205,7 +170206,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70112003,
+    "Id": 70108017,
     "SkillName": "巨石冲撞",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -170254,7 +170255,8 @@
     "SkillDelayTime": 0,
     "SkillMoveSpeed": 8,
     "InitBuffID": [
-      90108013
+      90108013,
+      90108021
     ],
     "BuffID": [
       90108012
@@ -170297,7 +170299,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70112004,
+    "Id": 70108018,
     "SkillName": "磁力空间",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -170338,11 +170340,11 @@
     "SkillZhishiTargetType": 0,
     "SkillRangeSize": 2,
     "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
+    "SkillFrontSingTime": 1,
     "SkillSingTime": 0,
     "SkillRigidity": 3,
     "SkillLiveTime": 5000,
-    "SkillDelayTime": 1,
+    "SkillDelayTime": 0,
     "SkillMoveSpeed": 0,
     "InitBuffID": [
       0
@@ -170389,7 +170391,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70113001,
+    "Id": 70108019,
     "SkillName": "恢复图腾",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -170480,7 +170482,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70113002,
+    "Id": 70208007,
     "SkillName": "恢复图腾脉冲",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -170571,7 +170573,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70113003,
+    "Id": 70108020,
     "SkillName": "天穹俯冲",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -170663,7 +170665,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70113004,
+    "Id": 70108021,
     "SkillName": "自然之力",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -170723,7 +170725,7 @@
     "SkillMusic": "xuanfengzhan",
     "SkillHitEffectID": 10002001,
     "SkillEffectID": [
-      70203001
+      70101013
     ],
     "GameObjectName": "Skill_ComSelfRang_Damge_1",
     "GameObjectParameter": "1",
@@ -170754,7 +170756,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70113005,
+    "Id": 70108022,
     "SkillName": "龙卷风暴",
     "SkillLv": 1,
     "NextSkillID": 0,
@@ -170845,7 +170847,7 @@
     "GrassCutTime": 0
   },
   {
-    "Id": 70113006,
+    "Id": 70108023,
     "SkillName": "巨龙吐息",
     "SkillLv": 1,
     "NextSkillID": 0,
