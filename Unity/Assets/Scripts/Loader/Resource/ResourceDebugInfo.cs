@@ -37,8 +37,7 @@ namespace ET
 
     /// <summary>
     /// 资源调试信息：ResourcesLoaderComponent负责记录和提供快照，ResourceDebugOverlay负责在屏幕上显示。
-    /// 开关：ResourceDebugInfo.Enabled（静态变量，默认关闭），
-    /// 编辑器和Development Build默认显示右上角的「资源」悬浮按钮，编辑器下F9切换。
+    /// 开关：ResourceDebugInfo.Enabled（静态变量，默认关闭），编辑器和PC的Development Build按F9切换。
     /// </summary>
     public static class ResourceDebugInfo
     {
@@ -56,25 +55,6 @@ namespace ET
             set
             {
                 enabled = value;
-                if (value)
-                {
-                    ResourceDebugOverlay.Ensure();
-                }
-            }
-        }
-
-        private static bool showToggleButton = Application.isEditor || Debug.isDebugBuild;
-
-        /// <summary>
-        /// 是否显示「资源」悬浮按钮（用来开关面板）。编辑器和Development Build默认显示，正式包默认隐藏，
-        /// 正式包需要时可以通过GM/代码设置为true。
-        /// </summary>
-        public static bool ShowToggleButton
-        {
-            get => showToggleButton;
-            set
-            {
-                showToggleButton = value;
                 if (value)
                 {
                     ResourceDebugOverlay.Ensure();

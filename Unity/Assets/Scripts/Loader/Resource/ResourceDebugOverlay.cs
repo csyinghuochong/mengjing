@@ -8,7 +8,7 @@ namespace ET
     /// <summary>
     /// 运行时资源调试面板（编辑器和真机通用，OnGUI绘制，不依赖UI预制体）。
     /// 显示：帧率、内存占用、当前已加载资源（引用数）、最近加载记录、最近卸载记录（最近一批高亮）。
-    /// 开关：右上角「资源」按钮 / 编辑器F9 / 代码 ResourceDebugInfo.Enabled。
+    /// 开关：编辑器和PC的Development Build按F9 / 代码 ResourceDebugInfo.Enabled。默认不显示。
     /// </summary>
     public class ResourceDebugOverlay : MonoBehaviour
     {
@@ -44,19 +44,11 @@ namespace ET
         private bool dragging;
         private Vector2 lastDragPosition;
 
-        private const float ButtonWidth = 72f;
-        private const float ButtonHeight = 36f;
-        private Vector2 buttonPosition = new(-1f, -1f);
-        private bool buttonPressed;
-        private bool buttonMoved;
-        private Vector2 buttonPressPosition;
-
         private GUIStyle boxStyle;
         private GUIStyle rowStyle;
         private GUIStyle headerStyle;
         private GUIStyle buttonStyle;
         private GUIStyle textFieldStyle;
-        private GUIStyle toggleStyle;
         private Texture2D backgroundTexture;
         private Texture2D rowTexture;
 
@@ -212,8 +204,7 @@ namespace ET
 
         private void OnGUI()
         {
-            bool enabled = ResourceDebugInfo.Enabled;
-            if (!enabled && !ResourceDebugInfo.ShowToggleButton)
+            if (!ResourceDebugInfo.Enabled)
             {
                 return;
             }
@@ -230,64 +221,10 @@ namespace ET
             float left = safe.xMin / scale;
             float top = (Screen.height - safe.yMax) / scale;
 
-            // 开关按钮：可拖动。先处理按钮，按钮上的点击/拖动不会传给列表
-            this.DrawToggleButton(width, height, enabled);
-
-            if (enabled)
-            {
-                Rect panel = new(left + 8f, top + 8f, Mathf.Min(width - left - 16f, 1000f), height - top - 16f);
-                this.DrawPanel(panel);
-            }
+            Rect panel = new(left + 8f, top + 8f, Mathf.Min(width - left - 16f, 1000f), height - top - 16f);
+            this.DrawPanel(panel);
 
             GUI.matrix = oldMatrix;
-        }
-
-        private void DrawToggleButton(float width, float height, bool enabled)
-        {
-            if (this.buttonPosition.x < 0f)
-            {
-                this.buttonPosition = new Vector2(width - ButtonWidth - 12f, height * 0.5f);
-            }
-
-            this.buttonPosition.x = Mathf.Clamp(this.buttonPosition.x, 0f, width - ButtonWidth);
-            this.buttonPosition.y = Mathf.Clamp(this.buttonPosition.y, 0f, height - ButtonHeight);
-            Rect rect = new(this.buttonPosition.x, this.buttonPosition.y, ButtonWidth, ButtonHeight);
-
-            Event e = Event.current;
-            switch (e.type)
-            {
-                case EventType.MouseDown when rect.Contains(e.mousePosition):
-                    this.buttonPressed = true;
-                    this.buttonMoved = false;
-                    this.buttonPressPosition = e.mousePosition;
-                    e.Use();
-                    break;
-                case EventType.MouseDrag when this.buttonPressed:
-                    if (this.buttonMoved || (e.mousePosition - this.buttonPressPosition).sqrMagnitude > 64f)
-                    {
-                        this.buttonMoved = true;
-                        this.buttonPosition += e.delta;
-                    }
-
-                    e.Use();
-                    break;
-                case EventType.MouseUp when this.buttonPressed:
-                    this.buttonPressed = false;
-                    if (!this.buttonMoved)
-                    {
-                        ResourceDebugInfo.Enabled = !enabled;
-                        if (!enabled)
-                        {
-                            this.Refresh();
-                        }
-                    }
-
-                    e.Use();
-                    break;
-            }
-
-            GUI.Box(rect, GUIContent.none, this.boxStyle);
-            GUI.Label(rect, enabled ? "<color=#FFB347>资源 ×</color>" : "资源", this.toggleStyle);
         }
 
         private void DrawPanel(Rect panel)
@@ -557,7 +494,6 @@ namespace ET
             this.headerStyle = new GUIStyle(this.rowStyle) { fontSize = 17, fontStyle = FontStyle.Bold };
             this.buttonStyle = new GUIStyle(GUI.skin.button) { fontSize = 16 };
             this.textFieldStyle = new GUIStyle(GUI.skin.textField) { fontSize = 16 };
-            this.toggleStyle = new GUIStyle(this.headerStyle) { alignment = TextAnchor.MiddleCenter };
         }
     }
 }

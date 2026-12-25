@@ -1006,7 +1006,8 @@ namespace ET.Client
                 loader?.UnloadUnusedAssets("面板手动回收");
             };
 
-            if (ResourceDebugInfo.Enabled || ResourceDebugInfo.ShowToggleButton)
+            // 编辑器和Development Build提前创建，用来响应F9快捷键（面板默认不显示）
+            if (ResourceDebugInfo.Enabled || UnityEngine.Application.isEditor || UnityEngine.Debug.isDebugBuild)
             {
                 ResourceDebugOverlay.Ensure();
             }
