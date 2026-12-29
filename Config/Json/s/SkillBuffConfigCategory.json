@@ -36616,7 +36616,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 0,
+    "BuffEffectID": 70101016,
     "BuffDescribe": "狂暴后体型变为1.5倍",
     "BuffTargetType": [
       0
@@ -36658,7 +36658,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 40000004,
+    "BuffEffectID": 0,
     "BuffDescribe": "狂暴后攻击提升50%",
     "BuffTargetType": [
       0
@@ -36700,7 +36700,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 210005,
+    "BuffEffectID": 0,
     "BuffDescribe": "狂暴后攻击速度提升50%",
     "BuffTargetType": [
       0
@@ -36742,7 +36742,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
-    "BuffEffectID": 210015,
+    "BuffEffectID": 0,
     "BuffDescribe": "眩晕,无法释放技能和移动",
     "BuffTargetType": [
       0
@@ -36826,7 +36826,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 40000002,
+    "BuffEffectID": 0,
     "BuffDescribe": "恢复10%生命",
     "BuffTargetType": [
       0
@@ -36868,7 +36868,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
-    "BuffEffectID": 11000001,
+    "BuffEffectID": 0,
     "BuffDescribe": "移动速度降低50%",
     "BuffTargetType": [
       0
@@ -37624,7 +37624,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
-    "BuffEffectID": 40000006,
+    "BuffEffectID": 0,
     "BuffDescribe": "无法释放技能",
     "BuffTargetType": [
       0
@@ -40228,7 +40228,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 1,
-    "BuffEffectID": 11000001,
+    "BuffEffectID": 0,
     "BuffDescribe": "普攻和技能均必中，持续5秒。",
     "BuffTargetType": [
       0
@@ -41718,48 +41718,6 @@
     "BuffToSkill": ""
   },
   {
-    "Id": 90109104,
-    "BuffName": "元素火雨技能特效",
-    "BroadcastType": 0,
-    "BuffLv": 1,
-    "Transfer": 0,
-    "BuffIconType": "0",
-    "BuffIcon": "0",
-    "BuffTime": 3000,
-    "BuffDelayTime": 0,
-    "BuffLoopTime": 0,
-    "TargetType": 1,
-    "BuffScript": "RoleBuff_Attribute",
-    "BuffType": 1,
-    "BuffBenefitType": 1,
-    "buffParameterType": 0,
-    "buffParameterValue": 0,
-    "buffParameterValue2": "",
-    "buffParameterValueType": 0,
-    "buffParameterValueDef": 0,
-    "BuffAddClass": 0,
-    "BuffAddClassMax": 0,
-    "BuffAddSync": 0,
-    "WeiYiBuffID": "0",
-    "DamgeType": 1,
-    "DamgePro": 0,
-    "DamgeValue": 0,
-    "IfImmediatelyUse": 0,
-    "IfShowIconTips": 0,
-    "BuffEffectID": 30000001,
-    "BuffDescribe": "",
-    "BuffTargetType": [
-      0
-    ],
-    "Remove": 0,
-    "MoveAction": 0,
-    "AddSkill": [
-      0
-    ],
-    "DeadNoRemove": 0,
-    "BuffToSkill": ""
-  },
-  {
     "Id": 90109105,
     "BuffName": "20%普攻汲取",
     "BroadcastType": 0,
@@ -41788,7 +41746,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 40000004,
+    "BuffEffectID": 0,
     "BuffDescribe": "20%普攻汲取",
     "BuffTargetType": [
       0
@@ -41830,7 +41788,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 40000004,
+    "BuffEffectID": 0,
     "BuffDescribe": "22.5%普攻汲取",
     "BuffTargetType": [
       0
@@ -41872,7 +41830,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 40000004,
+    "BuffEffectID": 0,
     "BuffDescribe": "25%普攻汲取",
     "BuffTargetType": [
       0
@@ -41914,7 +41872,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 40000004,
+    "BuffEffectID": 0,
     "BuffDescribe": "27.5%普攻汲取",
     "BuffTargetType": [
       0
@@ -41956,7 +41914,7 @@
     "DamgeValue": 0,
     "IfImmediatelyUse": 0,
     "IfShowIconTips": 0,
-    "BuffEffectID": 40000004,
+    "BuffEffectID": 0,
     "BuffDescribe": "30%普攻汲取",
     "BuffTargetType": [
       0
