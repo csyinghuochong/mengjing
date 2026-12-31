@@ -172687,7 +172687,7 @@
       70101028
     ],
     "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "70208008;1;0",
+    "GameObjectParameter": "0",
     "ComObjParameter": "0",
     "IsShow": 0,
     "SkillDescribe": "在目标脚底下生成1个水晶突刺,造成300%伤害和移动速度降低50%,持续3秒 (延迟1.5秒)",
@@ -172777,10 +172777,10 @@
     "SkillMusic": "liedizhan",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      70101029
     ],
     "GameObjectName": "Skill_Com_Summon_1",
-    "GameObjectParameter": "3010126;0;1;3",
+    "GameObjectParameter": "3010126;0;1;8",
     "ComObjParameter": "0",
     "IsShow": 0,
     "SkillDescribe": "召唤出小史莱姆法师怪物攻击玩家。",
@@ -172871,7 +172871,7 @@
     "SkillMusic": "liedizhan",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      70101004
+      70101030
     ],
     "GameObjectName": "Skill_CrystalSpikes",
     "GameObjectParameter": "120;3",
@@ -172964,10 +172964,10 @@
     "SkillMusic": "xuanfengzhan",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      70101005
+      70101031
     ],
     "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "70102001;1;0",
+    "GameObjectParameter": "0",
     "ComObjParameter": "0",
     "IsShow": 0,
     "SkillDescribe": "吟唱1秒，在自身大附近造成一次450%伤害,并使目标释放石化状态,使其受到伤害增加30%,最多可叠加5层,持续10秒。",
@@ -173057,7 +173057,7 @@
     "SkillMusic": "liedizhan",
     "SkillHitEffectID": 0,
     "SkillEffectID": [
-      0
+      70101032
     ],
     "GameObjectName": "Skill_Com_Summon_2",
     "GameObjectParameter": "10020001;0;0;1;1,1,1,1,1;0,0,0,0,0",
@@ -173622,7 +173622,7 @@
       70101009
     ],
     "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "70102001;1;0",
+    "GameObjectParameter": "0",
     "ComObjParameter": "0",
     "IsShow": 0,
     "SkillDescribe": "吟唱1秒，地脉领主在自身周围展开磁力领域，对附近单位造成300%伤害,并且使目标附加磁力效果，降低范围内敌人的10%移动速度和攻击速度，可叠加10层，持续8秒。",
@@ -174742,97 +174742,6 @@
     "ComObjParameter": "0",
     "IsShow": 0,
     "SkillDescribe": "参考胜利旗帜：前2秒不治疗，之后每秒恢复4米内召唤者及友方最大生命值的1%；图腾被击杀停止治疗，约12秒到期消失。",
-    "IfLookAtTatgetTime": 0,
-    "AddSkillID": 0,
-    "PassiveSkillTriggerTime": 0,
-    "IfLookAtTarget": 0,
-    "MonsterDelayTime": 0,
-    "HuChiID": 0,
-    "TriggerSelfSkillID": [
-      0
-    ],
-    "IfStopMove": 0,
-    "DamgeChiXuTrigerBuff": 0,
-    "DamgeChiXuInterval": 0,
-    "DamgeChiXuPro": 0,
-    "DamgeChiXuValue": 0,
-    "IfShowSkillZhiShi": 0,
-    "EndSkillId": 0,
-    "BuffToSkill": "",
-    "SkillDamgeAddValue": "",
-    "MaxAttackNumber": 0,
-    "ShakeCameraType": 0,
-    "ShakeStart": 0,
-    "ShakeDuration": 0,
-    "GrassCutTime": 0
-  },
-  {
-    "Id": 70208008,
-    "SkillName": "水晶突刺",
-    "SkillLv": 1,
-    "SkillIcon": "80000001",
-    "NextSkillID": 0,
-    "WeaponType": 0,
-    "LearnRoseLv": 1,
-    "CostSPValue": 0,
-    "CostGoldValue": 0,
-    "OpenType": 0,
-    "EquipSkill": "0",
-    "SkillType": 2,
-    "PassiveSkillType": [
-      1
-    ],
-    "PassiveSkillPro": [
-      0.5
-    ],
-    "PassiveSkillTriggerOnce": 0,
-    "SkillTargetTypeNum": 0,
-    "ComboSkillID": 0,
-    "SkillActType": 1,
-    "DamgeType": 2,
-    "DamgeElementType": 0,
-    "ActDamge": 3,
-    "MonsterActDamge": 0,
-    "DamgeValue": 0,
-    "IfMustAct": 1,
-    "SkillUseMP": 0,
-    "SkillAddMP": 0,
-    "IfPublicSkillCD": 0,
-    "IfSkillCD": 0,
-    "SkillCD": 8,
-    "DamgeRangeType": 1,
-    "DamgeRange": [
-      3
-    ],
-    "SkillTargetType": 1,
-    "SkillZhishiType": 1,
-    "SkillZhishiTargetType": 0,
-    "SkillRangeSize": 1.5,
-    "SkillRangeZhiShiSize": 0,
-    "SkillFrontSingTime": 0,
-    "SkillSingTime": 0,
-    "SkillRigidity": 0.5,
-    "SkillLiveTime": 5000,
-    "SkillDelayTime": 3,
-    "SkillMoveSpeed": 0,
-    "InitBuffID": [
-      0
-    ],
-    "BuffID": [
-      0
-    ],
-    "OnlyOnceBuffID": [],
-    "SkillAnimation": "Skill_1",
-    "SkillMusic": "xuanfengzhan",
-    "SkillHitEffectID": 10000007,
-    "SkillEffectID": [
-      70103003
-    ],
-    "GameObjectName": "Skill_Action_Common",
-    "GameObjectParameter": "70208008;1;0",
-    "ComObjParameter": "0",
-    "IsShow": 0,
-    "SkillDescribe": "随机对某个区域释放落石,落石3秒后下降,造成300%伤害,并眩晕3秒",
     "IfLookAtTatgetTime": 0,
     "AddSkillID": 0,
     "PassiveSkillTriggerTime": 0,
